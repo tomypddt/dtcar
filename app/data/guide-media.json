@@ -1100,11 +1100,13 @@
     "kind": "illustration"
   },
   "used-toyota-innova-in-manila-can-everyone-fit-with-the-last-row-in-use": {
-    "src": "/images/editorial/used-toyota-innova-in-manila-can-everyone-fit-with-the-last-row-in-use-cover.webp",
-    "alt": "Through the open tailgate of a three-row family MPV, a parent checks whether two normal travel bags fit behind the raised third row.",
-    "width": 1200,
-    "height": 800,
-    "kind": "illustration"
+    "src": "/images/editorial/guide-photos/dtc-img-09154.webp",
+    "alt": "A silver Toyota Innova photographed from the rear in a covered parking area.",
+    "width": 1280,
+    "height": 959,
+    "source": "https://www.facebook.com/photo/?fbid=122221511546080883",
+    "credit": "DT Car photo archive · Facebook",
+    "kind": "photo"
   },
   "used-honda-cr-v-in-manila-what-to-check-when-comparing-generations": {
     "src": "/images/editorial/used-honda-cr-v-in-manila-what-to-check-when-comparing-generations-cover.webp",
@@ -1175,7 +1177,19 @@
     "height": 1280,
     "kind": "photo",
     "source": "https://www.facebook.com/photo.php?fbid=122377260758008877",
-    "credit": "DT Car - Quality Car Manila · Facebook"
+    "credit": "DT Car - Quality Car Manila · Facebook",
+    "additionalPhotos": [
+      {
+        "src": "/images/editorial/guide-photos/dtc-img-06761.webp",
+        "alt": "Close-up of a sunroof, showing the glass edge and the trim next to it.",
+        "width": 1280,
+        "height": 960,
+        "source": "https://www.facebook.com/photo/?fbid=122127943832080883",
+        "credit": "DT Car photo archive · Facebook",
+        "sectionHeading": "Look beyond the glass",
+        "kind": "photo"
+      }
+    ]
   },
   "used-cars-for-tall-drivers-in-manila-test-seat-travel-before-you-buy": {
     "src": "/images/editorial/used-cars-for-tall-drivers-in-manila-test-seat-travel-before-you-buy-cover.webp",
@@ -1234,6 +1248,16 @@
         "source": "https://www.facebook.com/photo/?fbid=942519172227421",
         "credit": "DT Car photo archive · Facebook",
         "sectionHeading": "Build a repair timeline"
+      },
+      {
+        "src": "/images/editorial/guide-photos/dtc-img-08143.webp",
+        "alt": "An open engine bay showing the intake assembly and the surrounding components.",
+        "width": 847,
+        "height": 1130,
+        "source": "https://www.facebook.com/photo/?fbid=122127947006080883",
+        "credit": "DT Car photo archive · Facebook",
+        "sectionHeading": "Ask what remains to be verified",
+        "kind": "photo"
       }
     ]
   },
@@ -1367,7 +1391,19 @@
     "width": 909,
     "height": 1200,
     "source": "https://www.facebook.com/photo.php?fbid=122371525562008877",
-    "kind": "photo"
+    "kind": "photo",
+    "additionalPhotos": [
+      {
+        "src": "/images/editorial/guide-photos/dtc-img-06287.webp",
+        "alt": "The open tailgate of a VinFast VF MPV 7, with the rear seating in place in front of the cargo area.",
+        "width": 1130,
+        "height": 1130,
+        "source": "https://www.facebook.com/photo/?fbid=122133415995059737",
+        "credit": "DT Car photo archive · Facebook",
+        "sectionHeading": "Bring the luggage mix you actually receive",
+        "kind": "photo"
+      }
+    ]
   },
   "vinfast-home-delivery-or-dealer-collection-compare-handover-arrangements": {
     "src": "/images/editorial/vinfast-home-delivery-or-dealer-collection-compare-handover-arrangements-cover.webp",
@@ -1599,18 +1635,22 @@
     "kind": "photo"
   },
   "used-kia-carnival-for-an-airport-pickup-business": {
-    "src": "/images/editorial/used-kia-carnival-for-an-airport-pickup-business-cover.webp",
-    "alt": "A hotel porter loading two large hard cases through the open rear hatch of a passenger van, airport shuttle context, crop out vehicle badges.",
-    "width": 1200,
-    "height": 800,
-    "kind": "illustration"
+    "src": "/images/editorial/guide-photos/dtc-img-08650.webp",
+    "alt": "Rear three-quarter view of a Kia Carnival with a roof cargo box.",
+    "width": 1360,
+    "height": 1020,
+    "source": "https://www.facebook.com/photo/?fbid=122243222318080883",
+    "credit": "DT Car photo archive · Facebook",
+    "kind": "photo"
   },
   "used-hyundai-staria-for-a-hotel-shuttle-what-to-ask-before-viewing": {
-    "src": "/images/editorial/used-hyundai-staria-for-a-hotel-shuttle-what-to-ask-before-viewing-cover.webp",
-    "alt": "The low sliding-door threshold of a tall silver hotel shuttle van, ridged boarding step and a guest's carry-on bag, shaded forecourt.",
-    "width": 1200,
-    "height": 800,
-    "kind": "illustration"
+    "src": "/images/editorial/guide-photos/dtc-img-08535.webp",
+    "alt": "Black Hyundai Staria showing the passenger sliding door and rear body shape.",
+    "width": 847,
+    "height": 1130,
+    "source": "https://www.facebook.com/photo/?fbid=122255076248080883",
+    "credit": "DT Car photo archive · Facebook",
+    "kind": "photo"
   },
   "used-isuzu-mu-x-in-manila-how-to-compare-two-different-trims": {
     "src": "/images/editorial/used-isuzu-mu-x-in-manila-how-to-compare-two-different-trims-cover.webp",
@@ -1660,11 +1700,13 @@
     "kind": "photo"
   },
   "used-toyota-camry-for-a-rear-seat-passenger-in-metro-manila": {
-    "src": "/images/editorial/used-toyota-camry-for-a-rear-seat-passenger-in-metro-manila-cover.webp",
-    "alt": "Sunlight falling across a roomy sedan rear bench with broad armrest lowered, passenger's shoes on the floor mat showing knee space, camera at door height.",
-    "width": 1200,
-    "height": 800,
-    "kind": "illustration"
+    "src": "/images/editorial/guide-photos/dtc-img-06941.webp",
+    "alt": "Rear of a white Toyota Camry viewed straight on.",
+    "width": 1360,
+    "height": 1020,
+    "source": "https://www.facebook.com/photo/?fbid=122148102380080883",
+    "credit": "DT Car photo archive · Facebook",
+    "kind": "photo"
   },
   "buying-a-used-diesel-suv-after-seeing-a-dashboard-warning-in-the-listing": {
     "src": "/images/editorial/guide-photos/dtc-img-02307.webp",
@@ -1762,11 +1804,13 @@
     "kind": "illustration"
   },
   "selling-a-car-fitted-with-a-removable-roof-box": {
-    "src": "/images/editorial/selling-a-car-fitted-with-a-removable-roof-box-cover.webp",
-    "alt": "Two people examine a removable roof box on top of a car.",
-    "width": 1200,
-    "height": 800,
-    "kind": "illustration"
+    "src": "/images/editorial/guide-photos/dtc-img-02162.webp",
+    "alt": "A vehicle fitted with a roof-mounted cargo box.",
+    "width": 753,
+    "height": 1130,
+    "source": "https://www.facebook.com/photo/?fbid=122279500472080883",
+    "credit": "DT Car photo archive · Facebook",
+    "kind": "photo"
   },
   "car-appraisal-after-switching-from-stock-to-larger-wheels": {
     "src": "/images/editorial/car-appraisal-after-switching-from-stock-to-larger-wheels-cover.webp",
@@ -1847,7 +1891,19 @@
       "height": 960,
       "source": "https://www.facebook.com/photo/?fbid=122118258021059737",
       "credit": "DT Car 필리핀 명차 · Facebook"
-    }
+    },
+    "additionalPhotos": [
+      {
+        "src": "/images/editorial/guide-photos/dtc-img-09616.webp",
+        "alt": "Vehicle cabin touchscreen and climate-control buttons as seen from the front seats.",
+        "width": 847,
+        "height": 1130,
+        "source": "https://www.facebook.com/photo/?fbid=230702820075730",
+        "credit": "DT Car photo archive · Facebook",
+        "sectionHeading": "A case to consider",
+        "kind": "photo"
+      }
+    ]
   },
   "selling-an-inherited-vehicle-requesting-a-preliminary-appraisal": {
     "src": "/images/editorial/selling-an-inherited-vehicle-requesting-a-preliminary-appraisal-cover.webp",
@@ -2419,7 +2475,19 @@
       "alt": "Two wall-mounted EV charging units and their electrical conduit at a DT Car source site.",
       "credit": "DT Car 菲信二手车 · Facebook",
       "sectionHeading": "Collect electrical information safely"
-    }
+    },
+    "additionalPhotos": [
+      {
+        "src": "/images/editorial/guide-photos/dtc-img-06668.webp",
+        "alt": "An EV charging unit on a post beside a planted boundary, illustrating why surrounding access needs to be documented.",
+        "width": 1130,
+        "height": 1130,
+        "source": "https://www.facebook.com/photo/?fbid=122132796489059737",
+        "credit": "DT Car photo archive · Facebook",
+        "sectionHeading": "Explain site conditions and authority",
+        "kind": "photo"
+      }
+    ]
   },
   "fleet-dashcam-meter-installation": {
     "src": "/images/editorial/fleet-dashcam-meter-installation-cover.webp",
@@ -2451,7 +2519,19 @@
     "height": 1200,
     "source": "https://www.facebook.com/photo/?fbid=122099175591059737",
     "credit": "DT Car 필리핀 명차 · Facebook",
-    "kind": "photo"
+    "kind": "photo",
+    "additionalPhotos": [
+      {
+        "src": "/images/editorial/guide-photos/dtc-img-09511.webp",
+        "alt": "Close-up of an EV’s open charging inlet and its protective door, shown as an equipment example.",
+        "width": 1296,
+        "height": 768,
+        "source": "https://www.facebook.com/photo/?fbid=874842442328428",
+        "credit": "DT Car photo archive · Facebook",
+        "sectionHeading": "Confirm the vehicle before choosing equipment",
+        "kind": "photo"
+      }
+    ]
   },
   "vinfast-price-list-philippines": {
     "src": "/images/editorial/vinfast-price-list-philippines-cover.webp",
@@ -3866,11 +3946,13 @@
     }
   },
   "used-car-manila-keep-cargo-tools-out-of-view": {
-    "src": "/images/editorial/market-expansion/used-car-manila-keep-cargo-tools-out-of-view-cover.webp",
-    "alt": "Illustrative photo of a used SUV cargo area with the third row folded.",
-    "width": 627,
-    "height": 619,
-    "kind": "illustration",
+    "src": "/images/editorial/guide-photos/dtc-img-10227.webp",
+    "alt": "An SUV cargo area with the rear seats in place, photographed from the open tailgate.",
+    "width": 847,
+    "height": 1130,
+    "source": "https://www.facebook.com/photo/?fbid=390138760798801",
+    "credit": "DT Car photo archive · Facebook",
+    "kind": "photo",
     "inlinePhoto": {
       "src": "/images/editorial/market-expansion/used-car-manila-keep-cargo-tools-out-of-view-detail.webp",
       "alt": "Illustrative photo of an alternative vehicle storage compartment.",
@@ -3881,11 +3963,13 @@
     }
   },
   "used-car-manila-folding-mirror-clearance-garage": {
-    "src": "/images/editorial/market-expansion/used-car-manila-folding-mirror-clearance-garage-cover.webp",
-    "alt": "Illustration of a compact unbranded used car parked in daylight.",
-    "width": 627,
-    "height": 619,
-    "kind": "illustration",
+    "src": "/images/editorial/guide-photos/dtc-img-10386.webp",
+    "alt": "Detail of the exterior folding mirror on a car door, viewed along the side of the vehicle.",
+    "width": 1360,
+    "height": 934,
+    "source": "https://www.facebook.com/photo/?fbid=379320095214001",
+    "credit": "DT Car photo archive · Facebook",
+    "kind": "photo",
     "inlinePhoto": {
       "src": "/images/editorial/market-expansion/used-car-manila-folding-mirror-clearance-garage-detail.webp",
       "alt": "Illustration showing the side mirror of a compact car beside a covered parking area.",
@@ -4427,7 +4511,19 @@
       "height": 1200,
       "source": "https://www.facebook.com/photo/?fbid=877370815408924",
       "credit": "DT Car Xe chất Philippines · Facebook"
-    }
+    },
+    "additionalPhotos": [
+      {
+        "src": "/images/editorial/guide-photos/dtc-img-09176.webp",
+        "alt": "Rear passenger entry through the sliding door of a people carrier, showing the seat position relative to the doorway.",
+        "width": 847,
+        "height": 1130,
+        "source": "https://www.facebook.com/photo/?fbid=122221335566080883",
+        "credit": "DT Car photo archive · Facebook",
+        "sectionHeading": "What to check in this situation",
+        "kind": "photo"
+      }
+    ]
   },
   "small-suv-driving-seat-fit-field-guide": {
     "src": "/images/editorial/facebook-refresh/small-suv-driving-seat-fit-field-guide-photo.webp",
@@ -4956,6 +5052,16 @@
         "height": 928,
         "source": "https://www.facebook.com/photo/?fbid=122201804618953146",
         "credit": "Dong Huyen · Facebook"
+      },
+      {
+        "src": "/images/editorial/guide-photos/dtc-img-08772.webp",
+        "alt": "An electric car beside a charger mounted against the wall, as an example of parking space around the equipment.",
+        "width": 847,
+        "height": 1130,
+        "source": "https://www.facebook.com/photo/?fbid=122236358942080883",
+        "credit": "DT Car photo archive · Facebook",
+        "sectionHeading": "Walk the site during its busiest hour",
+        "kind": "photo"
       }
     ]
   },
@@ -4983,7 +5089,19 @@
     "height": 841,
     "source": "https://www.facebook.com/photo/?fbid=122191388918953146",
     "credit": "Dong Huyen · Facebook",
-    "kind": "photo"
+    "kind": "photo",
+    "additionalPhotos": [
+      {
+        "src": "/images/editorial/guide-photos/dtc-img-01932.webp",
+        "alt": "A row of blue chargers next to marked outdoor parking bays.",
+        "width": 1360,
+        "height": 1020,
+        "source": "https://www.facebook.com/photo/?fbid=878208085325197",
+        "credit": "DT Car photo archive · Facebook",
+        "sectionHeading": "Applying this to your decision",
+        "kind": "photo"
+      }
+    ]
   },
   "nissan-terra-second-hand-listings-with-different-drivetrains": {
     "src": "/images/editorial/guide-photos/dtc-img-13840.webp",
@@ -5054,7 +5172,19 @@
     "height": 780,
     "source": "https://www.facebook.com/photo/?fbid=122238052826008877",
     "credit": "DT Car - Quality Car Manila · Facebook",
-    "kind": "photo"
+    "kind": "photo",
+    "additionalPhotos": [
+      {
+        "src": "/images/editorial/guide-photos/dtc-img-10101.webp",
+        "alt": "Rear cargo opening of a people carrier, with the fold-away third-row seats visible at the sides.",
+        "width": 1040,
+        "height": 780,
+        "source": "https://www.facebook.com/photo/?fbid=411623921983618",
+        "credit": "DT Car photo archive · Facebook",
+        "sectionHeading": "What to check in this situation",
+        "kind": "photo"
+      }
+    ]
   },
   "comparing-a-vinfast-quote-with-and-without-a-wall-charger": {
     "src": "/images/editorial/guide-photos/dtc-img-02206.webp",
@@ -5168,7 +5298,19 @@
     "height": 1080,
     "source": "https://www.facebook.com/photo/?fbid=122163126518953146",
     "credit": "Dong Huyen · Facebook",
-    "kind": "photo"
+    "kind": "photo",
+    "additionalPhotos": [
+      {
+        "src": "/images/editorial/guide-photos/dtc-img-02128.webp",
+        "alt": "Steering wheel and centre display pictured from inside a VinFast VF 3.",
+        "width": 1360,
+        "height": 907,
+        "source": "https://www.facebook.com/photo/?fbid=122280058028080883",
+        "credit": "DT Car photo archive · Facebook",
+        "sectionHeading": "A worked example for your shortlist",
+        "kind": "photo"
+      }
+    ]
   },
   "vf-3-night-dash-legibility-field-guide": {
     "src": "/images/editorial/guide-photos/dtc-img-00097.webp",
@@ -5281,7 +5423,19 @@
     "height": 1200,
     "source": "https://www.facebook.com/photo/?fbid=767199169759423",
     "credit": "DT Car Xe chất Philippines · Facebook",
-    "kind": "photo"
+    "kind": "photo",
+    "additionalPhotos": [
+      {
+        "src": "/images/editorial/guide-photos/dtc-img-02140.webp",
+        "alt": "Driver’s seat, steering wheel and centre console in a VinFast Limo Green.",
+        "width": 1360,
+        "height": 1020,
+        "source": "https://www.facebook.com/photo/?fbid=122281606046080883",
+        "credit": "DT Car photo archive · Facebook",
+        "sectionHeading": "A worked example for your shortlist",
+        "kind": "photo"
+      }
+    ]
   },
   "limo-green-night-dash-legibility-field-guide": {
     "src": "/images/editorial/guide-photos/dtc-img-02105.webp",
@@ -5847,7 +6001,19 @@
     "height": 1200,
     "source": "https://www.facebook.com/photo/?fbid=122289621860080883",
     "credit": "DT Car 菲信二手车 · Facebook",
-    "kind": "photo"
+    "kind": "photo",
+    "additionalPhotos": [
+      {
+        "src": "/images/editorial/guide-photos/dtc-img-06528.webp",
+        "alt": "Rear bench, headrests and side windows inside a sedan.",
+        "width": 1360,
+        "height": 764,
+        "source": "https://www.facebook.com/photo/?fbid=122125727787059737",
+        "credit": "DT Car photo archive · Facebook",
+        "sectionHeading": "What to check in this situation",
+        "kind": "photo"
+      }
+    ]
   },
   "seven-seater-check-engine-bay-paperwork-field-guide": {
     "src": "/images/editorial/guide-photos/dtc-img-02172.webp",
@@ -6249,6 +6415,16 @@
         "source": "https://www.facebook.com/photo.php?fbid=122374363160008877",
         "alt": "Closer view of the same pickup bed showing the stamped front wall and floor ribs.",
         "sectionHeading": "What to send before the appointment"
+      },
+      {
+        "src": "/images/editorial/guide-photos/dtc-img-05383.webp",
+        "alt": "A pickup from the rear quarter with the tailgate lowered so the cargo bed can be seen.",
+        "width": 892,
+        "height": 1130,
+        "source": "https://www.facebook.com/photo/?fbid=122190140342953146",
+        "credit": "DT Car photo archive · Facebook",
+        "sectionHeading": "What to check in this situation",
+        "kind": "photo"
       }
     ]
   },
@@ -6393,7 +6569,19 @@
     "height": 1130,
     "source": "https://www.facebook.com/photo/?fbid=122189895536953146",
     "credit": "DT Car photo archive · Facebook",
-    "kind": "photo"
+    "kind": "photo",
+    "additionalPhotos": [
+      {
+        "src": "/images/editorial/guide-photos/dtc-img-08831.webp",
+        "alt": "Open pickup tailgate showing drawers that take up part of the load bed.",
+        "width": 1280,
+        "height": 720,
+        "source": "https://www.facebook.com/photo/?fbid=122240487008080883",
+        "credit": "DT Car photo archive · Facebook",
+        "sectionHeading": "What to check in this situation",
+        "kind": "photo"
+      }
+    ]
   },
   "a-used-seven-seater-with-missing-rear-headrests": {
     "src": "/images/editorial/guide-photos/dtc-img-07563.webp",
@@ -6474,6 +6662,159 @@
     "height": 1050,
     "source": "https://www.facebook.com/photo?fbid=122191084610790161&set=pcb.122191084976790161",
     "credit": "Page Du lịch Philippines – DT Tour",
+    "kind": "photo"
+  },
+  "toyota-vios-used-prices-in-manila-by-year-and-trim": {
+    "src": "/images/editorial/guide-photos/dtc-img-00440.webp",
+    "alt": "A silver Toyota Vios viewed from the rear quarter.",
+    "width": 1280,
+    "height": 960,
+    "source": "https://www.facebook.com/photo/?fbid=210717198740959",
+    "credit": "DT Car photo archive · Facebook",
+    "kind": "photo"
+  },
+  "comparing-two-used-honda-city-adverts-with-different-years": {
+    "src": "/images/editorial/guide-photos/dtc-img-01247.webp",
+    "alt": "A gray Honda City sedan viewed from the rear corner.",
+    "width": 1280,
+    "height": 960,
+    "source": "https://www.facebook.com/photo/?fbid=386337984512212",
+    "credit": "DT Car photo archive · Facebook",
+    "kind": "photo"
+  },
+  "limo-green-service-distance-field-guide": {
+    "src": "/images/editorial/guide-photos/dtc-img-00268.webp",
+    "alt": "Silver VinFast Limo Green displayed indoors.",
+    "width": 1130,
+    "height": 1130,
+    "source": "https://www.facebook.com/photo/?fbid=122360010176008877",
+    "credit": "DT Car photo archive · Facebook",
+    "kind": "photo"
+  },
+  "limo-green-parking-slope-field-guide": {
+    "src": "/images/editorial/guide-photos/dtc-img-02258.webp",
+    "alt": "Rear view of a blue VinFast Limo Green, showing the bumper and lower clearance.",
+    "width": 1360,
+    "height": 907,
+    "source": "https://www.facebook.com/photo/?fbid=122135136501059737",
+    "credit": "DT Car photo archive · Facebook",
+    "kind": "photo"
+  },
+  "family-sedan-tyre-quote-field-guide": {
+    "src": "/images/editorial/guide-photos/dtc-img-05913.webp",
+    "alt": "A close view of an alloy wheel with the tyre and sidewall visible.",
+    "width": 754,
+    "height": 1130,
+    "source": "https://www.facebook.com/photo/?fbid=122118258087059737",
+    "credit": "DT Car photo archive · Facebook",
+    "kind": "photo"
+  },
+  "vf-5-plus-order-handover-acceptance-field-guide": {
+    "src": "/images/editorial/guide-photos/dtc-img-00090.webp",
+    "alt": "Rear view of a white VinFast VF 5 in an outdoor parking area.",
+    "width": 847,
+    "height": 1130,
+    "source": "https://www.facebook.com/photo/?fbid=122159258450953146",
+    "credit": "DT Car photo archive · Facebook",
+    "kind": "photo"
+  },
+  "vf-mpv-7-parking-slope-field-guide": {
+    "src": "/images/editorial/guide-photos/dtc-img-06606.webp",
+    "alt": "Front three-quarter view of a white VinFast VF MPV 7, showing its wheels and lower front body.",
+    "width": 1360,
+    "height": 907,
+    "source": "https://www.facebook.com/photo/?fbid=122135462913059737",
+    "credit": "DT Car photo archive · Facebook",
+    "kind": "photo"
+  },
+  "pickup-driving-seat-fit-field-guide": {
+    "src": "/images/editorial/guide-photos/dtc-img-07235.webp",
+    "alt": "Front seating and controls of a pickup, viewed through the open driver’s door.",
+    "width": 768,
+    "height": 1024,
+    "source": "https://www.facebook.com/photo/?fbid=122294103008080883",
+    "credit": "DT Car photo archive · Facebook",
+    "kind": "photo"
+  },
+  "compact-hatch-tyre-quote-field-guide": {
+    "src": "/images/editorial/guide-photos/dtc-img-07770.webp",
+    "alt": "A gray Suzuki hatchback viewed from the rear quarter, showing both alloy wheels on the near side.",
+    "width": 1280,
+    "height": 960,
+    "source": "https://www.facebook.com/photo/?fbid=122189125790080883",
+    "credit": "DT Car photo archive · Facebook",
+    "kind": "photo"
+  },
+  "compact-hatch-luggage-closure-test-field-guide": {
+    "src": "/images/editorial/guide-photos/dtc-img-06962.webp",
+    "alt": "View into a hatchback cargo area, showing the load floor and the cover behind the rear seats.",
+    "width": 847,
+    "height": 1130,
+    "source": "https://www.facebook.com/photo/?fbid=122196052790080883",
+    "credit": "DT Car photo archive · Facebook",
+    "kind": "photo"
+  },
+  "hoc-lai-lai-familiar-car-seating-field-guide": {
+    "src": "/images/editorial/guide-photos/dtc-img-10383.webp",
+    "alt": "Góc nhìn từ ghế lái, thấy vô-lăng, bảng đồng hồ và các nút điều khiển.",
+    "width": 1280,
+    "height": 960,
+    "source": "https://www.facebook.com/photo/?fbid=383413558137988",
+    "credit": "DT Car photo archive · Facebook",
+    "kind": "photo"
+  },
+  "xe-tu-dong-familiar-car-seating-field-guide": {
+    "src": "/images/editorial/guide-photos/dtc-img-10247.webp",
+    "alt": "Khoang lái một xe số tự động, thấy vị trí ghế, vô-lăng và cần số.",
+    "width": 1280,
+    "height": 960,
+    "source": "https://www.facebook.com/photo/?fbid=390081374137873",
+    "credit": "DT Car photo archive · Facebook",
+    "kind": "photo"
+  },
+  "fleet-car-removed-accessories-field-guide": {
+    "src": "/images/editorial/guide-photos/dtc-img-08875.webp",
+    "alt": "Side view of a car with an aftermarket roof rack above the passenger compartment.",
+    "width": 1280,
+    "height": 960,
+    "source": "https://www.facebook.com/photo/?fbid=122231924576080883",
+    "credit": "DT Car photo archive · Facebook",
+    "kind": "photo"
+  },
+  "coron-separate-transport-field-guide": {
+    "src": "/images/editorial/guide-photos/dtc-img-02386.webp",
+    "alt": "Thuyền neo giữa hai vách đá vôi ở Coron, ảnh tư liệu DT Tour.",
+    "width": 847,
+    "height": 1130,
+    "source": "https://www.facebook.com/photo/?fbid=122130694772780615",
+    "credit": "DT Car photo archive · Facebook",
+    "kind": "photo"
+  },
+  "vf-7-parking-slope-field-guide": {
+    "src": "/images/editorial/guide-photos/dtc-img-06653.webp",
+    "alt": "Side view of a VinFast VF 7 Plus, showing the length of the vehicle and the height of its lower body.",
+    "width": 753,
+    "height": 1130,
+    "source": "https://www.facebook.com/photo/?fbid=122133953823059737",
+    "credit": "DT Car photo archive · Facebook",
+    "kind": "photo"
+  },
+  "fleet-car-actual-mileage-evidence-field-guide": {
+    "src": "/images/editorial/guide-photos/dtc-img-09767.webp",
+    "alt": "A vehicle instrument cluster with the speed display and mileage fields visible.",
+    "width": 1280,
+    "height": 853,
+    "source": "https://www.facebook.com/photo/?fbid=795174293628577",
+    "credit": "DT Car photo archive · Facebook",
+    "kind": "photo"
+  },
+  "fleet-car-intermittent-warning-field-guide": {
+    "src": "/images/editorial/guide-photos/dtc-img-08506.webp",
+    "alt": "A dashboard screen with the individual tyre-pressure readings shown together.",
+    "width": 1280,
+    "height": 960,
+    "source": "https://www.facebook.com/photo/?fbid=122179747766080883",
+    "credit": "DT Car photo archive · Facebook",
     "kind": "photo"
   }
 }
