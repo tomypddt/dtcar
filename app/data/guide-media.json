@@ -3085,7 +3085,15 @@
       "height": 900,
       "source": "https://www.facebook.com/photo.php?fbid=1580645873827706",
       "credit": "Nguyễn Dương · Facebook"
-    }
+    },
+    "additionalPhotos": [
+      {
+        "src": "/images/editorial/used-car-service-records-manila.webp",
+        "alt": "Mercedes-Benz centre screen showing that no device is connected.",
+        "source": "https://www.facebook.com/photo.php?fbid=122377267898008877",
+        "sectionHeading": "Identify the system on the exact car"
+      }
+    ]
   },
   "sell-car-appraisal-manila-wheel-curb-marks": {
     "src": "/images/editorial/market-expansion/sell-car-appraisal-manila-wheel-curb-marks-cover.webp",
@@ -3964,7 +3972,17 @@
     "height": 1280,
     "source": "https://www.facebook.com/photo.php?fbid=122104563651548166",
     "credit": "DT Car - We Buy Cars · Facebook",
-    "kind": "photo"
+    "kind": "photo",
+    "additionalPhotos": [
+      {
+        "src": "/images/editorial/selling-a-car-while-its-replacement-is-being-repaired-cover.webp",
+        "width": 768,
+        "height": 1024,
+        "alt": "Rear three-quarter appraisal photograph showing the side panels and tailgate of a grey Toyota Fortuner.",
+        "source": "https://www.facebook.com/photo.php?fbid=122377250306008877",
+        "sectionHeading": "What to send before the appointment"
+      }
+    ]
   },
   "family-sedan-owner-photos-prep-field-guide": {
     "src": "/images/editorial/facebook-refresh/sedan-appraisal-2024-cover.webp",
@@ -5927,6 +5945,58 @@
     "width": 1200,
     "height": 900,
     "source": "https://www.facebook.com/photo.php?fbid=122371518590008877",
+    "kind": "photo"
+  },
+  "family-sedan-inspection-at-workbook-field-guide": {
+    "src": "/images/editorial/sell-low-mileage-car-manila-cover.webp",
+    "width": 1200,
+    "height": 900,
+    "alt": "Black sedan parked beside the arms of a workshop lift.",
+    "source": "https://www.facebook.com/photo.php?fbid=122377264076008877",
+    "kind": "photo",
+    "additionalPhotos": [
+      {
+        "src": "/images/editorial/buying-a-pre-owned-car-after-a-long-distance-move-to-cebu-cover.webp",
+        "width": 900,
+        "height": 1200,
+        "alt": "Front corner of a black BMW sedan parked outdoors.",
+        "source": "https://www.facebook.com/photo.php?fbid=122377261874008877",
+        "sectionHeading": "What to send before the appointment"
+      }
+    ]
+  },
+  "selling-two-family-cars-registered-to-different-owners": {
+    "src": "/images/editorial/used-car-pair-manila-inspection-budget-cover.webp",
+    "width": 768,
+    "height": 1024,
+    "alt": "Front three-quarter photograph of a grey Toyota Fortuner.",
+    "source": "https://www.facebook.com/photo.php?fbid=122384853746008877",
+    "kind": "photo",
+    "additionalPhotos": [
+      {
+        "src": "/images/editorial/selling-two-family-cars-registered-to-different-owners-cover.webp",
+        "width": 900,
+        "height": 1200,
+        "alt": "Rear view of a white Mazda CX-60 showing its model badge and registration plate.",
+        "source": "https://www.facebook.com/photo.php?fbid=122377253900008877",
+        "sectionHeading": "Inspection contact"
+      }
+    ]
+  },
+  "vf-5-plus-entry-height-field-guide": {
+    "src": "/images/editorial/vinfast-for-sales-representatives-visiting-several-branches-cover.webp",
+    "width": 1200,
+    "height": 900,
+    "alt": "White VinFast VF 5 viewed from the front quarter, showing the sill below the driver's door.",
+    "source": "https://www.facebook.com/photo.php?fbid=122371518464008877",
+    "kind": "photo"
+  },
+  "vf-mpv-7-weekday-bag-fit-field-guide": {
+    "src": "/images/editorial/comparing-two-vinfast-dealer-quotes-with-different-accessories-cover.webp",
+    "width": 960,
+    "height": 720,
+    "alt": "Black VinFast MPV 7 photographed from the front quarter on display.",
+    "source": "https://www.facebook.com/photo.php?fbid=122371525124008877",
     "kind": "photo"
   }
 }
