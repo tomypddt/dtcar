@@ -1167,7 +1167,17 @@
     "width": 1200,
     "height": 854,
     "source": "https://www.facebook.com/photo.php?fbid=122373360308008877",
-    "kind": "photo"
+    "kind": "photo",
+    "additionalPhotos": [
+      {
+        "src": "/images/editorial/electric-car-maintenance-schedule-philippines-cover.webp",
+        "alt": "A white vehicle body raised above the separate chassis and drivetrain in a workshop.",
+        "width": 1200,
+        "height": 800,
+        "source": "https://www.facebook.com/photo.php?fbid=122373360134008877",
+        "sectionHeading": "Build a repair timeline"
+      }
+    ]
   },
   "sell-a-car-in-manila-with-an-outstanding-repair-estimate": {
     "src": "/images/editorial/sell-a-car-in-manila-with-an-outstanding-repair-estimate-cover.webp",
@@ -1193,7 +1203,17 @@
     "height": 960,
     "source": "https://www.facebook.com/photo/?fbid=739270605885613",
     "credit": "DT Car Xe chất Philippines · Facebook",
-    "kind": "photo"
+    "kind": "photo",
+    "additionalPhotos": [
+      {
+        "src": "/images/editorial/fleet-installation-rework-log-cover.webp",
+        "alt": "Body repair bays with a bumper removed on the right and bodywork masked on the left.",
+        "width": 1200,
+        "height": 825,
+        "source": "https://www.facebook.com/photo.php?fbid=122373360044008877",
+        "sectionHeading": "Create a short panel-by-panel record"
+      }
+    ]
   },
   "selling-a-car-with-an-aftermarket-sound-system-in-manila": {
     "src": "/images/editorial/selling-a-car-with-an-aftermarket-sound-system-in-manila-cover.webp",
@@ -5541,7 +5561,17 @@
     "height": 960,
     "source": "https://www.facebook.com/photo/?fbid=122165247824953146",
     "credit": "Dong Huyen · Facebook",
-    "kind": "photo"
+    "kind": "photo",
+    "additionalPhotos": [
+      {
+        "src": "/images/editorial/vinfast-service-records-resale-cover.webp",
+        "alt": "Two people beside a removed engine assembly in a workshop.",
+        "width": 1200,
+        "height": 800,
+        "source": "https://www.facebook.com/photo.php?fbid=122373360230008877",
+        "sectionHeading": "Applying this to your decision"
+      }
+    ]
   },
   "family-sedan-sidewall-condition-field-guide": {
     "src": "/images/editorial/guide-photos/dtc-img-00180.webp",
