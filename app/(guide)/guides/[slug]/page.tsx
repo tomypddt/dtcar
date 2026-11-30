@@ -35,6 +35,7 @@ export default async function GuidePage({params}: Props) {
  const status = g.lang === "fil-PH" ? "Sarado ang pampublikong recruitment at pagpaparehistro sa rental sa DT Car. Para sa naunang aplikasyon, gamitin ang contact sa iyong kumpirmasyon." : "DT Car has closed public driver recruitment and rental registrations. For an existing case, use the contact on your original confirmation.";
  const filipinoDriverApplication = g.lang === "fil-PH" && g.service === "green-gsm-driver-application";
  const isTravel = g.service === "travel";
+ const displayCategory=isTravel?"DU LỊCH PHILIPPINES":g.category;
  const isCalculator = g.service === "ev-cost-calculator";
  const labels = guideLabels(g.lang);
  const formattedDate = new Intl.DateTimeFormat(g.lang, {day:"numeric",month:"long",year:"numeric",timeZone:"UTC"}).format(new Date(g.date));
@@ -68,7 +69,7 @@ export default async function GuidePage({params}: Props) {
        headline: g.title,
        description: closedGuideDescription(g),
        abstract: closed ? status : g.summary,
-       articleSection: g.category,
+       articleSection: displayCategory,
        mainEntityOfPage: { "@type": "WebPage", "@id": url },
        url,
        datePublished: g.date,
@@ -92,8 +93,8 @@ export default async function GuidePage({params}: Props) {
  };
  return <SubPage vi={isTravel}><JsonLd data={structuredData}/>
  <article className="serviceGuide knowledgeArticle" lang={g.lang}>
- <nav className="guideCrumbs" aria-label="Breadcrumb"><Link href="/">{labels.home}</Link><span>/</span><Link href="/guides/">{labels.guides}</Link><span>/</span><span>{g.category}</span></nav>
- <header className="knowledgeHead"><p className="eyebrow">{g.category}</p><h1>{g.title}</h1><p>{g.description}</p><small>DT Car Philippines · <time dateTime={g.date}>{formattedDate}</time></small></header>
+ <nav className="guideCrumbs" aria-label={isTravel?"Đường dẫn":"Breadcrumb"}><Link href="/">{labels.home}</Link><span>/</span><Link href="/guides/">{labels.guides}</Link><span>/</span><span>{displayCategory}</span></nav>
+ <header className="knowledgeHead"><p className="eyebrow">{displayCategory}</p><h1>{g.title}</h1><p>{g.description}</p><small>DT Car Philippines · <time dateTime={g.date}>{formattedDate}</time></small></header>
  <div className="guideLayout"><div className="guideContent">
  <aside id="quick-answer" className="answerBox"><strong>{labels.quick}</strong><p>{closed ? status : g.summary}</p></aside>
  <figure className="checklistGraphic leadVisual">
