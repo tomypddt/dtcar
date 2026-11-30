@@ -14,11 +14,13 @@
     "kind": "illustration"
   },
   "manila-van-luggage-capacity": {
-    "src": "/images/editorial/manila-van-luggage-capacity-cover.webp",
-    "alt": "Minh họa khoang xe chở khách với các hàng ghế và hành lý nhiều kích cỡ.",
-    "width": 1200,
-    "height": 675,
-    "kind": "illustration"
+    "src": "/images/editorial/guide-photos/dtc-img-07015.webp",
+    "alt": "Đường vào khoang hành khách của một xe van, với ghế rời và lối đi giữa các hàng ghế.",
+    "width": 720,
+    "height": 960,
+    "source": "https://www.facebook.com/photo/?fbid=122168519180080883",
+    "credit": "DT Car photo archive · Facebook",
+    "kind": "photo"
   },
   "manila-private-driver-overtime": {
     "src": "/images/editorial/manila-private-driver-overtime-cover.webp",
@@ -236,7 +238,19 @@
     "height": 1440,
     "source": "https://www.facebook.com/photo/?fbid=582642758215066",
     "credit": "Ảnh tư liệu DT Car · Facebook",
-    "kind": "photo"
+    "kind": "photo",
+    "additionalPhotos": [
+      {
+        "src": "/images/editorial/guide-photos/dtc-img-09817.webp",
+        "alt": "Vehicles occupying several EV charging spaces, illustrating why site availability matters when planning a stop.",
+        "width": 1080,
+        "height": 810,
+        "source": "https://www.facebook.com/photo/?fbid=700074389805235",
+        "credit": "DT Car photo archive · Facebook",
+        "sectionHeading": "Work through a stop",
+        "kind": "photo"
+      }
+    ]
   },
   "ev-charging-site-parking-layout": {
     "src": "/images/editorial/ev-charging-site-parking-layout-cover.webp",
@@ -252,7 +266,19 @@
       "height": 588,
       "source": "https://www.facebook.com/photo.php?fbid=122374729118008877"
     },
-    "credit": "DT Car – Quality Car Manila · Facebook"
+    "credit": "DT Car – Quality Car Manila · Facebook",
+    "additionalPhotos": [
+      {
+        "src": "/images/editorial/guide-photos/dtc-img-05210.webp",
+        "alt": "Outdoor charging bays with marked spaces and barriers separating them from the surrounding lot.",
+        "width": 1360,
+        "height": 659,
+        "source": "https://www.facebook.com/photo/?fbid=122128010541266247",
+        "credit": "DT Car photo archive · Facebook",
+        "sectionHeading": "Draw the busiest hour",
+        "kind": "photo"
+      }
+    ]
   },
   "ev-charger-host-opening-hours": {
     "src": "/images/editorial/ev-charger-host-opening-hours-cover.webp",
@@ -261,7 +287,19 @@
     "height": 1200,
     "source": "https://www.facebook.com/photo.php?fbid=122384488568008877",
     "kind": "photo",
-    "credit": "DT Car – Quality Car Manila · Facebook"
+    "credit": "DT Car – Quality Car Manila · Facebook",
+    "additionalPhotos": [
+      {
+        "src": "/images/editorial/guide-photos/dtc-img-05204.webp",
+        "alt": "Several cars at a canopy-covered charging site lit after dark.",
+        "width": 1360,
+        "height": 833,
+        "source": "https://www.facebook.com/photo/?fbid=122123418723266247",
+        "credit": "DT Car photo archive · Facebook",
+        "sectionHeading": "Map the last arrival of the day",
+        "kind": "photo"
+      }
+    ]
   },
   "fleet-dashcam-sim-inventory": {
     "src": "/images/editorial/fleet-dashcam-sim-inventory-cover.webp",
@@ -1834,11 +1872,13 @@
     "kind": "illustration"
   },
   "selling-a-car-when-the-spare-tyre-or-repair-kit-is-missing": {
-    "src": "/images/editorial/selling-a-car-when-the-spare-tyre-or-repair-kit-is-missing-cover.webp",
-    "alt": "An owner inspects the spare-wheel compartment and repair equipment.",
-    "width": 1200,
-    "height": 800,
-    "kind": "illustration"
+    "src": "/images/editorial/guide-photos/dtc-img-07358.webp",
+    "alt": "A spare tyre seated in the vehicle’s underfloor storage well.",
+    "width": 847,
+    "height": 1130,
+    "source": "https://www.facebook.com/photo/?fbid=122127106904080883",
+    "credit": "DT Car photo archive · Facebook",
+    "kind": "photo"
   },
   "selling-a-car-with-an-approaching-major-service": {
     "src": "/images/editorial/selling-a-car-with-an-approaching-major-service-cover.webp",
@@ -2974,7 +3014,19 @@
     "alt": "Hai túi gậy golf được đưa vào khoang hành lý xe đưa đón.",
     "width": 1200,
     "height": 800,
-    "kind": "illustration"
+    "kind": "illustration",
+    "additionalPhotos": [
+      {
+        "src": "/images/editorial/guide-photos/dtc-img-07035.webp",
+        "alt": "Khoang xe với các ghế rời, minh họa lý do cần xác nhận phần diện tích còn lại trước khi xếp túi gậy.",
+        "width": 960,
+        "height": 720,
+        "source": "https://www.facebook.com/photo/?fbid=122169103298080883",
+        "credit": "DT Car photo archive · Facebook",
+        "sectionHeading": "Tình huống thực tế",
+        "kind": "photo"
+      }
+    ]
   },
   "boracay-voi-tre-nho-va-xe-day-tu-caticlan": {
     "src": "/images/dt-tour/2025-26/fb-boracay-beach-from-veranda-3a01b0f38e.webp",
@@ -3661,7 +3713,19 @@
       "height": 768,
       "source": "https://www.facebook.com/photo.php?fbid=958570043955667",
       "credit": "DT Car · Facebook"
-    }
+    },
+    "additionalPhotos": [
+      {
+        "src": "/images/editorial/guide-photos/dtc-img-02109.webp",
+        "alt": "View into an open SUV boot showing the cargo sill and the floor behind the rear seats.",
+        "width": 1360,
+        "height": 1020,
+        "source": "https://www.facebook.com/photo/?fbid=122274769178080883",
+        "credit": "DT Car photo archive · Facebook",
+        "sectionHeading": "Test the awkward part of the lift",
+        "kind": "photo"
+      }
+    ]
   },
   "check-used-car-dashboard-glare-manila": {
     "src": "/images/editorial/market-expansion/check-used-car-dashboard-glare-manila-cover.webp",
@@ -4263,7 +4327,19 @@
     "height": 1280,
     "source": "https://www.facebook.com/photo.php?fbid=122377266668008877",
     "credit": "DT Car - Quality Car Manila · Facebook",
-    "kind": "photo"
+    "kind": "photo",
+    "additionalPhotos": [
+      {
+        "src": "/images/editorial/guide-photos/dtc-img-00422.webp",
+        "alt": "Rear-seat upholstery, floor mat and belt buckles photographed from the open door.",
+        "width": 847,
+        "height": 1130,
+        "source": "https://www.facebook.com/photo/?fbid=209151935564152",
+        "credit": "DT Car photo archive · Facebook",
+        "sectionHeading": "Applying this to your decision",
+        "kind": "photo"
+      }
+    ]
   },
   "ev-fleet-pilot-driver-log": {
     "src": "/images/editorial/facebook-refresh/ev-fleet-pilot-driver-log-photo.webp",
@@ -5990,7 +6066,19 @@
     "height": 1000,
     "source": "https://www.facebook.com/photo/?fbid=942519112227427",
     "alt": "White SUV raised on a workshop lift with a rear wheel removed.",
-    "kind": "photo"
+    "kind": "photo",
+    "additionalPhotos": [
+      {
+        "src": "/images/editorial/guide-photos/dtc-img-00761.webp",
+        "alt": "A vehicle raised in a workshop to provide access below it.",
+        "width": 847,
+        "height": 1130,
+        "source": "https://www.facebook.com/photo/?fbid=281328928346452",
+        "credit": "DT Car photo archive · Facebook",
+        "sectionHeading": "Applying this to your decision",
+        "kind": "photo"
+      }
+    ]
   },
   "tagaytay-accessibility-field-guide": {
     "src": "/images/editorial/guide-photos/dtcar-5f4614a5a728191460.webp",
@@ -6278,6 +6366,114 @@
     "height": 450,
     "source": "/travel/hoang-hon-el-nido/",
     "credit": "DT Tour · bộ ảnh Telegram ngày 1/8/2025",
+    "kind": "photo"
+  },
+  "sau-gio-lam-familiar-car-seating-field-guide": {
+    "src": "/images/editorial/guide-photos/dtc-img-08905.webp",
+    "alt": "Ghế lái, tựa đầu và dây an toàn chụp từ phía cửa xe.",
+    "width": 1360,
+    "height": 907,
+    "source": "https://www.facebook.com/photo/?fbid=122233266362080883",
+    "credit": "DT Car photo archive · Facebook",
+    "kind": "photo"
+  },
+  "buying-a-used-car-after-an-independent-inspection-flags-leaks": {
+    "src": "/images/editorial/guide-photos/dtc-img-07391.webp",
+    "alt": "An SUV positioned between the columns of a vehicle lift in a workshop.",
+    "width": 847,
+    "height": 1130,
+    "source": "https://www.facebook.com/photo/?fbid=122127372248080883",
+    "credit": "DT Car photo archive · Facebook",
+    "kind": "photo"
+  },
+  "pickup-luggage-closure-test-field-guide": {
+    "src": "/images/editorial/guide-photos/dtc-img-05397.webp",
+    "alt": "The inside of a pickup bed viewed toward the cab, showing its floor and side panels.",
+    "width": 848,
+    "height": 1130,
+    "source": "https://www.facebook.com/photo/?fbid=122189895536953146",
+    "credit": "DT Car photo archive · Facebook",
+    "kind": "photo"
+  },
+  "a-used-seven-seater-with-missing-rear-headrests": {
+    "src": "/images/editorial/guide-photos/dtc-img-07563.webp",
+    "alt": "A rear seating row photographed through an open side door, with the headrests visible.",
+    "width": 847,
+    "height": 1130,
+    "source": "https://www.facebook.com/photo/?fbid=122195119478080883",
+    "credit": "DT Car photo archive · Facebook",
+    "kind": "photo"
+  },
+  "vf-6-eco-order-handover-acceptance-field-guide": {
+    "src": "/images/editorial/guide-photos/dtc-img-02115.webp",
+    "alt": "Front view of a green VinFast VF 6 on a showroom floor.",
+    "width": 500,
+    "height": 500,
+    "source": "https://www.facebook.com/photo/?fbid=122276283170080883",
+    "credit": "DT Car photo archive · Facebook",
+    "kind": "photo"
+  },
+  "vf-6-eco-service-distance-field-guide": {
+    "src": "/images/editorial/guide-photos/dtc-img-02216.webp",
+    "alt": "A red VinFast VF 6 photographed on the showroom floor.",
+    "width": 500,
+    "height": 500,
+    "source": "https://www.facebook.com/photo/?fbid=122131292631059737",
+    "credit": "DT Car photo archive · Facebook",
+    "kind": "photo"
+  },
+  "vf-7-order-handover-acceptance-field-guide": {
+    "src": "/images/editorial/guide-photos/dtc-img-02108.webp",
+    "alt": "Rear three-quarter view of a brown VinFast VF 7.",
+    "width": 1360,
+    "height": 907,
+    "source": "https://www.facebook.com/photo/?fbid=122274769070080883",
+    "credit": "DT Car photo archive · Facebook",
+    "kind": "photo"
+  },
+  "vf-7-insurance-comparison-field-guide": {
+    "src": "/images/editorial/guide-photos/dtc-img-06685.webp",
+    "alt": "Rear view of a black VinFast VF 7 on the showroom floor.",
+    "width": 1130,
+    "height": 1130,
+    "source": "https://www.facebook.com/photo/?fbid=122133628653059737",
+    "credit": "DT Car photo archive · Facebook",
+    "kind": "photo"
+  },
+  "vf-3-parking-slope-field-guide": {
+    "src": "/images/editorial/guide-photos/dtc-img-00276.webp",
+    "alt": "A green VinFast VF 3 on display indoors, showing its front wheels and bumper clearance.",
+    "width": 1280,
+    "height": 960,
+    "source": "https://www.facebook.com/photo/?fbid=122371510598008877",
+    "credit": "DT Car photo archive · Facebook",
+    "kind": "photo"
+  },
+  "vf-mpv-7-charging-stop-buffer-field-guide": {
+    "src": "/images/editorial/guide-photos/dtc-img-06569.webp",
+    "alt": "A white VinFast VF MPV 7 photographed from the front in a showroom.",
+    "width": 1360,
+    "height": 907,
+    "source": "https://www.facebook.com/photo/?fbid=122135462925059737",
+    "credit": "DT Car photo archive · Facebook",
+    "kind": "photo"
+  },
+  "boracay-power-and-connectivity-field-guide": {
+    "src": "/images/dt-tour/2025-26/fb-boracay-sea-framed-by-palms-f90d1bb02a.webp",
+    "alt": "Biển xanh Boracay qua tán lá dừa.",
+    "width": 1080,
+    "height": 678,
+    "source": "https://www.facebook.com/photo?fbid=122191736426790161&set=pcb.122191736840790161",
+    "credit": "Page Du lịch Philippines – DT Tour",
+    "kind": "photo"
+  },
+  "boracay-travel-bag-plan-field-guide": {
+    "src": "/images/dt-tour/2025-26/fb-boracay-sailboats-at-sunset-992708a120.webp",
+    "alt": "Thuyền buồm trên biển Boracay lúc hoàng hôn.",
+    "width": 788,
+    "height": 1050,
+    "source": "https://www.facebook.com/photo?fbid=122191084610790161&set=pcb.122191084976790161",
+    "credit": "Page Du lịch Philippines – DT Tour",
     "kind": "photo"
   }
 }
