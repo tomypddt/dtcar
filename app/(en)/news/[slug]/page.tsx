@@ -1,12 +1,11 @@
 import {collection} from "@/app/data/photo-collection";
-import {companyStoryUpdates} from "@/app/data/company-story-updates";
 import { galleryPreview } from "@/app/data/gallery";
 import { storySearchTitles, storySearchDescriptions } from "@/app/data/search-titles";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { SubPage } from "@/app/components/Subpage";
 import { JsonLd } from "@/app/components/JsonLd";
-import { articleImages, articles, findArticle } from "@/app/data/stories";
+import { articleImages, articles, findArticle, companyStoryUpdates } from "@/app/data/stories";
 import { services, servicePath } from "@/app/data/services";
 import { brand, organization, origin, pageMetadata } from "@/app/data/site";
 

@@ -1,4 +1,3 @@
-import {companyStoryUpdates} from "./company-story-updates";
 import storyGallery from "./story-gallery.json" with { type: "json" };
 export type Section={heading:string;paragraphs:string[]};
 export type Article={slug:string;category:string;title:string;dek:string;date:string;hero:string;heroAlt?:string;heroCaption?:string;images:string[];sections:Section[];source?:{url:string;label:string};facts?:string[]};
@@ -42,6 +41,194 @@ export const articles:Article[]=[
 {slug:"meals-of-hope-community-program",category:"COMMUNITY",title:"Meals of Hope: DT Car joins the Philippine Army in community service",dek:"A DT Car charity activity, not a commercial project—bringing volunteers and service members together to support local communities.",date:"13 August 2026",hero:I("story-charity-team.jpeg"),images:[I("story-charity-group.jpeg"),I("story-community-drive.jpeg"),I("4A6EB230-AA4A-4E09-BD7F-1642C3B62615.jpeg"),I("9ADE0806-5C05-4EF1-B248-05A820732249.jpeg"),I("C9CE2C4F-FE6B-43C5-BFFA-8195FFC6F706.jpeg")],sections:[{heading:"Service beyond business",paragraphs:["The photographs with Philippine Army personnel document a DT Car charity activity. They are part of the company's community story, not a commercial or government contract.","Through Meals of Hope, volunteers joined local service members to prepare and distribute practical support."]},{heading:"Growing with the communities around us",paragraphs:["DT Car believes local partnership also means local responsibility. Community work allows the company and its people to contribute time, organization and resources beyond day-to-day business."]}]},
 {slug:"dt-tour-philippines-curated-journeys",category:"DT TOUR",title:"DT Tour: Philippines journeys designed around people, not rigid packages",dek:"Private transport, local support and flexible itineraries connect beaches, heritage towns, forests, hot springs and islands.",date:"13 August 2026",hero:travel[5],images:travel.filter((_,i)=>i!==5),facts:["Private itineraries","Local coordination","Nature, heritage and island experiences"],sections:[{heading:"The Philippines, paced for the traveler",paragraphs:["DT Tour develops flexible journeys for individuals, couples, families and groups. The team combines local knowledge, private transport and practical coordination around the experience the traveler wants.","The portfolio ranges from yacht journeys and water sports to heritage architecture, forest pools, waterfalls, mountain weather and coastal sunsets."]},{heading:"Nature, history and the water",paragraphs:["A single itinerary can move from the preserved architecture of Las Casas to clear forest water, from a sunset viewpoint to a day at sea. Each location has a different rhythm.","Transport and local assistance are part of the travel experience, not an afterthought. The goal is a journey that feels supported without losing spontaneity."]},{heading:"A page dedicated to travel",paragraphs:["DT Tour has its own official Facebook page for current programs, route ideas and direct enquiries. Travel imagery and stories are kept separate from vehicle delivery, infrastructure and fleet projects throughout this website."]}]}
 ];
+export const companyStoryUpdates:Record<string,Partial<Article>>={
+  "vinfast-authorized-workshop-network": {
+    "title": "Coordinating VinFast workshop and aftersales support",
+    "dek": "DT Car coordinates workshop and aftersales enquiries around the vehicle, location and work required. The receiving workshop confirms its scope and appointment.",
+    "facts": [
+      "Describe the concern",
+      "Agree the work order",
+      "Follow the case through"
+    ],
+    "sections": [
+      {
+        "heading": "Describe the concern",
+        "paragraphs": [
+          "Send the model, mileage, city and symptoms. Explain whether the vehicle can be driven and the downtime available."
+        ]
+      },
+      {
+        "heading": "Agree the work order",
+        "paragraphs": [
+          "Confirm the receiving workshop, contact, diagnostic step and estimate before authorising the work."
+        ]
+      },
+      {
+        "heading": "Follow the case through",
+        "paragraphs": [
+          "Parts, insurer approval and warranty assessment have separate requirements. Confirm completion, collection and the work recorded on the invoice."
+        ]
+      }
+    ]
+  },
+  "gsm-10000-vehicle-technology-rollout": {
+    "title": "Inside DT Car’s fleet installation workflow",
+    "dek": "Field coordination covers stickers, SIM-enabled dash cameras, taxi meters and software-related preparation. Different installation tasks are tracked separately by vehicle and batch.",
+    "facts": [
+      "Define the batch",
+      "Prepare the sequence",
+      "Record the work"
+    ],
+    "sections": [
+      {
+        "heading": "Define the batch",
+        "paragraphs": [
+          "Confirm the vehicle list, model mix, site, keys and access window. Separate each installation scope."
+        ]
+      },
+      {
+        "heading": "Prepare the sequence",
+        "paragraphs": [
+          "Agree equipment and material responsibility, approved placements, configuration and vehicle availability."
+        ]
+      },
+      {
+        "heading": "Record the work",
+        "paragraphs": [
+          "Agree per-vehicle checks, photographs, exceptions and client acceptance. Reconcile completed tasks against the relevant batch."
+        ]
+      }
+    ]
+  },
+  "vgreen-charging-network-philippines": {
+    "title": "How a charging location moves from proposal to project",
+    "dek": "DT Car supports V-Green site sourcing, owner liaison, technical surveys and construction coordination. Each location has its own commercial, technical and approval stages.",
+    "facts": [
+      "Submit a site brief",
+      "Review the location",
+      "Confirm the milestone"
+    ],
+    "sections": [
+      {
+        "heading": "Submit a site brief",
+        "paragraphs": [
+          "Provide a map pin, current photos, parking dimensions, access hours, owner contact and available electrical information."
+        ]
+      },
+      {
+        "heading": "Review the location",
+        "paragraphs": [
+          "Consider vehicle circulation, usable bays, power, flooding and property documents. A survey develops the site report, layout and materials scope."
+        ]
+      },
+      {
+        "heading": "Confirm the milestone",
+        "paragraphs": [
+          "Screening, an LOI, a signed lease, construction and commissioning are different stages. Request the written status for the specific location."
+        ]
+      },
+      {
+        "heading": "Read the status for the specific site",
+        "paragraphs": [
+          "Photographs document site and construction activities. They do not establish that a station is commissioned or open to the public. Ask for the current written milestone and approved responsibilities for the location being discussed."
+        ]
+      }
+    ]
+  },
+  "pre-owned-cars-professional-inspection": {
+    "title": "Used-car decisions start with the vehicle and its records",
+    "dek": "DT Car helps buyers and sellers move from an initial enquiry to a specific vehicle, an inspection and a documented offer.",
+    "facts": [
+      "For buyers",
+      "For sellers",
+      "For the transaction"
+    ],
+    "sections": [
+      {
+        "heading": "For buyers",
+        "paragraphs": [
+          "Share your budget, preferred models and viewing city. Request the exact year, variant, mileage, recent photographs and available records."
+        ]
+      },
+      {
+        "heading": "For sellers",
+        "paragraphs": [
+          "Send exterior, cabin and odometer photographs, known faults and ownership details. An initial review is followed by agreed inspection and document checks."
+        ]
+      },
+      {
+        "heading": "For the transaction",
+        "paragraphs": [
+          "Agree the written price, any lender settlement, transfer documents, payment method and handover arrangements before proceeding."
+        ]
+      },
+      {
+        "heading": "Photographs are the starting point",
+        "paragraphs": [
+          "Archive photographs show vehicles featured by DT Car and are not a live stock list. Ask for current availability, recent images and a viewing appointment for the exact unit before arranging a visit."
+        ]
+      }
+    ]
+  },
+  "vinfast-sales-and-customer-handover": {
+    "title": "VinFast sales: consultation, allocation and handover",
+    "dek": "DT Car coordinates product consultation, dealer quotations, viewing appointments and delivery follow-up for retail buyers and fleet teams.",
+    "facts": [
+      "Choose around your daily use",
+      "Confirm the written offer",
+      "Prepare the handover"
+    ],
+    "sections": [
+      {
+        "heading": "Choose around your daily use",
+        "paragraphs": [
+          "Share your city, passenger needs, daily distance and charging arrangements so the team can discuss suitable models and an appointment."
+        ]
+      },
+      {
+        "heading": "Confirm the written offer",
+        "paragraphs": [
+          "Check the exact variant, colour, battery arrangement and itemised charges. Reservation, financing approval and vehicle allocation are separate steps."
+        ]
+      },
+      {
+        "heading": "Prepare the handover",
+        "paragraphs": [
+          "Agree the receiving person, available documents, delivery location, vehicle orientation and aftersales contact."
+        ]
+      }
+    ]
+  },
+  "xentro-mall-fleet-installation": {
+    "title": "Coordinating vehicle installation work for Xentro Mall",
+    "dek": "DT Car coordinates sticker, SIM-enabled dash-camera and taxi-meter work for Xentro Mall, with each installation scope checked separately.",
+    "facts": [
+      "Define the batch",
+      "Prepare the sequence",
+      "Record the work"
+    ],
+    "sections": [
+      {
+        "heading": "Define the batch",
+        "paragraphs": [
+          "Confirm the vehicle list, model mix, site, keys and access window. Separate each installation scope."
+        ]
+      },
+      {
+        "heading": "Prepare the sequence",
+        "paragraphs": [
+          "Agree equipment and material responsibility, approved placements, configuration and vehicle availability."
+        ]
+      },
+      {
+        "heading": "Record the work",
+        "paragraphs": [
+          "Agree per-vehicle checks, photographs, exceptions and client acceptance. Reconcile completed tasks against the relevant batch."
+        ]
+      }
+    ]
+  }
+};
 for (const article of articles) { const update=companyStoryUpdates[article.slug]; if(update) Object.assign(article,update); }
 export const findArticle=(slug:string)=>articles.find(a=>a.slug===slug);
 const galleries: Record<string, string[]> = storyGallery;
