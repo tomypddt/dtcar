@@ -188,8 +188,8 @@
     "width": 590,
     "height": 382,
     "kind": "photo",
-    "source": "https://www.facebook.com/61550266324189/posts/122363330480008877/",
-    "credit": "DT Car Quality Car Manila · Facebook"
+    "source": "https://www.facebook.com/photo/?fbid=122140644153059737",
+    "credit": "DT Car 필리핀 명차 · Facebook"
   },
   "vinfast-demo-parking-space": {
     "src": "/images/editorial/vinfast-demo-parking-space-cover.webp",
@@ -330,12 +330,13 @@
     "kind": "photo"
   },
   "vinfast-service-records-resale": {
-    "src": "/images/editorial/vinfast-service-records-resale-cover.webp",
-    "alt": "Workshop consultation next to a vehicle on a lift",
-    "width": 1200,
-    "height": 800,
-    "source": "https://www.facebook.com/photo.php?fbid=122373360230008877",
-    "kind": "photo"
+    "src": "/images/editorial/guide-photos/dtc-img-00067.webp",
+    "alt": "VinFast dashboard with the odometer marked ODO and reading 26 km, beside the battery charge and remaining-range indicators.",
+    "width": 1440,
+    "height": 829,
+    "source": "https://www.facebook.com/photo/?fbid=122145641636953146",
+    "kind": "photo",
+    "credit": "Dong Huyen · Facebook"
   },
   "ev-workshop-repeat-visit": {
     "src": "/images/editorial/ev-workshop-repeat-visit-cover.webp",
@@ -485,7 +486,9 @@
     "kind": "photo",
     "alt": "Front exterior of a silver used car",
     "width": 750,
-    "height": 1000
+    "height": 1000,
+    "source": "https://www.facebook.com/photo/?fbid=1241942284364735&set=pb.100056469240178.-2207520000",
+    "credit": "Duong Nguyen · Facebook"
   },
   "green-gsm-missed-interview-filipino": {
     "src": "/images/editorial/green-gsm-missed-interview-filipino-cover.webp",
@@ -678,14 +681,18 @@
       "height": 1200,
       "source": "https://www.facebook.com/photo.php?fbid=122199019664953146",
       "credit": "Dong Huyen · Facebook"
-    }
+    },
+    "source": "https://www.facebook.com/photo/?fbid=122196074078953146",
+    "credit": "Dong Huyen · Facebook"
   },
   "vinfast-test-drive-metro-manila": {
     "src": "/images/editorial/vinfast-test-drive-metro-manila.webp",
     "kind": "photo",
     "alt": "VinFast display vehicles in a showroom",
     "width": 1200,
-    "height": 716
+    "height": 716,
+    "source": "https://www.facebook.com/photo/?fbid=758179470661393",
+    "credit": "DT Car Xe chất Philippines · Facebook"
   },
   "paano-mag-apply-green-gsm-taxi-driver": {
     "src": "/images/editorial/paano-mag-apply-green-gsm-taxi-driver-cover.webp",
@@ -724,7 +731,9 @@
     "kind": "photo",
     "alt": "Charging equipment with a cable and display",
     "width": 1200,
-    "height": 813
+    "height": 813,
+    "source": "https://www.facebook.com/photo/?fbid=122168231666747133&set=pb.61572413993211.-2207520000",
+    "credit": "Lisa Dong - DT Car · Facebook"
   },
   "ban-xe-cu-manila": {
     "src": "/images/editorial/ban-xe-cu-manila.webp",
@@ -1016,8 +1025,8 @@
     "width": 394,
     "height": 587,
     "kind": "photo",
-    "source": "https://www.facebook.com/61550266324189/posts/122363330480008877/",
-    "credit": "DT Car Quality Car Manila · Facebook"
+    "source": "https://www.facebook.com/photo/?fbid=122140644261059737",
+    "credit": "DT Car 필리핀 명차 · Facebook"
   },
   "don-san-bay-manila-hai-chuyen-bay": {
     "src": "/images/editorial/don-san-bay-manila-hai-chuyen-bay-cover.webp",
@@ -2341,7 +2350,8 @@
     "width": 443,
     "height": 590,
     "kind": "photo",
-    "credit": "DT Car · vehicle archive"
+    "credit": "DT Car Xe chất Philippines · Facebook",
+    "source": "https://www.facebook.com/photo/?fbid=958569007289104"
   },
   "toyota-avanza-or-innova-for-daily-pickups": {
     "src": "/images/ads/latest-used-cars/car-04.webp",
@@ -2389,7 +2399,8 @@
     "width": 590,
     "height": 394,
     "kind": "photo",
-    "credit": "Lisa Dong – DT Car · Facebook"
+    "credit": "Lisa Dong – DT Car · Facebook",
+    "source": "https://www.facebook.com/photo/?fbid=122191975430747133&set=pb.61572413993211.-2207520000"
   },
   "vf-3-price-with-battery-versus-subscription-over-three-years": {
     "src": "/images/ads/vinfast/vf3-cabin.webp",
@@ -2453,8 +2464,8 @@
     "width": 394,
     "height": 590,
     "kind": "photo",
-    "source": "https://www.facebook.com/61572413993211/posts/122184144518747133/",
-    "credit": "Lisa Dong – DT Car · Facebook"
+    "source": "https://www.facebook.com/photo/?fbid=122362071554008877",
+    "credit": "DT Car - Quality Car Manila · Facebook"
   },
   "limo-green-range-figures-for-a-loaded-passenger-route": {
     "src": "/images/ads/vinfast/limo-green-road.webp",
@@ -2518,7 +2529,7 @@
     "width": 1080,
     "height": 810,
     "kind": "photo",
-    "credit": "DT Tour · ảnh Lisa trong kho Ami chia sẻ",
+    "credit": "Du Lịch Philippines - DT Tour · Facebook",
     "inlinePhoto": {
       "src": "/images/editorial/guide-photos/dtcar-d3e10d07ad42742888.webp",
       "alt": "Chỗ ngồi có mái che nhìn ra cây xanh.",
@@ -2536,7 +2547,8 @@
         "source": "https://www.facebook.com/photo.php?fbid=122153735450780615",
         "credit": "DT Tour 菲信旅行社 · Facebook"
       }
-    ]
+    ],
+    "source": "https://www.facebook.com/photo/?fbid=122193696722790161"
   },
   "du-lich-boracay-ba-ngay-hai-dem-nen-dat-hoat-dong-ngay-nao": {
     "src": "/images/dt-tour/2025-26/boracay-18-c008d9654c.webp",
@@ -2690,7 +2702,7 @@
     "width": 1080,
     "height": 600,
     "kind": "photo",
-    "credit": "DT Tour · ảnh Lisa trong kho Ami chia sẻ",
+    "credit": "DT Tour · Facebook",
     "inlinePhoto": {
       "src": "/images/editorial/guide-photos/dtc-img-02512.webp",
       "alt": "Lối đi từ cầu tàu ra du thuyền ở vịnh Subic, nhìn từ phía khách lên tàu.",
@@ -2708,7 +2720,8 @@
         "source": "https://www.facebook.com/photo/?fbid=122134185380790161",
         "credit": "Du Lịch Philippines - DT Tour · Facebook"
       }
-    ]
+    ],
+    "source": "https://www.facebook.com/photo/?fbid=122102630102790161&set=pb.61573704839146.-2207520000"
   },
   "little-boracay-batangas-co-phu-hop-cho-chuyen-di-trong-ngay": {
     "src": "/images/dt-tour/2025-26/little-22-ccbce675e3.webp",
@@ -2716,7 +2729,7 @@
     "width": 787,
     "height": 1050,
     "kind": "photo",
-    "credit": "DT Tour · ảnh Lisa trong kho Ami chia sẻ",
+    "credit": "DT Car Xe chất Philippines · Facebook",
     "inlinePhoto": {
       "src": "/images/dt-tour/little-20.webp",
       "alt": "Bãi cát và biển Little Boracay, Batangas",
@@ -2724,7 +2737,8 @@
       "height": 1050,
       "source": "https://www.facebook.com/dulichphilippinesdttour",
       "credit": "DT Tour · album tư liệu Ami"
-    }
+    },
+    "source": "https://www.facebook.com/photo/?fbid=498472853298724"
   },
   "fortune-island-cho-doan-muon-chu-yeu-chup-anh": {
     "src": "/images/dt-tour/2025-26/cc-fortune-island-path-to-greece-412a543880.webp",
@@ -2770,12 +2784,12 @@
     "credit": "DT Tour · kho ảnh Ami chia sẻ"
   },
   "tour-tu-manila-di-boracay-khi-hai-gia-dinh-khac-ngan-sach": {
-    "src": "/images/dt-tour/2025-26/boracay-39-86848d2463.webp",
-    "alt": "Bữa ăn bên bãi biển trong album Boracay",
-    "width": 735,
-    "height": 980,
+    "src": "/images/editorial/guide-photos/dtc-img-02553.webp",
+    "alt": "Hai dãy phòng nhìn ra hồ bơi trong khu lưu trú thuộc bộ ảnh Boracay của DT Tour.",
+    "width": 972,
+    "height": 1200,
     "kind": "photo",
-    "credit": "DT Tour · kho ảnh Ami chia sẻ",
+    "credit": "Du Lịch Philippines - DT Tour · Facebook",
     "inlinePhoto": {
       "src": "/images/dt-tour/2025-26/boracay-23-4ca306cc62.webp",
       "alt": "Lối mua sắm trong album D’Mall ở Boracay",
@@ -2783,7 +2797,8 @@
       "height": 720,
       "source": "https://www.facebook.com/dulichphilippinesdttour",
       "credit": "DT Tour · kho ảnh Ami chia sẻ"
-    }
+    },
+    "source": "https://www.facebook.com/photo/?fbid=122143882124790161"
   },
   "bohol-va-cebu-cho-nhom-co-mot-nguoi-ve-som": {
     "src": "/images/dt-tour/2025-26/fb-bohol-pamilacan-shoreline-and-boats-abea6162ec.webp",
@@ -4296,8 +4311,8 @@
     "alt": "Green GSM fleet vehicles gathered on site.",
     "width": 1536,
     "height": 1152,
-    "source": "/news/gsm-10000-vehicle-technology-rollout/",
-    "credit": "DT Car project archive",
+    "source": "https://www.facebook.com/photo/?fbid=122127642206953146",
+    "credit": "Dong Huyen · Facebook",
     "kind": "photo",
     "inlinePhoto": {
       "src": "/images/editorial/guide-photos/dtcar-9ff18ddef21a3eeb23.webp",
@@ -4428,8 +4443,8 @@
     "alt": "Toàn cảnh hồ Taal nhìn từ Tagaytay",
     "width": 778,
     "height": 1050,
-    "source": "https://www.facebook.com/dulichphilippinesdttour",
-    "credit": "DT Tour · ảnh Lisa trong kho Ami chia sẻ",
+    "source": "https://www.facebook.com/photo.php?fbid=122189998706790161&set=pb.61573704839146.-2207520000&type=3",
+    "credit": "Du Lịch Philippines - DT Tour · Facebook",
     "kind": "photo"
   },
   "comparing-a-seven-seat-mpv-with-a-used-sedan-under-one-budget": {
