@@ -231,5 +231,16 @@ export const companyStoryUpdates:Record<string,Partial<Article>>={
 };
 for (const article of articles) { const update=companyStoryUpdates[article.slug]; if(update) Object.assign(article,update); }
 export const findArticle=(slug:string)=>articles.find(a=>a.slug===slug);
+export const travelPhotoCaptions: Record<string, string> = {
+  "/images/3B201622-AA7A-4A05-B30C-C22C209A3814.jpeg": "Trên tàu cùng bảng tên DT Tour.",
+  "/images/91526570-951A-4990-A2C8-BCAE9773E638.jpeg": "Lối đi giữa hai hồ nước được cây xanh bao quanh.",
+  "/images/5DADBE0B-BEDD-4ED2-8838-1DBAF10535DA.jpeg": "Thác nước ở cuối khe đá hẹp.",
+  "/images/263FB8F1-0B32-4CF2-A681-EB6CCCD9D434.jpeg": "Góc nhìn từ lối đi ven hồ về phía những tòa nhà đối diện.",
+  "/images/travel-05.jpeg": "Ngắm hoàng hôn từ ban công.",
+  "/images/A4857DB4-1CEC-48EB-85F1-563DD51DB9A0.jpeg": "Lối bậc thang giữa những bức tường nhiều màu.",
+  "/images/FB2022D8-E30A-4A48-A324-52203B363079.jpeg": "Dòng nước đổ qua bậc đá xuống hồ.",
+  "/images/360EFD10-780F-41E9-8A38-905566633118.jpeg": "Lối vào khu nghỉ giữa hàng thông.",
+  "/images/85F9AFEC-BC83-4902-8DDD-83A832C18996.jpeg": "Trải nghiệm mô tô nước ngoài vịnh."
+};
 const galleries: Record<string, string[]> = storyGallery;
 export const articleImages = (article: Article) => galleries[article.slug] ?? article.images.filter(src => src !== article.hero);

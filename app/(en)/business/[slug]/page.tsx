@@ -1,3 +1,4 @@
+import { businessPhotoStories } from "@/app/data/business-photo-stories";
 import BusinessStory from "@/app/components/BusinessStory";
 import {capabilityForService} from "@/app/data/business-capabilities";
 import PhotoCollection from "@/app/components/PhotoCollection";
@@ -30,6 +31,7 @@ export async function generateMetadata({ params }: Props) {
 export default async function ServicePage({ params }: Props) {
   const service = getService((await params).slug);
   const url = origin + servicePath(service.slug);
+  const photoStory = businessPhotoStories[service.slug];
   const related = services.find((item) => item.slug === service.related);
   const story = service.stories.length ? findArticle(service.stories[0]) : undefined;
   const comparison = service.comparison;
@@ -80,6 +82,7 @@ export default async function ServicePage({ params }: Props) {
           <div><strong>DT Car Philippines</strong><a href="tel:+639060185666">+63 906 018 5666</a><Link prefetch={false} href="/contact/">Contact and language options</Link></div>
         </aside>
       </div>
+    {photoStory && <PhotoCollection {...photoStory}/>}
     {capabilityForService[service.slug] && <BusinessStory showPhoto={!["vinfast-vf6-vf7-philippines","electric-fleet-quotation-philippines"].includes(service.slug)} area={capabilityForService[service.slug]}/>}
     </article>
   </SubPage>;

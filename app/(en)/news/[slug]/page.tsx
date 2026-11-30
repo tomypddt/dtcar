@@ -1,3 +1,5 @@
+import { businessPhotoStories } from "@/app/data/business-photo-stories";
+import PhotoCollection from "@/app/components/PhotoCollection";
 import {collection} from "@/app/data/photo-collection";
 import { galleryPreview } from "@/app/data/gallery";
 import { storySearchTitles, storySearchDescriptions } from "@/app/data/search-titles";
@@ -5,7 +7,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { SubPage } from "@/app/components/Subpage";
 import { JsonLd } from "@/app/components/JsonLd";
-import { articleImages, articles, findArticle, companyStoryUpdates } from "@/app/data/stories";
+import { articleImages, articles, findArticle, companyStoryUpdates, travelPhotoCaptions } from "@/app/data/stories";
 import { services, servicePath } from "@/app/data/services";
 import { brand, organization, origin, pageMetadata } from "@/app/data/site";
 
@@ -33,6 +35,7 @@ export default async function ArticlePage({ params }: Props) {
     ? {href:"https://m.me/dulichphilippinesdttour",label:"Lên lịch chuyến đi cùng DT Tour"}
     : service?.action ?? {href:"/contact/",label:"Choose a DT Car contact"};
   const url = origin + path;
+  const photoStory = businessPhotoStories[a.slug];
   return <SubPage vi={vi}>
     <JsonLd data={{
       "@type": "Article", "@id": url + "#article", mainEntityOfPage: url, url,
@@ -51,7 +54,8 @@ export default async function ArticlePage({ params }: Props) {
       <div className="magBody">{a.sections.map((section, i) => <section key={section.heading}><span className="sectionNo">{String(i + 1).padStart(2, "0")}</span><h2>{section.heading}</h2>{section.paragraphs.map((paragraph) => <p key={paragraph}>{paragraph}</p>)}</section>)}</div>
       {a.source && <p className="storyServiceLink"><a href={a.source.url}>{a.source.label}</a></p>}
       {service && <p className="storyServiceLink"><a href={servicePath(service.slug)}>{service.name} →</a></p>}
-      {articleImages(a).length > 0 && <section className="photoEssay"><header><p className="eyebrow">{vi?"GÓC ẢNH HÀNH TRÌNH":"PHOTO ESSAY"}</p><h2>{vi?"Từ kho ảnh DT Tour":"From the DT Car archive"}</h2></header><div className="photoMosaic">{articleImages(a).map((src, i) => <figure key={src + i} className={i % 7 === 0 ? "wide" : i % 5 === 0 ? "tall" : ""}><img src={galleryPreview(src)} alt={Object.values(collection).find(p=>p.src===src)?.caption ?? a.title + (vi?" — ảnh ":" — photograph ") + (i + 1)} loading="lazy" decoding="async"/><figcaption>{Object.values(collection).find(p=>p.src===src)?.caption ?? a.category + " · " + String(i + 1).padStart(2, "0")}</figcaption></figure>)}</div></section>}
+      {articleImages(a).length > 0 && <section className="photoEssay"><header><p className="eyebrow">{vi?"GÓC ẢNH HÀNH TRÌNH":"PHOTO ESSAY"}</p><h2>{vi?"Từ kho ảnh DT Tour":"From the DT Car archive"}</h2></header><div className="photoMosaic">{articleImages(a).map((src, i) => <figure key={src + i} className={i % 7 === 0 ? "wide" : i % 5 === 0 ? "tall" : ""}><img src={galleryPreview(src)} alt={travelPhotoCaptions[src] ?? Object.values(collection).find(p=>p.src===src)?.caption ?? a.title + (vi?" — ảnh ":" — photograph ") + (i + 1)} loading="lazy" decoding="async"/><figcaption>{travelPhotoCaptions[src] ?? Object.values(collection).find(p=>p.src===src)?.caption ?? a.category + " · " + String(i + 1).padStart(2, "0")}</figcaption></figure>)}</div></section>}
+    {photoStory && <PhotoCollection {...photoStory}/>}
       <section className="storyContact"><h2>{vi?"Liên hệ DT Tour":"Contact DT Car"}</h2><a href={action.href}>{action.label} →</a></section>
     </article>
   </SubPage>;
