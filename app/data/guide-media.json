@@ -125,25 +125,31 @@
     "kind": "photo"
   },
   "vinfast-vf9-price-philippines": {
-    "src": "/images/editorial/vinfast-vf9-price-philippines-cover.webp",
-    "alt": "Two supple rear passenger seats with a broad centre armrest inside a premium electric SUV, moody daylight and a minimalist pale cabin, no brand or claims.",
-    "width": 1200,
-    "height": 800,
-    "kind": "illustration"
+    "src": "/images/ads/vinfast/vf9-lisa-cover.webp",
+    "alt": "Lisa Dong in front of a VinFast VF 9.",
+    "width": 562,
+    "height": 1000,
+    "kind": "photo",
+    "source": "https://www.facebook.com/reel/2200267907224327/",
+    "credit": "DT Car · Facebook reel"
   },
   "vinfast-vf6-eco-plus-price": {
-    "src": "/images/editorial/vinfast-vf6-eco-plus-price-cover.webp",
-    "alt": "Two small automotive interior samples with contrasting upholstery textures placed on a clean consultation table, black steering wheel rim blurred in the background.",
+    "src": "/images/ads/vinfast/vf6-front.webp",
+    "alt": "Front three-quarter view of the VinFast VF 6.",
     "width": 1200,
-    "height": 800,
-    "kind": "illustration"
+    "height": 720,
+    "kind": "photo",
+    "source": "https://vinfastauto.ph/en/vf6",
+    "credit": "VinFast Philippines"
   },
   "vinfast-vf7-eco-plus-price": {
-    "src": "/images/editorial/vinfast-vf7-eco-plus-price-cover.webp",
-    "alt": "A driver trying the electric seat adjustment switches on the outer side of a premium SUV seat, low macro perspective, no branding.",
-    "width": 1200,
-    "height": 800,
-    "kind": "illustration"
+    "src": "/images/ads/vinfast/vf7-lisa-front.webp",
+    "alt": "Lisa Dong beside a VinFast VF 7.",
+    "width": 590,
+    "height": 382,
+    "kind": "photo",
+    "source": "https://www.facebook.com/61550266324189/posts/122363330480008877/",
+    "credit": "DT Car Quality Car Manila · Facebook"
   },
   "vinfast-demo-parking-space": {
     "src": "/images/editorial/vinfast-demo-parking-space-cover.webp",
@@ -852,11 +858,13 @@
     "kind": "photo"
   },
   "vinfast-vf7-family-test-drive-child-seats": {
-    "src": "/images/editorial/vinfast-vf7-family-test-drive-child-seats-cover.webp",
-    "alt": "Adults trying a child restraint in the rear seat of a parked SUV.",
-    "width": 1200,
-    "height": 800,
-    "kind": "illustration"
+    "src": "/images/ads/vinfast/vf7-lisa-cabin-portrait.webp",
+    "alt": "Lisa Dong seated inside a VinFast VF 7.",
+    "width": 394,
+    "height": 587,
+    "kind": "photo",
+    "source": "https://www.facebook.com/61550266324189/posts/122363330480008877/",
+    "credit": "DT Car Quality Car Manila · Facebook"
   },
   "don-san-bay-manila-hai-chuyen-bay": {
     "src": "/images/editorial/don-san-bay-manila-hai-chuyen-bay-cover.webp",
@@ -1318,11 +1326,13 @@
     "kind": "illustration"
   },
   "buying-a-used-car-with-a-changed-instrument-cluster": {
-    "src": "/images/editorial/buying-a-used-car-with-a-changed-instrument-cluster-cover.webp",
-    "alt": "A technician and owner check the instrument cluster from inside a car.",
-    "width": 1200,
-    "height": 800,
-    "kind": "illustration"
+    "src": "/images/collection/01879.webp",
+    "alt": "Driver controls and instrument panel",
+    "width": 960,
+    "height": 1280,
+    "kind": "photo",
+    "source": "https://www.facebook.com/photo/?fbid=958551900624148",
+    "credit": "DT Car · Facebook"
   },
   "used-cars-with-fresh-undercoating-what-should-the-inspection-cover": {
     "src": "/images/editorial/facebook-refresh/used-cars-with-fresh-undercoating-what-should-the-inspection-cover-cover.webp",
@@ -2149,7 +2159,15 @@
     "width": 735,
     "height": 980,
     "kind": "photo",
-    "credit": "DT Tour · kho ảnh Ami chia sẻ"
+    "credit": "DT Tour · kho ảnh Ami chia sẻ",
+    "inlinePhoto": {
+      "src": "/images/dt-tour/2025-26/boracay-16-085498a2dc.webp",
+      "alt": "Thuyền kéo dù trên biển Boracay",
+      "width": 1242,
+      "height": 933,
+      "source": "https://www.facebook.com/dulichphilippinesdttour",
+      "credit": "DT Tour · kho ảnh Ami chia sẻ"
+    }
   },
   "tour-el-nido-a-va-c-cho-nguoi-lan-dau-di-palawan": {
     "src": "/images/dt-tour/2025-26/fb-el-nido-cliffside-boats-0974c217ea.webp",
@@ -2167,7 +2185,15 @@
     "height": 980,
     "kind": "photo",
     "source": "https://www.facebook.com/photo?fbid=122191826420790161&set=pcb.122191826768790161",
-    "credit": "Page Du lịch Philippines – DT Tour"
+    "credit": "Page Du lịch Philippines – DT Tour",
+    "inlinePhoto": {
+      "src": "/images/dt-tour/coron-kayangan-lake.webp",
+      "alt": "Cảnh hồ Kayangan và núi đá vôi, Coron",
+      "width": 900,
+      "height": 675,
+      "source": "https://commons.wikimedia.org/wiki/File:Kayangan_Lake_in_Coron.jpg",
+      "credit": "Franz C. Trinidad"
+    }
   },
   "moalboal-nua-ngay-cho-nguoi-chi-muon-ngam-bien": {
     "src": "/images/dt-tour/2025-26/cebu-3-47d6f62660.webp",
@@ -2217,7 +2243,15 @@
     "width": 787,
     "height": 1050,
     "kind": "photo",
-    "credit": "DT Tour · ảnh Lisa trong kho Ami chia sẻ"
+    "credit": "DT Tour · ảnh Lisa trong kho Ami chia sẻ",
+    "inlinePhoto": {
+      "src": "/images/dt-tour/little-20.webp",
+      "alt": "Bãi cát và biển Little Boracay, Batangas",
+      "width": 627,
+      "height": 1050,
+      "source": "https://www.facebook.com/dulichphilippinesdttour",
+      "credit": "DT Tour · album tư liệu Ami"
+    }
   },
   "fortune-island-cho-doan-muon-chu-yeu-chup-anh": {
     "src": "/images/dt-tour/2025-26/cc-fortune-island-path-to-greece-412a543880.webp",
@@ -2242,7 +2276,15 @@
     "width": 735,
     "height": 980,
     "kind": "photo",
-    "credit": "DT Tour · kho ảnh Ami chia sẻ"
+    "credit": "DT Tour · kho ảnh Ami chia sẻ",
+    "inlinePhoto": {
+      "src": "/images/dt-tour/2025-26/boracay-23-4ca306cc62.webp",
+      "alt": "Lối mua sắm trong album D’Mall ở Boracay",
+      "width": 1080,
+      "height": 720,
+      "source": "https://www.facebook.com/dulichphilippinesdttour",
+      "credit": "DT Tour · kho ảnh Ami chia sẻ"
+    }
   },
   "bohol-va-cebu-cho-nhom-co-mot-nguoi-ve-som": {
     "src": "/images/dt-tour/2025-26/fb-bohol-pamilacan-shoreline-and-boats-abea6162ec.webp",
@@ -2286,18 +2328,30 @@
     "kind": "illustration"
   },
   "boracay-voi-tre-nho-va-xe-day-tu-caticlan": {
-    "src": "/images/editorial/boracay-voi-tre-nho-va-xe-day-tu-caticlan-illustration.webp",
-    "alt": "Xe đẩy trẻ em đã gấp gọn và vali tại khu chờ tàu.",
-    "width": 1200,
-    "height": 800,
-    "kind": "illustration"
+    "src": "/images/dt-tour/2025-26/fb-boracay-beach-from-veranda-3a01b0f38e.webp",
+    "alt": "Góc nhìn ra bãi biển Boracay từ hiên mái lá.",
+    "width": 787,
+    "height": 1050,
+    "kind": "photo",
+    "source": "https://www.facebook.com/photo?fbid=122191084772790161&set=pcb.122191084976790161",
+    "credit": "Page Du lịch Philippines – DT Tour"
   },
   "dat-tour-coron-khi-trong-nhom-co-nguoi-khong-boi": {
-    "src": "/images/editorial/dat-tour-coron-khi-trong-nhom-co-nguoi-khong-boi-illustration.webp",
-    "alt": "Khách mặc áo phao ngồi trên thuyền ngắm vịnh đá vôi.",
-    "width": 1200,
-    "height": 800,
-    "kind": "illustration"
+    "src": "/images/dt-tour/coron-twin-lagoon.webp",
+    "alt": "Thuyền trong làn nước ở Twin Lagoon, Coron",
+    "width": 690,
+    "height": 920,
+    "kind": "photo",
+    "source": "https://commons.wikimedia.org/wiki/File:Twin_Lagoon_of_Coron_Island.jpg",
+    "credit": "MikelleBandin",
+    "inlinePhoto": {
+      "src": "/images/dt-tour/2025-26/cc-coron-malcapuya-island-a2b1e8f992.webp",
+      "alt": "Bãi biển trên đảo Malcapuya, Coron",
+      "width": 1080,
+      "height": 759,
+      "source": "https://commons.wikimedia.org/wiki/File:Malcapuya_Island,_Palawan,_Philippines.jpg",
+      "credit": ". Ray in Manila"
+    }
   },
   "preparing-for-a-commercial-charger-site-survey": {
     "src": "/images/collection/05147.webp",
@@ -3099,7 +3153,15 @@
     "credit": "DT Tour · Facebook",
     "kind": "photo",
     "width": 960,
-    "height": 1280
+    "height": 1280,
+    "inlinePhoto": {
+      "src": "/images/dt-tour/2025-26/cebu-4-eb869ff586.webp",
+      "alt": "Rùa biển trong album lặn Cebu",
+      "width": 670,
+      "height": 1050,
+      "source": "https://www.facebook.com/dulichphilippinesdttour",
+      "credit": "DT Tour · kho ảnh Ami chia sẻ"
+    }
   },
   "coron-activity-options-field-guide": {
     "src": "/images/editorial/guide-expansion/coron-activity-options-field-guide.webp",
@@ -3108,7 +3170,15 @@
     "credit": "DT Tour · Facebook",
     "kind": "photo",
     "width": 930,
-    "height": 1400
+    "height": 1400,
+    "inlinePhoto": {
+      "src": "/images/dt-tour/2025-26/cc-coron-barracuda-lake-176e1f7161.webp",
+      "alt": "Hồ Barracuda giữa vách đá, Coron",
+      "width": 1080,
+      "height": 810,
+      "source": "https://commons.wikimedia.org/wiki/File:Barracuda_Lake_(Coron,_Palawan;_03-17-2024).jpg",
+      "credit": "Patrickroque01"
+    }
   },
   "seven-seater-owner-photos-prep-field-guide": {
     "src": "/images/editorial/facebook-refresh/seven-seater-owner-photos-prep-field-guide-cover.webp",
@@ -3197,7 +3267,15 @@
     "height": 721,
     "source": "https://www.facebook.com/photo.php?fbid=122154950930780615",
     "credit": "DT Tour 菲信旅行社 · Facebook",
-    "kind": "photo"
+    "kind": "photo",
+    "inlinePhoto": {
+      "src": "/images/dt-tour/2025-26/boracay-10-8dc2f649c3.webp",
+      "alt": "Cánh diều trên bờ biển Boracay",
+      "width": 789,
+      "height": 1050,
+      "source": "https://www.facebook.com/dulichphilippinesdttour",
+      "credit": "DT Tour · kho ảnh Ami chia sẻ"
+    }
   },
   "what-to-photograph-at-a-second-hand-vehicle-inspection": {
     "src": "/images/editorial/facebook-refresh/what-to-photograph-at-a-second-hand-vehicle-inspection-cover.webp",
@@ -3296,6 +3374,148 @@
     "height": 1400,
     "source": "https://www.facebook.com/photo.php?fbid=122193318620790161",
     "credit": "Du Lịch Philippines - DT Tour · Facebook",
+    "kind": "photo"
+  },
+  "booking-vf-3-and-vf-5-back-to-back": {
+    "src": "/images/collection/13148.webp",
+    "alt": "VF 3 vehicles in multiple colours",
+    "width": 1500,
+    "height": 1002,
+    "source": "https://www.facebook.com/photo/?fbid=122174663588747133&set=pb.61572413993211.-2207520000",
+    "credit": "DT Car · Facebook",
+    "kind": "photo"
+  },
+  "comparing-a-used-xpander-and-a-seven-seat-suv": {
+    "src": "/images/collection/00359.webp",
+    "alt": "Toyota Fortuner exterior",
+    "width": 768,
+    "height": 1024,
+    "source": "https://www.facebook.com/photo/?fbid=122104525923548166",
+    "credit": "DT Car · Facebook",
+    "kind": "photo"
+  },
+  "requesting-a-vinfast-maintenance-estimate-in-metro-manila": {
+    "src": "/images/collection/02090.webp",
+    "alt": "A conversation on the workshop floor",
+    "width": 1500,
+    "height": 1000,
+    "source": "https://www.facebook.com/photo/?fbid=942519135560758",
+    "credit": "DT Car · Facebook",
+    "kind": "photo"
+  },
+  "an-ev-charger-installation-enquiry-for-a-philippine-property": {
+    "src": "/images/story-charger-install.jpeg",
+    "alt": "On-site work for an EV charging installation.",
+    "width": 1536,
+    "height": 2048,
+    "source": "/news/vgreen-charging-network-philippines/",
+    "credit": "DT Car project archive",
+    "kind": "photo"
+  },
+  "comparing-two-possible-ev-charging-sites-for-a-landlord": {
+    "src": "/images/story-charger-build.jpeg",
+    "alt": "Work in progress at a charging infrastructure site.",
+    "width": 1152,
+    "height": 2048,
+    "source": "/news/vgreen-charging-network-philippines/",
+    "credit": "DT Car project archive",
+    "kind": "photo"
+  },
+  "budgeting-depot-time-for-taxi-meter-installations": {
+    "src": "/images/story-gsm-fleet.jpeg",
+    "alt": "Green GSM fleet vehicles gathered on site.",
+    "width": 1536,
+    "height": 1152,
+    "source": "/news/gsm-10000-vehicle-technology-rollout/",
+    "credit": "DT Car project archive",
+    "kind": "photo"
+  },
+  "nguoi-moi-familiar-car-seating-field-guide": {
+    "src": "/images/collection/01880.webp",
+    "alt": "Front seats and centre console",
+    "width": 960,
+    "height": 1280,
+    "source": "https://www.facebook.com/photo/?fbid=958551923957479",
+    "credit": "DT Car · Facebook",
+    "kind": "photo"
+  },
+  "boracay-hay-el-nido-cho-doan-tu-tp-hcm-co-nguoi-lon-tuoi": {
+    "src": "/images/dt-tour/2025-26/fb-boracay-palm-lined-white-sand-5c53956ef1.webp",
+    "alt": "Bãi cát trắng và hàng dừa nghiêng bên bờ biển Boracay.",
+    "width": 787,
+    "height": 1050,
+    "source": "https://www.facebook.com/photo?fbid=122191084616790161&set=pcb.122191084976790161",
+    "credit": "Page Du lịch Philippines – DT Tour",
+    "kind": "photo"
+  },
+  "tour-cebu-va-bohol-cho-doan-viet-di-bang-pha": {
+    "src": "/images/dt-tour/2025-26/cebu-9-3f91411e9a.webp",
+    "alt": "Thánh giá Magellan và trần nhà vòm ở Cebu City",
+    "width": 612,
+    "height": 459,
+    "source": "https://www.facebook.com/dulichphilippinesdttour",
+    "credit": "DT Tour · kho ảnh Ami chia sẻ",
+    "kind": "photo",
+    "inlinePhoto": {
+      "src": "/images/dt-tour/2025-26/cc-bohol-chocolate-hills-c30996fff7.webp",
+      "alt": "Toàn cảnh Chocolate Hills, Bohol",
+      "width": 1080,
+      "height": 720,
+      "source": "https://commons.wikimedia.org/wiki/File:Bohol%27s_Chocolate_Hills.jpg",
+      "credit": "rogel tura"
+    }
+  },
+  "bohol-mot-ngay-cho-gia-dinh-dang-nghi-o-panglao": {
+    "src": "/images/dt-tour/2025-26/cc-bohol-loboc-tarsier-1d0aea414b.webp",
+    "alt": "Khỉ lùn tarsier ở Bohol",
+    "width": 1250,
+    "height": 833,
+    "source": "https://commons.wikimedia.org/wiki/File:Tarsier_in_Bohol,_Philippines.jpg",
+    "credit": "FroyR",
+    "kind": "photo"
+  },
+  "di-el-nido-qua-puerto-princesa-nen-tinh-ngay-dau-the-nao": {
+    "src": "/images/dt-tour/2025-26/fb-el-nido-boat-toward-palms-5da6e2a665.webp",
+    "alt": "Góc nhìn từ mũi thuyền về bãi cát và hàng dừa ở El Nido.",
+    "width": 735,
+    "height": 980,
+    "source": "https://www.facebook.com/photo?fbid=122191826462790161&set=pcb.122191826768790161",
+    "credit": "Page Du lịch Philippines – DT Tour",
+    "kind": "photo",
+    "inlinePhoto": {
+      "src": "/images/dt-tour/2025-26/cc-el-nido-nacpan-beach-e1e4c0e6dd.webp",
+      "alt": "Bãi biển Nacpan, El Nido",
+      "width": 1080,
+      "height": 810,
+      "source": "https://commons.wikimedia.org/wiki/File:Nacpan_Beach_in_El_Nido.jpg",
+      "credit": "Micluna"
+    }
+  },
+  "boracay-meal-time-field-guide": {
+    "src": "/images/dt-tour/2025-26/boracay-5-f9f4f135a6.webp",
+    "alt": "Bộ ảnh các món ăn và điểm dừng ở Boracay",
+    "width": 1080,
+    "height": 764,
+    "source": "https://www.facebook.com/dulichphilippinesdttour",
+    "credit": "DT Tour · kho ảnh Ami chia sẻ",
+    "kind": "photo"
+  },
+  "el-nido-activity-options-field-guide": {
+    "src": "/images/dt-tour/2025-26/cc-el-nido-small-lagoon-de867341e0.webp",
+    "alt": "Vách đá và làn nước ở Small Lagoon, El Nido",
+    "width": 1080,
+    "height": 810,
+    "source": "https://commons.wikimedia.org/wiki/File:Small_Lagoon,_El_Nido,_Philippines_(36910469846).jpg",
+    "credit": "Fabio Achilli",
+    "kind": "photo"
+  },
+  "tagaytay-activity-options-field-guide": {
+    "src": "/images/dt-tour/2025-26/tagaytay-6-b6551a20a2.webp",
+    "alt": "Toàn cảnh hồ Taal nhìn từ Tagaytay",
+    "width": 778,
+    "height": 1050,
+    "source": "https://www.facebook.com/dulichphilippinesdttour",
+    "credit": "DT Tour · ảnh Lisa trong kho Ami chia sẻ",
     "kind": "photo"
   }
 }
