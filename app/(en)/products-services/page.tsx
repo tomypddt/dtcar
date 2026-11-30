@@ -1,3 +1,5 @@
+import PhotoCollection from "@/app/components/PhotoCollection";
+import { photoGroups, servicePhotoGroups } from "@/app/data/photo-collection";
 import Link from "next/link";
 import { SubPage } from "@/app/components/Subpage";
 import { adHubPath, adImage, adPath } from "@/app/data/ad-landings";
@@ -61,5 +63,5 @@ export default function ProductsServices() {
       ["Fleet & installation projects","Discuss vehicle preparation, installation scope and field coordination.","/projects/","/images/refresh/fleet-technical.webp"],
       ["Charging-site proposals","Share a location for screening and technical assessment.","/business/vgreen-charging-site-proposal/","/images/vgreen-site.jpeg"],
     ].map(([title,description,href,image])=><Link className={styles.card} href={href} key={href}><img src={image} alt={title} loading="lazy" width={1200} height={720}/><div><h3>{title}</h3><p>{description}</p><span>Explore service →</span></div></Link>)}</div></section>
-  </div></SubPage>;
+  <PhotoCollection ids={[13147,358,2089,1915,5148,15047]} title="Explore through photographs." intro="A selection across our automotive, workshop, fleet, charging and travel channels."/></div></SubPage>;
 }

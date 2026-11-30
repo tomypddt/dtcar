@@ -1,3 +1,5 @@
+import PhotoCollection from "@/app/components/PhotoCollection";
+import { photoGroups, servicePhotoGroups } from "@/app/data/photo-collection";
 import {serviceSearchDescriptions} from "@/app/data/search-titles";
 import Link from "next/link";
 import { notFound } from "next/navigation";
@@ -56,6 +58,7 @@ export default async function ServicePage({ params }: Props) {
         </div>
         <img src={service.image} alt="" fetchPriority="high" />
       </header>
+      {servicePhotoGroups[service.slug] && <PhotoCollection ids={photoGroups[servicePhotoGroups[service.slug]]} title="A closer look" intro={servicePhotoGroups[service.slug] === "used" ? "Vehicle photographs from our public channels. Ask the team for current stock, condition and availability." : "Photographs from DT Car and our public business channels."}/> }
       <div className="guideLayout">
         <div className="guideContent">
           {service.filipino && <p className="guideFilipino" lang="fil">{service.filipino}</p>}

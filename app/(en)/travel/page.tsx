@@ -1,3 +1,5 @@
+import PhotoCollection from "@/app/components/PhotoCollection";
+import { photoGroups, servicePhotoGroups } from "@/app/data/photo-collection";
 import EditorialHero from "@/app/components/EditorialHero";
 import JournalTourList from "./JournalTourList";
 import TravelJournal from "./TravelJournal";
@@ -20,6 +22,7 @@ export const metadata = pageMetadata({
 export default function TravelPage(){return <SubPage>
   <EditorialHero label="DT TOUR · PHILIPPINES" title="A journey that feels like yours." text="Island days, mountain escapes and time together. Discover our Philippine itineraries, with private transport and local trip coordination." image="/images/BEBB1179-9D48-4222-B07C-FAAD69DE40F0.jpeg" caption="On board a yacht in the Philippines" action="Explore our itineraries" href="#itineraries" tone="travel"/>
   <section className="detailIntro"><p className="eyebrow">TRAVEL WITH DT TOUR</p><div><h2>Real places. Thoughtful itineraries. Local support.</h2><p>DT Tour plans complete Philippines experiences for Vietnamese, Chinese and international guests. Our team coordinates itineraries, private transport, local assistance and activity reservations around the way each guest wants to travel.</p><a className="primary darkPrimary" target="_blank" rel="noreferrer" href="https://m.me/dulichphilippinesdttour">Plan a trip on Messenger</a><p lang="vi"><a href="#gia-tour"><strong>Xem giá tour khởi điểm ↓</strong></a></p></div></section>
+  <PhotoCollection ids={photoGroups.travel} title="Find your kind of escape." intro="Coastal views, lagoon journeys, yacht days and moments along the way — selected from DT Tour’s photographs. Share the experiences you like when requesting your itinerary."/>
   <TravelJournal/>
   <div id="itineraries"><JournalTourList/></div>
   <section className="detailGrid"><article><span>01</span><h3>Heritage &amp; culture</h3><p>Historic architecture, local food and flexible private-day itineraries.</p></article><article><span>02</span><h3>Nature &amp; highlands</h3><p>Waterfalls, forest pools, hot springs and cool-weather retreats.</p></article><article><span>03</span><h3>Islands &amp; the sea</h3><p>Yachts, beaches, water activities and coastal escapes planned end to end.</p></article></section>

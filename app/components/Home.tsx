@@ -1,6 +1,7 @@
 "use client";
 
 import Link from "next/link";
+import PhotoCollection from "./PhotoCollection";
 
 import { useState } from "react";
 
@@ -33,6 +34,7 @@ export default function Home({ stories }: { stories: StoryLink[] }) {
         ["Philippines, with DT Tour","Private trips, local transport and itineraries shaped around your group and travel dates.","/images/ads/tour-philippines.webp","/products-services/tour-philippines/","Plan your trip"],
         ["Workshop & fleet support","Coordinate maintenance, repairs and vehicle preparation with the right service team.","/images/refresh/workshop.webp","/business/vinfast-workshop-service/","Discuss your service needs"],
       ].map(([title,text,image,href,label])=><Link className="serviceTile" href={href} key={title}><img src={image} alt={title} loading="lazy"/><div><h3>{title}</h3><p>{text}</p><span>{label} →</span></div></Link>)}</div></section>
+      <PhotoCollection ids={[13148,360,2091,5147,2891,15061]} title="See more of DT Car." intro="Vehicles, people, workshop activity, charging sites and Philippine journeys — explore the details behind each part of our business."/>
       <section className="homeProcess"><p className="eyebrow light">A CLEAR NEXT STEP</p><h2>Tell us what you need.<br/>We’ll help with the details.</h2><div className="processGrid"><article><span>01 / YOUR BRIEF</span><h3>Start a conversation</h3><p>Share your preferred service, location, timing and budget. Choose the language you feel most comfortable with.</p></article><article><span>02 / YOUR OPTIONS</span><h3>Confirm the scope</h3><p>Review the vehicle, itinerary or service proposal. Ask for current availability and a written breakdown before deciding.</p></article><article><span>03 / YOUR NEXT STEP</span><h3>Arrange it together</h3><p>Agree on your appointment, documents and next steps with the team responsible for your request.</p></article></div></section>
       <section className="projects section" id="projects"><div className="sectionHead"><div><p className="eyebrow">SELECTED PROJECTS</p><h2>Partnerships that move markets.</h2></div><p>From agreements to deployment, our teams turn plans into measurable operations.</p></div><div className="projectGrid">{projects.map((item) => <article key={item.tag} className="projectCard"><div className="projectImage" style={{backgroundImage:`url('${item.image}')`}}/><div className="projectBody"><span>{item.tag}</span><h3>{item.title}</h3><p>{item.text}</p><a href={`/projects/#${item.tag.toLowerCase().replace(" ", "-")}`}>Explore the {item.tag} project →</a></div></article>)}</div></section>
       <section className="process"><div className="processImage"/><div className="processBody"><p className="eyebrow light">HOW WE WORK</p><h2>From opportunity<br/>to operation.</h2><ol><li><span>01</span><div><strong>Understand</strong><p>Local insight, partner objectives and market realities.</p></div></li><li><span>02</span><div><strong>Build</strong><p>Teams, sites, systems and detailed deployment plans.</p></div></li><li><span>03</span><div><strong>Deliver</strong><p>Hands-on execution with accountable field operations.</p></div></li></ol></div></section>
