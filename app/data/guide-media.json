@@ -1624,7 +1624,18 @@
     "height": 1280,
     "kind": "photo",
     "source": "https://www.facebook.com/photo/?fbid=958551900624148",
-    "credit": "DT Car · Facebook"
+    "credit": "DT Car · Facebook",
+    "additionalPhotos": [
+      {
+        "src": "/images/collection/02023.webp",
+        "source": "https://www.facebook.com/photo/?fbid=874022359077103",
+        "width": 1400,
+        "height": 933,
+        "alt": "The digital instrument cluster photographed from the driver’s seat.",
+        "credit": "DT Car · Facebook",
+        "sectionHeading": "Last recorded mileage"
+      }
+    ]
   },
   "used-cars-with-fresh-undercoating-what-should-the-inspection-cover": {
     "src": "/images/editorial/facebook-refresh/used-cars-with-fresh-undercoating-what-should-the-inspection-cover-cover.webp",
@@ -6035,6 +6046,42 @@
     "height": 900,
     "source": "https://www.facebook.com/photo.php?fbid=122377258742008877",
     "alt": "Side view of a white Toyota Fortuner showing the front and rear tyres on the same side.",
+    "kind": "photo"
+  },
+  "a-fleet-repair-ticket-after-an-installation-fails-acceptance": {
+    "src": "/images/collection/00017.webp",
+    "source": "https://www.facebook.com/photo/?fbid=122174414030953146",
+    "width": 1320,
+    "height": 1122,
+    "alt": "A laptop set up in front of a turquoise fleet vehicle during technical work.",
+    "credit": "DT Car · Facebook",
+    "kind": "photo"
+  },
+  "how-to-read-vinfast-charging-session-charges": {
+    "src": "/images/collection/00034.webp",
+    "source": "https://www.facebook.com/photo/?fbid=122153654012953146",
+    "width": 1326,
+    "height": 838,
+    "alt": "Outdoor charging equipment, with cables and connectors visible on the right.",
+    "credit": "DT Car · Facebook",
+    "kind": "photo"
+  },
+  "comparing-two-estimates-for-the-same-ev-warning": {
+    "src": "/images/collection/00071.webp",
+    "source": "https://www.facebook.com/photo/?fbid=122145641780953146",
+    "width": 1400,
+    "height": 788,
+    "alt": "The underside of an electric vehicle, with the drive assembly and orange high-voltage cables in view.",
+    "credit": "DT Car · Facebook",
+    "kind": "photo"
+  },
+  "vf-3-service-distance-field-guide": {
+    "src": "/images/collection/01954.webp",
+    "source": "https://www.facebook.com/photo/?fbid=737501272729213",
+    "width": 1050,
+    "height": 1400,
+    "alt": "A row of VinFast VF 3s parked along the street.",
+    "credit": "DT Car · Facebook",
     "kind": "photo"
   }
 }
