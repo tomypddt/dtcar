@@ -3379,7 +3379,18 @@
       "height": 1024,
       "source": "https://www.facebook.com/photo.php?fbid=958570213955650",
       "credit": "DT Car · Facebook"
-    }
+    },
+    "additionalPhotos": [
+      {
+        "src": "/images/editorial/guide-photos/dtcar-8ba3b66a1ef4fad40c.webp",
+        "width": 900,
+        "height": 1200,
+        "source": "https://www.facebook.com/photo.php?fbid=122148661215059737",
+        "alt": "Doorway view of a Toyota driver's seat showing its outer bolster, adjustment lever and lower rail.",
+        "credit": "DT Car 필리핀 명차 · Facebook",
+        "sectionHeading": "Can I ask for a better interior photo before driving to the viewing?"
+      }
+    ]
   },
   "manila-used-sedan-night-view-repeat-in-daylight": {
     "src": "/images/editorial/market-expansion/manila-used-sedan-night-view-repeat-in-daylight-cover.webp",
@@ -5997,6 +6008,33 @@
     "height": 720,
     "alt": "Black VinFast MPV 7 photographed from the front quarter on display.",
     "source": "https://www.facebook.com/photo.php?fbid=122371525124008877",
+    "kind": "photo"
+  },
+  "pickup-owner-photos-prep-field-guide": {
+    "src": "/images/editorial/guide-photos/dtcar-40113815c6b642f6eb.webp",
+    "width": 1200,
+    "height": 900,
+    "source": "https://www.facebook.com/photo.php?fbid=122147358747059737",
+    "alt": "View from the tailgate of a VinFast Wild display pickup, showing the full cargo bed.",
+    "credit": "DT Car 필리핀 명차 · Facebook",
+    "kind": "photo",
+    "additionalPhotos": [
+      {
+        "src": "/images/editorial/selling-a-pickup-with-a-business-logo-in-the-philippines-cover.webp",
+        "width": 900,
+        "height": 1200,
+        "source": "https://www.facebook.com/photo.php?fbid=122374363160008877",
+        "alt": "Closer view of the same pickup bed showing the stamped front wall and floor ribs.",
+        "sectionHeading": "What to send before the appointment"
+      }
+    ]
+  },
+  "seven-seater-sidewall-condition-field-guide": {
+    "src": "/images/editorial/car-appraisal-before-an-overseas-move-what-if-your-moving-date-changes-cover.webp",
+    "width": 1200,
+    "height": 900,
+    "source": "https://www.facebook.com/photo.php?fbid=122377258742008877",
+    "alt": "Side view of a white Toyota Fortuner showing the front and rear tyres on the same side.",
     "kind": "photo"
   }
 }
