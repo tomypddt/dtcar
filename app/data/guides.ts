@@ -17,7 +17,7 @@ import practicalGuides from "./practical-guides.json";
 import fieldGuides from "./field-guides.json";
 
 type InlinePhoto = { src: string; alt: string; source: string; credit?: string; width?: number; height?: number };
-export type Guide = { photoCredit?: string; updated?: string; photoWidth?: number; photoHeight?: number; photoKind?: string; inlinePhoto?: InlinePhoto; enquiry?: string; photoAlt?: string; photoSource?: string; photo?: string; slug: string; title: string; description: string; category: string; service: string; summary: string; sections: { heading: string; paragraphs: string[] }[]; checklist: string[]; references: { label: string; href: string }[]; lang: string; related: string[]; date: string };
+export type Guide = { photoCredit?: string; updated?: string; photoWidth?: number; photoHeight?: number; photoKind?: string; inlinePhoto?: InlinePhoto; additionalPhotos?: InlinePhoto[]; enquiry?: string; photoAlt?: string; photoSource?: string; photo?: string; slug: string; title: string; description: string; category: string; service: string; summary: string; sections: { heading: string; paragraphs: string[] }[]; checklist: string[]; references: { label: string; href: string }[]; lang: string; related: string[]; date: string };
 const content: Guide[] = [
   ...marketGuides,
   ...vExpansion,
@@ -1176,7 +1176,7 @@ const content: Guide[] = [
     "date": "2026-11-25"
   }
 ];
-const covers: Record<string, { src: string; alt: string; source?: string; credit?: string; kind: string; width: number; height: number; inlinePhoto?: InlinePhoto }> = media;
+const covers: Record<string, { src: string; alt: string; source?: string; credit?: string; kind: string; width: number; height: number; inlinePhoto?: InlinePhoto; additionalPhotos?: InlinePhoto[] }> = media;
 const detailGraphics: Record<string, { title: string; context: string; scenario: string; action: string }> = expansionArt;
 const answersByGuide: Record<string, Guide["sections"]> = enquiryAnswers;
 const linksByGuide: Record<string, string[]> = readingLinks;
@@ -1210,6 +1210,7 @@ export const guides = content.map(original => {
     photoWidth: cover?.width ?? 1200,
     photoHeight: cover?.height ?? 800,
     inlinePhoto: cover?.inlinePhoto ?? graphics,
+    additionalPhotos: cover?.additionalPhotos ?? [],
   };
 });
 export const guidePath = (slug: string) => `/guides/${slug}/`;

@@ -55,6 +55,11 @@ export default async function GuidePage({params}: Props) {
  const references = g.references.filter(reference =>
    !closed || !/m\.me|platform\.greengsm|facebook\.com/.test(reference.href)
  );
+ const supportingPhotos = [g.inlinePhoto, ...g.additionalPhotos].filter(photo => photo !== undefined);
+ const photoAtSection = supportingPhotos.map((photo, index) => ({
+   photo,
+   section: Math.min(index + 1, Math.max(0, g.sections.length - 1)),
+ }));
  const structuredData = {
    "@graph": [
      {
@@ -103,10 +108,12 @@ export default async function GuidePage({params}: Props) {
  {closed && <p><strong>{g.lang === "fil-PH" ? "Makasaysayang gabay · Dating proseso bago isinara ang intake" : "Archive · The sections below describe the previous programme"}</strong></p>}
  <nav className="articleContents" aria-label={labels.contents}><strong>{labels.contents}</strong><ol>{g.sections.map((s,i)=><li key={s.heading}><a href={'#section-'+i}>{s.heading}</a></li>)}</ol></nav>
 
- {g.sections.map((s,i)=><section id={'section-'+i} key={s.heading}><h2>{s.heading}</h2>{s.paragraphs.map(p=><p key={p}>{p}</p>)}{i === 1 && g.inlinePhoto && <figure className="checklistGraphic supportingVisual">
-   <img src={g.inlinePhoto.src} alt={g.inlinePhoto.alt} width={g.inlinePhoto.width} height={g.inlinePhoto.height} loading="lazy" decoding="async" />
-   <figcaption><a href={g.inlinePhoto.source}>{g.inlinePhoto.credit ?? (isTravel ? "DT Tour · Facebook" : "DT Car · Facebook")}</a></figcaption>
- </figure>}</section>)}
+ {g.sections.map((s,i)=><section id={'section-'+i} key={s.heading}><h2>{s.heading}</h2>{s.paragraphs.map(p=><p key={p}>{p}</p>)}{photoAtSection.filter(item => item.section === i).map(({ photo }) => (
+   <figure className="checklistGraphic supportingVisual" key={photo.src}>
+     <img src={photo.src} alt={photo.alt} width={photo.width} height={photo.height} loading="lazy" decoding="async" />
+     <figcaption><a href={photo.source}>{photo.credit ?? (isTravel ? "DT Tour · Facebook" : "DT Car · Facebook")}</a></figcaption>
+   </figure>
+ ))}</section>)}
  {g.checklist.length > 0 && <section className="takeaway"><h2>{labels.checklist}</h2><ul>{g.checklist.map(c=><li key={c}>{c}</li>)}</ul></section>}
  {references.length>0&&<section className="sourceList"><h2>{labels.sources}</h2><ul>{references.map(r=><li key={r.href}><a href={r.href}>{r.label}</a></li>)}</ul><p>{labels.checked} · {formattedDate}</p></section>}
  <section><h2>{labels.next}</h2>{!closed && !g.enquiry && actionText && <p>{actionText}</p>}<a className="guideAction" href={closed ? servicePath(g.service) : g.enquiry ? enquiryLink : action.href} data-enquiry-service={g.enquiry ? g.service : undefined}>{closed ? (g.lang === "fil-PH" ? "Tingnan ang kasalukuyang status" : "Check current programme status") : g.enquiry ? salesLabel : action.label} →</a></section>

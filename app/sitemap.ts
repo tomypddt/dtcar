@@ -26,6 +26,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
       const languages = guideAlternates(guide.slug);
       const images = [origin + guide.photo];
       if (guide.inlinePhoto) images.push(origin + guide.inlinePhoto.src);
+      images.push(...guide.additionalPhotos.map(photo => origin + photo.src));
       return {
         url: origin + guidePath(guide.slug),
         lastModified: guide.updated ?? guide.date,
