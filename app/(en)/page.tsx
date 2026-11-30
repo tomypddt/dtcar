@@ -5,7 +5,7 @@ import { brand, organization, origin, pageMetadata } from "@/app/data/site";
 
 export const metadata = pageMetadata({
   path: "/",
-  title: "DT Car Philippines | VinFast, Used Cars & Fleet Services",
+  title: "DT Car | VinFast, Used Cars & Fleet Services",
   description: "Explore VinFast models, buy or sell a used car, or book a private Philippine tour with DT Car in Metro Manila.",
 });
 

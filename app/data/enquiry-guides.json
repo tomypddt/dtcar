@@ -7857,8 +7857,8 @@
   },
   {
     "slug": "contacting-dt-car-philippines-about-buying-or-selling-a-car",
-    "title": "Contacting DT Car Philippines about buying or selling a car",
-    "category": "DT Car Philippines",
+    "title": "Contacting DT Car about buying or selling a car",
+    "category": "DT Car",
     "service": "brand",
     "lang": "en-PH",
     "description": "Say whether you want to buy a used vehicle, sell your own car or request a new VinFast quote.",
@@ -7880,7 +7880,7 @@
     "checklist": [],
     "references": [
       {
-        "label": "DT Car · DT Car Philippines",
+        "label": "DT Car",
         "href": "/products-services/"
       }
     ],
@@ -7888,12 +7888,12 @@
     "related": [
       "finding-the-right-dt-car-team-for-a-fleet-or-property-proposal"
     ],
-    "enquiry": "I would like to ask DT Car about this guide: Contacting DT Car Philippines about buying or selling a car."
+    "enquiry": "I would like to ask DT Car about this guide: Contacting DT Car about buying or selling a car."
   },
   {
     "slug": "finding-the-right-dt-car-team-for-a-fleet-or-property-proposal",
     "title": "Finding the right DT Car team for a fleet or property proposal",
-    "category": "DT Car Philippines",
+    "category": "DT Car",
     "service": "brand",
     "lang": "en-PH",
     "description": "A vehicle installation enquiry starts with a unit count, equipment and depot schedule.",
@@ -7915,7 +7915,7 @@
     "checklist": [],
     "references": [
       {
-        "label": "DT Car · DT Car Philippines",
+        "label": "DT Car",
         "href": "/products-services/"
       }
     ],

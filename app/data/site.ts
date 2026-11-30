@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 
 export const origin = "https://dtcar.ph";
-export const brand = "DT Car Philippines";
+export const brand = "DT Car";
 export const organizationId = origin + "/#organization";
 export const defaultImage = "/images/vinfast-signing-primary.jpeg";
 
@@ -14,7 +14,7 @@ export const profileLanguages = {
 
 export const organization = {
   "@type": "Organization",
-  legalName: "DT Car Auto Services",
+
   "@id": organizationId,
   name: brand,
   url: origin + "/",

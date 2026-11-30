@@ -198,7 +198,7 @@ export const services: Service[] = [
   {
     slug: "green-gsm-driver-application",
     name: "DT Car driver recruitment status",
-    title: "Green GSM Driver Recruitment Status at DT Car Philippines",
+    title: "Green GSM Driver Recruitment Status at DT Car",
     summary: "DT Car has closed its public driver recruitment intake. If you already have an appointment or an application reference, use the contact on your original confirmation to ask about your case.",
     image: "/images/web/gsm-fleet.webp",
     action: { label: "Read Green GSM’s official driver information", href: "https://www.greengsm.ph/en/driver-car" },
@@ -214,7 +214,7 @@ export const services: Service[] = [
   {
     slug: "green-gsm-rental-pasada",
     name: "Green GSM rental programme status",
-    title: "Green GSM Rental Pasada Is Paused | DT Car Philippines",
+    title: "Green GSM Rental Pasada Is Paused | DT Car",
     summary: "Updated 25 November 2026. Green GSM has paused the rental programme until further notice. DT Car is not taking new rental registrations or deposits. A reopening date has not been confirmed.",
     image: "/images/web/limo-green.webp",
     action: { label: "Ask about an existing rental enquiry", href: messenger },

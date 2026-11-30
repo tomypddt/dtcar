@@ -9,7 +9,7 @@ import styles from "./landing.module.css";
 
 export const metadata = pageMetadata({
   path: adHubPath,
-  title: "Products / Services | DT Car Philippines",
+  title: "Products / Services | DT Car",
   description: "Explore VinFast EVs, buy or sell a used car, and explore private Philippines tours.",
   image: adImage("vinfast"),
 });
@@ -36,7 +36,7 @@ const categories: { id: string; title: string; pages: CategoryPage[] }[] = [
 export default function ProductsServices() {
   return <SubPage><div className={styles.wrap}>
     <header className={styles.directoryIntro}>
-      <p className={styles.kicker}>DT CAR PHILIPPINES</p>
+      <p className={styles.kicker}>DT Car</p>
       <h1>Products / Services</h1>
       <p>Choose a category to go straight to its prices, details and contact options.</p>
     </header>

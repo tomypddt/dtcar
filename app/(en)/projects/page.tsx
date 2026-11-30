@@ -6,7 +6,7 @@ import { pageMetadata } from "@/app/data/site";
 
 export const metadata = pageMetadata({
   path: "/projects/",
-  title: "VinFast, Green GSM and V-Green Projects | DT Car Philippines",
+  title: "VinFast, Green GSM and V-Green Projects | DT Car",
   description: "Explore field projects in Philippine vehicle sales and aftersales, Green GSM fleet installations, V-Green charging-site coordination and XentroMall deployment.",
 });
 

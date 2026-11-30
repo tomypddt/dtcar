@@ -16,7 +16,7 @@ export function generateStaticParams(){return vinfastAdModels.map(({slug})=>({mo
 function getModel(slug: string){return vinfastAdModels.find((model)=>model.slug===slug) ?? notFound();}
 export async function generateMetadata({params}:Props){
   const model=getModel((await params).model);
-  return pageMetadata({path:vinfastModelPath(model.slug),title:`VinFast ${model.name} Price, Specs & Offers | DT Car Philippines`,description:`From ${peso(model.withPlan)} with battery subscription or ${peso(model.withBattery)} with battery included. See photos, Philippine specs and ask DT Car for a quote.`,image:vinfastModelImage(model.slug,model.photos[0].key)});
+  return pageMetadata({path:vinfastModelPath(model.slug),title:`VinFast ${model.name} Price, Specs & Offers | DT Car`,description:`From ${peso(model.withPlan)} with battery subscription or ${peso(model.withBattery)} with battery included. See photos, Philippine specs and ask DT Car for a quote.`,image:vinfastModelImage(model.slug,model.photos[0].key)});
 }
 
 function Quote({model}:{model:VinfastAdModel}){

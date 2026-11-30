@@ -6,7 +6,7 @@ import { pageMetadata } from "@/app/data/site";
 
 export const metadata = pageMetadata({
   path: "/sell-your-car/",
-  title: "Sell Your Car in Metro Manila | DT Car Philippines",
+  title: "Sell Your Car in Metro Manila | DT Car",
   description: "Send your model, year, mileage and photos to DT Car for an initial review. Arrange a local inspection and discuss an offer for your car.",
 });
 
@@ -17,7 +17,7 @@ const email = "mailto:management@dtcar.ph?subject=" + encodeURIComponent("Car ap
 export default function SellYourCar() {
   return (
     <SubPage>
-      <PageHero label="DT CAR PHILIPPINES" title="Sell your car in Metro Manila"
+      <PageHero label="DT Car" title="Sell your car in Metro Manila"
         text="Start with the car you have. Send the year, model, mileage, city and a few photos for an initial appraisal."
         image="/images/web/used-car.webp" />
       <section className="contactPage">

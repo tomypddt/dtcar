@@ -27,7 +27,7 @@ function getPage(slug: string) {
 export async function generateMetadata({ params }: Props) {
   const page = getPage((await params).slug);
   return pageMetadata({
-    path: adPath(page.slug), title: page.title + " | DT Car Philippines",
+    path: adPath(page.slug), title: page.title + " | DT Car",
     description: page.summary, image: adImage(page.slug), locale: page.lang === "vi" ? "vi_VN" : "en_PH",
   });
 }

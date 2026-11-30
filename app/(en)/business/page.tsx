@@ -7,7 +7,7 @@ import { pageMetadata } from "@/app/data/site";
 
 export const metadata = pageMetadata({
   path: "/business/",
-  title: "Car Sales, Workshops and Fleet Services | DT Car Philippines",
+  title: "Car Sales, Workshops and Fleet Services | DT Car",
   description: "Explore VinFast sales, used-car appraisals, workshop coordination, fleet installation, charging-site proposals and private Philippine tours.",
 });
 

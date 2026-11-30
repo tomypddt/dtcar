@@ -79,7 +79,7 @@ export default async function ServicePage({ params }: Props) {
         </div>
         <aside className="guideAside"><h2>Contacts and further reading</h2>
           <ul>{links.map((item) => <li key={item.href}><a href={item.href}>{item.label}</a></li>)}</ul>
-          <div><strong>DT Car Philippines</strong><a href="tel:+639060185666">+63 906 018 5666</a><Link prefetch={false} href="/contact/">Contact and language options</Link></div>
+          <div><strong>DT Car</strong><a href="tel:+639060185666">+63 906 018 5666</a><Link prefetch={false} href="/contact/">Contact and language options</Link></div>
         </aside>
       </div>
     {photoStory && <PhotoCollection {...photoStory}/>}

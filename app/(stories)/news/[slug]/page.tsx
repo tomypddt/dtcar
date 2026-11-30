@@ -46,7 +46,7 @@ export default async function ArticlePage({ params }: Props) {
     <JsonLd data={{"@type":"BreadcrumbList",itemListElement:[{"@type":"ListItem",position:1,name:vi?"Trang chủ":"Home",item:origin+"/"},{"@type":"ListItem",position:2,name:vi?"Tin tức":"News",item:origin+"/news/"},{"@type":"ListItem",position:3,name:a.title,item:url}]}} />
     <article className="magazine" lang={vi?"vi":"en"}>
       <Link prefetch={false} className="storyBack" href="/news/">{vi?"← Tất cả bài viết":"← All journal editions"}</Link>
-      <header className="magHead"><p className="eyebrow">{a.category}</p><h1>{a.title}</h1><p>{a.dek}</p><small><time dateTime={published}>{vi?new Date(published+"T00:00:00Z").toLocaleDateString("vi-VN",{timeZone:"UTC"}):a.date}</time> · DT Car Philippines</small></header>
+      <header className="magHead"><p className="eyebrow">{a.category}</p><h1>{a.title}</h1><p>{a.dek}</p><small><time dateTime={published}>{vi?new Date(published+"T00:00:00Z").toLocaleDateString("vi-VN",{timeZone:"UTC"}):a.date}</time> · DT Car</small></header>
       {["green-gsm-driver-recruitment","dtcar-online-car-sales-driver-recruitment-agents"].includes(a.slug) && <p className="storyServiceLink">Programme update · DT Car has closed public driver recruitment. <Link href="/business/green-gsm-driver-application/">Check the current status</Link>.</p>}
       {companyStoryUpdates[a.slug] && <p className="storyServiceLink">Service overview updated 30 November 2026. Archive photographs illustrate the work; confirm current availability and project status with the team.</p>}
       <figure className="magHero"><img src={a.hero} alt={a.heroAlt ?? a.title}/>{a.heroCaption && <figcaption>{a.heroCaption}</figcaption>}</figure>
