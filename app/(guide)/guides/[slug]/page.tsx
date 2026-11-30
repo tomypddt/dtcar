@@ -7,7 +7,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { SubPage } from "@/app/components/Subpage";
 import { JsonLd } from "@/app/components/JsonLd";
-import { guides, guidePath } from "@/app/data/guides";
+import { guides, guidePath, guidePhotosBySection } from "@/app/data/guides";
 import { services, servicePath } from "@/app/data/services";
 import { organization, organizationId, origin, pageMetadata } from "@/app/data/site";
 import "@/app/(en)/business/[slug]/service.css";
@@ -56,11 +56,7 @@ export default async function GuidePage({params}: Props) {
  const references = g.references.filter(reference =>
    !closed || !/m\.me|platform\.greengsm|facebook\.com/.test(reference.href)
  );
- const supportingPhotos = [g.inlinePhoto, ...g.additionalPhotos].filter(photo => photo !== undefined);
- const photoAtSection = supportingPhotos.map((photo, index) => ({
-   photo,
-   section: Math.min(index + 1, Math.max(0, g.sections.length - 1)),
- }));
+ const photoAtSection = guidePhotosBySection(g);
  const structuredData = {
    "@graph": [
      {

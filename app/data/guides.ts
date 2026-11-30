@@ -16,7 +16,7 @@ import media from "./guide-media.json";
 import practicalGuides from "./practical-guides.json";
 import fieldGuides from "./field-guides.json";
 
-type InlinePhoto = { src: string; alt: string; source: string; credit?: string; width?: number; height?: number };
+type InlinePhoto = { sectionHeading?: string; src: string; alt: string; source: string; credit?: string; width?: number; height?: number };
 export type Guide = { photoCredit?: string; updated?: string; photoWidth?: number; photoHeight?: number; photoKind?: string; inlinePhoto?: InlinePhoto; additionalPhotos?: InlinePhoto[]; enquiry?: string; photoAlt?: string; photoSource?: string; photo?: string; slug: string; title: string; description: string; category: string; service: string; summary: string; sections: { heading: string; paragraphs: string[] }[]; checklist: string[]; references: { label: string; href: string }[]; lang: string; related: string[]; date: string };
 const content: Guide[] = [
   ...marketGuides,
@@ -1192,7 +1192,7 @@ export const guides = content.map(original => {
   };
   const cover = covers[guide.slug];
   const detail = detailGraphics[guide.slug];
-  const graphics = detail && {
+  const graphics: InlinePhoto | undefined = detail && {
     src: `/images/gallery/guide-details/${guide.slug}.webp`,
     alt: [detail.title, detail.scenario, detail.action].join(". "),
     source: "/editorial-policy/",
@@ -1213,4 +1213,15 @@ export const guides = content.map(original => {
     additionalPhotos: cover?.additionalPhotos ?? [],
   };
 });
+export function guidePhotosBySection(guide: Guide) {
+  const photos = [guide.inlinePhoto, ...(guide.additionalPhotos ?? [])].filter(photo => photo !== undefined);
+  return photos.map((photo, index) => {
+    const requested = photo.sectionHeading
+      ? guide.sections.findIndex(section => section.heading === photo.sectionHeading)
+      : -1;
+    const section = requested >= 0 ? requested : Math.min(index + 1, Math.max(0, guide.sections.length - 1));
+    return { photo, section };
+  }).sort((a, b) => a.section - b.section);
+}
+
 export const guidePath = (slug: string) => `/guides/${slug}/`;

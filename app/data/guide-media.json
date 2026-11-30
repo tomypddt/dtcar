@@ -275,12 +275,13 @@
     "kind": "photo"
   },
   "fleet-installation-rework-log": {
-    "src": "/images/editorial/fleet-installation-rework-log-cover.webp",
-    "alt": "Workshop team alongside vehicles in service bays",
-    "width": 1200,
-    "height": 825,
-    "source": "https://www.facebook.com/photo.php?fbid=122373360044008877",
-    "kind": "photo"
+    "src": "/images/editorial/guide-photos/dtc-img-00015.webp",
+    "alt": "Several people beside the front door of a green fleet vehicle, with one person crouched at the side.",
+    "width": 960,
+    "height": 720,
+    "source": "https://www.facebook.com/photo/?fbid=122171073902953146",
+    "kind": "photo",
+    "credit": "Dong Huyen · Facebook"
   },
   "electric-fleet-spare-vehicle-planning": {
     "src": "/images/editorial/electric-fleet-spare-vehicle-planning.webp",
@@ -629,12 +630,13 @@
     "height": 800
   },
   "electric-car-maintenance-schedule-philippines": {
-    "src": "/images/editorial/electric-car-maintenance-schedule-philippines-cover.webp",
-    "alt": "Car raised for a mechanical inspection",
-    "width": 1200,
-    "height": 800,
-    "source": "https://www.facebook.com/photo.php?fbid=122373360134008877",
-    "kind": "photo"
+    "src": "/images/editorial/guide-photos/dtc-img-00096.webp",
+    "alt": "Close-up of a tyre, wheel and visible brake caliper on an electric car.",
+    "width": 1440,
+    "height": 1080,
+    "source": "https://www.facebook.com/photo/?fbid=122163126686953146",
+    "kind": "photo",
+    "credit": "Dong Huyen · Facebook"
   },
   "fleet-installation-rfq-philippines": {
     "src": "/images/editorial/fleet-installation-rfq-philippines-cover.webp",
@@ -799,14 +801,6 @@
         "height": 1200,
         "source": "https://www.facebook.com/photo.php?fbid=122147358813059737",
         "credit": "DT Car 필리핀 명차 · Facebook"
-      },
-      {
-        "src": "/images/editorial/guide-photos/dtcar-40113815c6b642f6eb.webp",
-        "alt": "Toàn cảnh lòng thùng xe bán tải nhìn từ phía sau.",
-        "width": 1200,
-        "height": 900,
-        "source": "https://www.facebook.com/photo.php?fbid=122147358747059737",
-        "credit": "DT Car 필리핀 명차 · Facebook"
       }
     ]
   },
@@ -846,7 +840,8 @@
       "alt": "Steering wheel and front seats of a compact showroom car",
       "width": 1200,
       "height": 900,
-      "source": "https://www.facebook.com/photo.php?fbid=122371511378008877"
+      "source": "https://www.facebook.com/photo.php?fbid=122371511378008877",
+      "sectionHeading": "Build the test around an ordinary afternoon"
     }
   },
   "vinfast-condo-parking-before-order": {
@@ -2207,12 +2202,12 @@
     "credit": "Ảnh tư liệu DT Car · Facebook",
     "kind": "photo",
     "inlinePhoto": {
-      "src": "/images/collection/02089.webp",
-      "alt": "A vehicle raised on a lift in the workshop.",
-      "width": 1500,
-      "height": 1000,
-      "source": "https://www.facebook.com/photo/?fbid=942519112227427",
-      "credit": "Ảnh tư liệu DT Car · Facebook"
+      "src": "/images/editorial/guide-photos/dtc-img-02205.webp",
+      "alt": "A charging cable and connector docked on a wall-mounted vehicle charger.",
+      "width": 1200,
+      "height": 1200,
+      "source": "https://www.facebook.com/photo/?fbid=122133317343059737",
+      "credit": "DT Car 필리핀 명차 · Facebook"
     }
   },
   "charging-site-proposal-checklist": {
@@ -2437,14 +2432,6 @@
         "width": 1080,
         "height": 810,
         "source": "https://www.facebook.com/photo.php?fbid=122153735450780615",
-        "credit": "DT Tour 菲信旅行社 · Facebook"
-      },
-      {
-        "src": "/images/editorial/guide-photos/dtcar-5f4614a5a728191460.webp",
-        "alt": "Hồ và dãy núi nhìn từ điểm dừng ở Tagaytay.",
-        "width": 890,
-        "height": 1200,
-        "source": "https://www.facebook.com/photo.php?fbid=122117386220780615",
         "credit": "DT Tour 菲信旅行社 · Facebook"
       }
     ]
@@ -3198,12 +3185,13 @@
     "credit": "Nguyễn Dương · Facebook",
     "kind": "photo",
     "inlinePhoto": {
-      "src": "/images/editorial/market-expansion/manila-used-sedan-night-view-repeat-in-daylight-detail.webp",
-      "alt": "Rear of a used sedan at a low-light viewing.",
-      "width": 960,
-      "height": 1280,
-      "source": "https://www.facebook.com/photo.php?fbid=1580645943827699",
-      "credit": "Nguyễn Dương · Facebook"
+      "src": "/images/editorial/guide-photos/dtc-img-14250.webp",
+      "alt": "Rear three-quarter view of a Honda City sedan in daylight, showing the rear lamp, quarter panel and side doors.",
+      "source": "https://www.facebook.com/photo/?fbid=1023174346241531&set=pb.100056469240178.-2207520000",
+      "credit": "Duong Nguyen · Facebook",
+      "width": 1280,
+      "height": 960,
+      "sectionHeading": "What photos should I request between appointments?"
     }
   },
   "sell-used-suv-rear-step-appraisal": {
@@ -3918,14 +3906,6 @@
         "height": 1200,
         "source": "https://www.facebook.com/photo.php?fbid=779346163957685",
         "credit": "Duong Nguyen · Facebook"
-      },
-      {
-        "src": "/images/editorial/guide-photos/dtcar-8ba3b66a1ef4fad40c.webp",
-        "alt": "Ghế lái và khoảng để chân nhìn từ cửa trước.",
-        "width": 900,
-        "height": 1200,
-        "source": "https://www.facebook.com/photo.php?fbid=122148661215059737",
-        "credit": "DT Car 필리핀 명차 · Facebook"
       }
     ]
   },
@@ -3982,12 +3962,12 @@
     }
   },
   "comparing-a-used-xpander-and-a-seven-seat-suv": {
-    "src": "/images/collection/00359.webp",
-    "alt": "Toyota Fortuner exterior",
-    "width": 768,
-    "height": 1024,
-    "source": "https://www.facebook.com/photo/?fbid=122104525923548166",
-    "credit": "DT Car · Facebook",
+    "src": "/images/editorial/guide-photos/dtc-img-14640.webp",
+    "alt": "Side and rear of a Mitsubishi Xpander, showing the position of the tailgate above the bumper.",
+    "width": 1280,
+    "height": 960,
+    "source": "https://www.facebook.com/photo/?fbid=953787489846884&set=pb.100056469240178.-2207520000",
+    "credit": "Duong Nguyen · Facebook",
     "kind": "photo"
   },
   "requesting-a-vinfast-maintenance-estimate-in-metro-manila": {
@@ -4209,7 +4189,8 @@
         "width": 1200,
         "height": 900,
         "source": "https://www.facebook.com/photo.php?fbid=778753784016923",
-        "credit": "Duong Nguyen · Facebook"
+        "credit": "Duong Nguyen · Facebook",
+        "sectionHeading": "Applying this to your decision"
       }
     ]
   },
@@ -4334,15 +4315,7 @@
     "height": 800,
     "source": "https://www.facebook.com/photo.php?fbid=122146727979059737",
     "credit": "DT Car 필리핀 명차 · Facebook",
-    "kind": "photo",
-    "inlinePhoto": {
-      "src": "/images/editorial/guide-photos/dtcar-3b604132078783bd7a.webp",
-      "alt": "Chiếc SUV trắng trên cầu nâng ở xưởng.",
-      "width": 1200,
-      "height": 800,
-      "source": "https://www.facebook.com/photo.php?fbid=122146728111059737",
-      "credit": "DT Car 필리핀 명차 · Facebook"
-    }
+    "kind": "photo"
   },
   "vinfast-vf-3-and-vf-5-plus-compare-the-upfront-battery-price-differences": {
     "src": "/images/editorial/guide-photos/dtcar-9240ab9bc84cee7317.webp",

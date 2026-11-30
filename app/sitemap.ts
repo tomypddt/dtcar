@@ -1,7 +1,7 @@
 import type { MetadataRoute } from "next";
 import { services, servicePath } from "./data/services";
 import { origin } from "./data/site";
-import { guides, guidePath } from "./data/guides";
+import { guides, guidePath, guidePhotosBySection } from "./data/guides";
 import { guideAlternates } from "./data/guide-alternates";
 import { adHubPath, adLandings, adPath } from "./data/ad-landings";
 import { compareLimoMpvPath, vinfastAdModels, vinfastModelPath } from "./data/vinfast-ad-models";
@@ -25,8 +25,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     ...guides.map(guide => {
       const languages = guideAlternates(guide.slug);
       const images = [origin + guide.photo];
-      if (guide.inlinePhoto) images.push(origin + guide.inlinePhoto.src);
-      images.push(...guide.additionalPhotos.map(photo => origin + photo.src));
+      images.push(...guidePhotosBySection(guide).map(({ photo }) => origin + photo.src));
       return {
         url: origin + guidePath(guide.slug),
         lastModified: guide.updated ?? guide.date,
