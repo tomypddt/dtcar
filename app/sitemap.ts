@@ -13,7 +13,7 @@ export const dynamic = "force-static";
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const paths = [
-    "/", "/about/", "/business/", "/projects/", "/news/", "/travel/", "/contact/", "/sell-your-car/", "/vi/", "/vi/hoc-lai-xe-philippines/", "/vi/tu-van-bang-lai-philippines/", "/zh/", "/guides/", "/editorial-policy/", "/privacy/", "/tools/ev-cost-calculator/",
+    "/", "/about/", "/business/", "/projects/", "/news/", "/travel/", "/contact/", "/sell-your-car/", "/vi/", "/zh/", "/guides/", "/editorial-policy/", "/privacy/", "/tools/ev-cost-calculator/",
     adHubPath, ...adLandings.map((page) => adPath(page.slug)),
     compareLimoMpvPath, ...vinfastAdModels.map((model) => vinfastModelPath(model.slug)),
     ...tours.map(t=>tourPath(t.slug)), ...journal.map(p=>journalPath(p.slug)),

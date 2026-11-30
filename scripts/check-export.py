@@ -3,6 +3,14 @@ from html.parser import HTMLParser
 from urllib.parse import parse_qs,urlsplit,unquote
 import hashlib,json,xml.etree.ElementTree as ET
 root=Path('out');errors=[]
+redirects={}
+if (root/'_redirects').is_file():
+ for line in (root/'_redirects').read_text().splitlines():
+  parts=line.split()
+  if len(parts)==3 and parts[2] in ('301','302') and parts[1].startswith('/'):
+   redirects[parts[0]]=parts[1]
+ for target in redirects.values():
+  if not (root/target.lstrip('/')/'index.html').is_file():errors.append(('redirect','missing destination',target))
 class Page(HTMLParser):
  def __init__(self):super().__init__();self.h1=0;self.links=[];self.canon=[];self.ids=[];self.ld=[];self.inld=False;self.buffer='';self.title='';self.intitle=False;self.figure=None;self.guide_images=[];self.guide_sources=[];self.og_images=[];self.alternates={};self.description=[];self.robots=[]
  def handle_starttag(self,t,attrs):
@@ -53,7 +61,7 @@ for url in urls:
  for link in p.links:
   u=urlsplit(link)
   if u.netloc or u.scheme or not link.startswith('/'):continue
-  dest=root/unquote(u.path).lstrip('/')
+  dest=root/redirects.get(unquote(u.path),unquote(u.path)).lstrip('/')
   if not dest.is_file() and not (dest/'index.html').is_file():errors.append((path,'missing target',link))
  if path.startswith('/guides/') and path!='/guides/':
   guides_checked+=1

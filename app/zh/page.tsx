@@ -11,7 +11,6 @@ export const metadata = pageMetadata({
 });
 
 const fields=[["VinFast 合作","在菲律宾提供汽车销售咨询、交付、技术服务和维修合作伙伴提供的售后支持。"],["汽车服务","新车及二手车采购、检测、交易、维修、保养、租赁和司机服务。"],["Green GSM","参与 Green GSM 及 LimoGreen 车队项目，包括软件、SIM 行车记录仪、计价器、贴纸、司机招聘、租赁和车辆销售。"],["V-Green 基础设施","提供选址、业主沟通、技术勘察与施工协调，具体范围按项目确认。"],["项目实施","提供本地协调、现场安装、办公室装饰、质量控制和多地点项目实施。"],["DT Tour","为个人、家庭及团队提供灵活的菲律宾旅游、私人用车和本地支持。"]];
-fields.push(["驾驶与驾照咨询","提供越南语驾驶课程及驾照手续咨询。报名之前，请确认资格、所需资料及本人到场要求。"]);
 const leaders=[["/images/profile-leader-john.jpg","John Nguyen","首席执行官"],["/images/profile-leader-lisa.jpg","Lisa Dong","市场与公共关系部总监"],["/images/profile-leader-tomy.jpg","Tomy Pham","项目控制经理"]];
 export default function ChinesePage(){return <SubPage profile>
 <PageHero label="DT CAR 菲律宾" title="关于 DT Car 菲律宾" text="连接汽车、绿色出行、基础设施、项目执行与旅游的菲律宾本地合作伙伴。" image="/images/6677E51B-6A07-41EA-A0D6-81F5692DE7A6.jpeg"/>

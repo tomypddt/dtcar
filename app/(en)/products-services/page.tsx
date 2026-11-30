@@ -8,7 +8,7 @@ import styles from "./landing.module.css";
 export const metadata = pageMetadata({
   path: adHubPath,
   title: "Products / Services | DT Car Philippines",
-  description: "Explore VinFast EVs, buy or sell a used car, and find Vietnamese-language driving lessons, licence guidance and Philippines tours.",
+  description: "Explore VinFast EVs, buy or sell a used car, and explore private Philippines tours.",
   image: adImage("vinfast"),
 });
 
@@ -24,10 +24,8 @@ const categories: { id: string; title: string; pages: CategoryPage[] }[] = [
     ],
   },
   {
-    id: "services", title: "Driving and travel",
+    id: "services", title: "Travel",
     pages: [
-      { slug: "hoc-lai-xe", lang: "vi", title: "Học lái xe", description: "Tìm hiểu các buổi học lái thực hành tại Philippines và hỏi lịch học bằng tiếng Việt.", action: "Xem dịch vụ học lái" },
-      { slug: "tu-van-bang-lai", lang: "vi", title: "Tư vấn bằng lái", description: "Hỏi bằng tiếng Việt về giấy tờ và các bước làm thủ tục bằng lái tại Philippines.", action: "Xem tư vấn bằng lái" },
       { slug: "tour-philippines", lang: "vi", title: "Tour Philippines", description: "Chọn điểm đến, xem giá tham khảo, hình ảnh và lịch trình từng tour của DT Tour.", action: "Xem các tour" },
     ],
   },
