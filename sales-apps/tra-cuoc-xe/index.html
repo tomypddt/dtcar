@@ -1,0 +1,84 @@
+<!doctype html><html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#141619"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Cước DT Car"><link rel="apple-touch-icon" href="https://dtcar.ph/dtcar-apple-logo.jpeg"><link rel="icon" href="https://dtcar.ph/images/gallery/dtcar-logo.webp"><title>Tra cước xe · DT Car</title><style>*{box-sizing:border-box}body{margin:0;background:#f5f4f1;color:#1c1d20;font:16px/1.5 "Inter",-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}header{background:#fff;border-bottom:1px solid #deddd9}.top,main{max-width:1050px;margin:auto}.top{display:flex;align-items:center;justify-content:space-between;min-height:78px;padding:10px 28px}.top img{width:100px;height:56px;object-fit:contain}.top span,.tickethead{font-size:12px;font-weight:750;letter-spacing:.14em}.top strong{color:#cc2028;padding:0 5px}main{padding:40px 28px 60px}.line{width:40px;height:4px;background:#cb1d29}.intro h1{font-size:clamp(36px,6vw,54px);letter-spacing:-.055em;line-height:1.1;margin:16px 0 6px}.intro p,small{color:#626368}.layout{margin-top:28px;display:grid;grid-template-columns:1.25fr 1fr;gap:22px;align-items:start}form,.ticket{border:1px solid #dbdad7;border-radius:18px;background:#fff;padding:26px}fieldset{margin:0 0 20px;padding:0;border:0}legend,#kmBox>label{font-weight:700;margin-bottom:9px;display:block}.choices{display:grid;gap:7px}.trips{grid-template-columns:repeat(2,1fr)}.cars{grid-template-columns:repeat(3,1fr)}.choices label{position:relative;cursor:pointer}.choices input{position:absolute;opacity:0}.choices span{display:block;padding:10px 6px;border:1px solid #d8d8d8;border-radius:8px;text-align:center;font-weight:600}.choices input:checked+span{background:#fff0f0;color:#9e1621;border-color:#ba2834}.choices input:focus-visible+span{outline:3px solid #345ba7}.num{position:relative}.num b{position:absolute;right:14px;top:10px;color:#777}input[type=number]{border:1px solid #c5c5c4;background:#fff;border-radius:7px;font:inherit;padding:10px;width:100%}.num input{padding-right:45px}small{display:block;font-size:13px;margin-top:6px}details{border-top:1px solid #e6e5e2;margin-top:20px;padding-top:14px}summary{cursor:pointer;font-weight:650}.fields{display:flex;gap:10px;flex-wrap:wrap;margin:12px 0}.fields label{flex:1 1 100px;font-size:13px}.fields input{margin-top:4px}.ticket{background:#17191c;color:#fff;border:0;box-shadow:0 14px 28px #16191c12}.tickethead{display:flex;align-items:center;justify-content:space-between;color:#dfddda}.tickethead b{color:#ff6f74;font-size:23px}.total{font-size:clamp(34px,5vw,52px);font-weight:730;letter-spacing:-.05em;margin:8px 0}.sub{color:#d6d6d7;font-size:14px}.rows{border-top:1px dashed #606164;margin-top:18px;padding-top:6px}.row{display:flex;justify-content:space-between;gap:10px;margin:10px 0;font-size:14px}.row b{white-space:nowrap}.ticket button{width:100%;border:0;border-radius:8px;background:#c5202c;color:#fff;font:inherit;font-weight:700;padding:12px;cursor:pointer;margin-top:18px}.ticket button:disabled{background:#44464a;color:#cecece;cursor:default}#msg{font-size:13px;margin-top:5px}textarea{width:100%;height:130px;font:inherit}[hidden]{display:none!important}@media(max-width:720px){.layout{grid-template-columns:1fr;gap:14px}.top{min-height:58px}.top img{height:42px;width:84px}main,.top{padding-left:16px;padding-right:16px}main{padding-top:23px}.intro p{font-size:14px}.layout{margin-top:17px}form,.ticket{padding:18px}}
+</style></head><body><header><div class="top"><img src="https://dtcar.ph/images/gallery/dtcar-logo.webp" alt="DT Car"><span>DT CAR <strong>/</strong> TOUR</span></div></header><main><section class="intro"><div class="line"></div><h1>Tra cước xe</h1><p>Chuyến đi từ Manila · Báo giá bằng peso Philippines</p></section><div class="layout"><form id="form"><fieldset><legend>Loại chuyến</legend><div class="choices trips"><label><input type="radio" name="trip" value="round" checked><span>Khứ hồi tỉnh</span></label><label><input type="radio" name="trip" value="one"><span>Một chiều tỉnh</span></label><label><input type="radio" name="trip" value="route"><span>Nhiều tỉnh</span></label><label><input type="radio" name="trip" value="city"><span>City Manila</span></label><label><input type="radio" name="trip" value="airport"><span>Sân bay NAIA</span></label></div></fieldset><fieldset><legend>Loại xe</legend><div class="choices cars"><label><input type="radio" name="car" value="0" checked><span>4 chỗ</span></label><label><input type="radio" name="car" value="1"><span>7 chỗ</span></label><label><input type="radio" name="car" value="2"><span>15 chỗ</span></label></div></fieldset><div id="kmBox"><label for="km">Khoảng cách một chiều</label><div class="num"><input id="km" type="number" min="0.1" step="any" inputmode="decimal" placeholder="Nhập số km"><b>km</b></div><small>Nhập một lượt theo bản đồ. App tự tính chiều xe về.</small></div><section id="routeBox" hidden>
+<fieldset><legend>Km hành trình</legend><div class="choices trips">
+<label><input type="radio" name="entry" value="total" checked><span>Nhập tổng km</span></label>
+<label><input type="radio" name="entry" value="daily"><span>Nhập từng ngày</span></label>
+</div></fieldset>
+<label id="routeTotalBox">Tổng km cả chuyến<input type="number" id="routeTotal" min="0" step="any" inputmode="decimal"></label>
+<label id="dailyBox" hidden>Km từng ngày<textarea id="dailyKm" rows="4" placeholder="250&#10;80&#10;270"></textarea><small>Mỗi dòng một ngày. Nhập 0 cho ngày giữ xe tại chỗ.</small></label>
+<small>Tính cả các chặng tham quan và lượt xe về Manila một lần.</small>
+</section><details id="extra"><summary>Ngày thuê và phụ thu</summary><div class="fields"><label id="daysBox">Số ngày thuê<input id="days" type="number" value="1" min="1" step="1"></label><label id="nightsBox">Số đêm tài xế ở lại<input id="nights" type="number" value="0" min="0" step="1"></label><label>Số ca đêm tính phụ thu<input id="late" type="number" value="0" min="0" step="1"></label></div><small>Sales xác nhận ca đêm theo lịch đón/trả và mốc 02:00.</small></details><details id="over"><summary>Km và giờ vượt gói</summary><div class="fields"><label>Km vượt định mức<input id="xkm" type="number" value="0" min="0" step="any"></label><label>Giờ vượt định mức<input id="xhr" type="number" value="0" min="0" step="any"></label></div><small>Chỉ nhập phần vượt. Ví dụ 30 phút nhập 0,5 giờ.</small></details></form><aside><div class="ticket"><div class="tickethead">DỰ TÍNH CƯỚC <b>₱</b></div><div id="result" aria-live="polite"></div><button id="copy" type="button" disabled>Sao chép báo giá</button><div id="msg" role="status"></div></div></aside></div></main><script type='module'>const titles={route:'Nhiều tỉnh',round:'Khứ hồi tỉnh',one:'Một chiều tỉnh',city:'City Manila',airport:'Sân bay NAIA'};
+function quote({trip,car,km,days,nights,late,xkm,xhr}){
+ const city=[7000,8000,9000][car],anchor=[7500,8500,9500][car],prov=['one','round'].includes(trip),one=trip==='one',multi=['round','city','route'].includes(trip);
+ if(!city||!Object.hasOwn(titles,trip))throw Error('Chọn loại xe và loại chuyến.');
+ if(prov&&(!Number.isFinite(km)||km<=0))throw Error('Nhập số km một chiều để xem cước.');
+ if(!multi){days=1;nights=0}
+ if(trip==='airport'){xkm=0;xhr=0}
+ if(![days,nights,late].every(Number.isSafeInteger)||days<1||nights<0||nights>=days||late<0||![xkm,xhr].every(x=>Number.isFinite(x)&&x>=0))throw Error('Kiểm tra số ngày, số đêm và phần vượt. Số đêm ở lại phải nhỏ hơn số ngày thuê.');
+ if(trip==='route'&&(!Number.isFinite(km)||km<=0))throw Error('Nhập tổng km hành trình lớn hơn 0.');
+ const full=trip==='route'?km:km*2,short=one?km<50:full<=100;
+ // Price the first 200 round-trip km at the benchmark, then use the long-distance rate.
+ const benchmarkKm = Math.min(full, 200);
+ const longDistanceKm = Math.max(0, full - 200);
+ const longDistanceRate = [27, 30, 34][car];
+ const roundRaw = Math.max(city, anchor * benchmarkKm / 152 + longDistanceKm * longDistanceRate);
+ const round100 = n => Math.ceil(n / 100) * 100;
+ let base,cap=null,hours=null,desc;
+ if(trip==='airport'){base=[3000,3500,4000][car];desc='Gói đón hoặc tiễn NAIA trong Manila.'}
+ else if(trip==='city'||(['round','route'].includes(trip)&&short)){base=city;cap=100;hours=10;desc='Áp dụng gói city.'}
+ else if(one&&short){base=city/2;desc='Dưới 50 km một chiều · nửa giá city.'}
+ else{base=round100(roundRaw*(one?.75:1));desc=one?'75% cước khứ hồi, đã tính chiều xe về.':'Gói tỉnh khứ hồi.';if(!one){cap=Math.ceil(full*1.15/10)*10;hours=12}}
+ const lines=[['Cước cơ bản',base]];
+ if (days > 1) {
+   const extraDays = days - 1;
+   lines.push(['Ngày thêm ₱6.000 × ' + extraDays, 6000 * extraDays]);
+   if (trip !== 'route') cap += 100 * extraDays;
+ }
+ if (trip === 'route') desc = 'Tính theo tổng km cả chuyến, gồm các chặng tham quan và chiều xe về Manila.';
+ if(nights)lines.push(['Ăn nghỉ tài xế × '+nights,nights*2000]);if(late)lines.push(['Phụ thu ca đêm × '+late,late*2000]);
+ if(xkm)lines.push(['Vượt '+xkm+' km',xkm*[40,45,50][car]]);if(xhr)lines.push(['Vượt '+xhr+' giờ',xhr*[400,450,500][car]]);
+ const total=Math.round(lines.reduce((v,x)=>v+x[1],0));if(!Number.isSafeInteger(total))throw Error('Số liệu vượt phạm vi báo giá.');
+ return {total,lines,desc,cap,hours};
+}
+
+function readDailyKm(text) {
+ const rows = text.trim().split(/\r?\n/);
+ const values = rows.map(row => {
+   const value = row.trim().replace(',', '.');
+   return /^\d+(?:\.\d+)?$/.test(value) ? Number(value) : NaN;
+ });
+ return { days: rows.length, km: values.reduce((sum, value) => sum + value, 0) };
+}
+
+const $=id=>document.getElementById(id),money=n=>'₱'+new Intl.NumberFormat('vi-VN',{maximumFractionDigits:2}).format(n);
+let share='';
+function draw(e){
+ const f=new FormData($('form')),trip=f.get('trip'),car=Number(f.get('car')),route=trip==='route',multi=['round','city','route'].includes(trip),prov=['round','one'].includes(trip);
+ $('kmBox').hidden=!prov;$('daysBox').hidden=$('nightsBox').hidden=!multi;$('over').hidden=trip==='airport';
+ const val=id=>$(id).value===''?NaN:$(id).valueAsNumber;
+ if(e?.target.id==='days'&&val('days')>=1)$('nights').value=val('days')-1;
+ const daily = route && f.get('entry') === 'daily';
+ $('routeBox').hidden = !route;
+ $('routeTotalBox').hidden = daily;
+ $('dailyBox').hidden = !daily;
+ if (e?.target.name === 'trip' && route) $('extra').open = true;
+ const itinerary = readDailyKm($('dailyKm').value);
+ if (daily && val('days') !== itinerary.days) {
+   $('days').value = itinerary.days;
+   $('nights').value = itinerary.days - 1;
+ }
+ $('days').readOnly = daily;
+ let km = val('km');
+ if (route) km = daily ? itinerary.km : val('routeTotal');
+ const days = multi ? val('days') : 1;
+ const distance = route ? km+' km cả chuyến' : km+' km một chiều';
+ const tags = [titles[trip],[4,7,15][car]+' chỗ',...((route||prov)&&km>0?[distance]:[]),...(days>1?[days+' ngày']:[])].join(' · ');
+ $('msg').textContent='';
+ try{if(daily&&!Number.isFinite(km))throw Error("Kiểm tra km từng ngày. Mỗi dòng cần một số từ 0 trở lên.");const q=quote({trip,car,km,days,nights:val('nights'),late:val('late'),xkm:val('xkm'),xhr:val('xhr')});
+ const allowance=q.cap!==null?'Gồm '+q.cap+' km · '+q.hours+' giờ ngày đầu'+(days>1?', 10 giờ mỗi ngày thêm':'')+'.':'';
+ $('result').innerHTML='<div class="total">'+money(q.total)+'</div><div class="sub">'+tags+'</div><div class="rows">'+q.lines.map(([k,v])=>'<div class="row"><span>'+k+'</span><b>'+money(v)+'</b></div>').join('')+'</div><p class="sub">'+q.desc+' '+allowance+'</p>';
+ share=['DT Car · Báo giá xe từ Manila',tags,...q.lines.map(([k,v])=>k+' — '+money(v)),allowance,'Tổng dự tính: '+money(q.total)].filter(Boolean).join('\n');$('copy').disabled=false
+ }catch(err){$('result').textContent=err.message;$('copy').disabled=true;share=''}
+}
+$('form').addEventListener('input',draw);$('form').onsubmit=e=>e.preventDefault();$('copy').onclick=async()=>{try{await navigator.clipboard.writeText(share);$('msg').textContent='Đã sao chép báo giá.'}catch{$('msg').innerHTML='<textarea aria-label="Báo giá để sao chép"></textarea>';const t=$('msg').firstChild;t.value=share;t.select()}};draw();
+</script></body></html>
