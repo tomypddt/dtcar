@@ -596,11 +596,21 @@
     "credit": "DT Car - We Buy Cars · Facebook"
   },
   "mazda-cx5-used-price-manila": {
-    "src": "/images/editorial/mazda-cx5-used-price-manila-cover.webp",
-    "alt": "Close-up of undulating red metallic crossover bodywork and rear wheel arch, an appraiser's small inspection light reflected in the glossy paint.",
-    "width": 1200,
-    "height": 800,
-    "kind": "illustration"
+    "src": "/images/editorial/guide-photos/dtc-img-14488.webp",
+    "alt": "White Mazda CX-5 photographed from the front quarter as a vehicle reference.",
+    "width": 1280,
+    "height": 960,
+    "source": "https://www.facebook.com/photo/?fbid=980048530554113&set=pb.100056469240178.-2207520000",
+    "credit": "Duong Nguyen · Facebook",
+    "kind": "photo",
+    "inlinePhoto": {
+      "src": "/images/editorial/guide-photos/dtc-img-14495.webp",
+      "alt": "Driver’s view of the CX-5 steering wheel, dashboard and centre controls.",
+      "width": 1280,
+      "height": 960,
+      "source": "https://www.facebook.com/photo/?fbid=980028733889426&set=pb.100056469240178.-2207520000",
+      "credit": "Duong Nguyen · Facebook"
+    }
   },
   "reserved-used-car-listing-manila": {
     "src": "/images/editorial/reserved-used-car-listing-manila-cover.webp",
@@ -928,18 +938,38 @@
     }
   },
   "used-honda-city-manila-viewing": {
-    "src": "/images/editorial/used-honda-city-manila-viewing-cover.webp",
-    "alt": "Two adults at the open passenger door of a compact sedan examining the dashboard and seat position before a viewing, crop to cabin, tropical daylight.",
-    "width": 1200,
-    "height": 800,
-    "kind": "illustration"
+    "src": "/images/editorial/guide-photos/dtc-img-14253.webp",
+    "alt": "Honda City sedan with the City badge visible on the boot lid.",
+    "width": 1280,
+    "height": 960,
+    "source": "https://www.facebook.com/photo/?fbid=1023174242908208&set=pb.100056469240178.-2207520000",
+    "credit": "Duong Nguyen · Facebook",
+    "kind": "photo",
+    "inlinePhoto": {
+      "src": "/images/editorial/guide-photos/dtc-img-14254.webp",
+      "alt": "Open driver’s door of the Honda City showing the front seat, cover and adjustment area.",
+      "width": 900,
+      "height": 1200,
+      "source": "https://www.facebook.com/photo/?fbid=1023174229574876&set=pb.100056469240178.-2207520000",
+      "credit": "Duong Nguyen · Facebook"
+    }
   },
   "used-mitsubishi-xpander-manila-viewing": {
-    "src": "/images/editorial/used-mitsubishi-xpander-manila-viewing-cover.webp",
-    "alt": "An adult lifts a second-row seat to try access to a third row of an unbranded family MPV.",
-    "width": 1200,
-    "height": 800,
-    "kind": "illustration"
+    "src": "/images/editorial/guide-photos/dtc-img-14645.webp",
+    "alt": "Front three-quarter view of a silver Mitsubishi Xpander.",
+    "width": 1280,
+    "height": 960,
+    "source": "https://www.facebook.com/photo/?fbid=953787336513566&set=pb.100056469240178.-2207520000",
+    "credit": "Duong Nguyen · Facebook",
+    "kind": "photo",
+    "inlinePhoto": {
+      "src": "/images/editorial/guide-photos/dtc-img-14641.webp",
+      "alt": "Rear hatch, lamps and bumper of the Xpander viewed from behind.",
+      "width": 900,
+      "height": 1200,
+      "source": "https://www.facebook.com/photo/?fbid=953787463180220&set=pb.100056469240178.-2207520000",
+      "credit": "Duong Nguyen · Facebook"
+    }
   },
   "used-automatic-car-manila-first-viewing": {
     "src": "/images/editorial/used-automatic-car-manila-first-viewing-cover.webp",
@@ -1003,18 +1033,38 @@
     "kind": "illustration"
   },
   "buying-a-used-toyota-hiace-for-group-transport-in-metro-manila": {
-    "src": "/images/editorial/buying-a-used-toyota-hiace-for-group-transport-in-metro-manila-cover.webp",
-    "alt": "A group of adults and soft-sided bags next to the long sliding door of a white passenger van.",
-    "width": 1200,
-    "height": 800,
-    "kind": "illustration"
+    "src": "/images/editorial/guide-photos/dtc-img-14650.webp",
+    "alt": "Side view of a Toyota Hiace shuttle van with passenger windows and a sliding side door.",
+    "width": 1280,
+    "height": 960,
+    "source": "https://www.facebook.com/photo/?fbid=948202993738667&set=pb.100056469240178.-2207520000",
+    "credit": "Duong Nguyen · Facebook",
+    "kind": "photo",
+    "inlinePhoto": {
+      "src": "/images/editorial/guide-photos/dtc-img-14654.webp",
+      "alt": "Driver’s seat and adjacent front seat in the Hiace, seen through the open door.",
+      "width": 900,
+      "height": 1200,
+      "source": "https://www.facebook.com/photo/?fbid=948202867072013&set=pb.100056469240178.-2207520000",
+      "credit": "Duong Nguyen · Facebook"
+    }
   },
   "used-suzuki-ertiga-in-manila-for-school-runs-and-grandparents": {
-    "src": "/images/editorial/used-suzuki-ertiga-in-manila-for-school-runs-and-grandparents-cover.webp",
-    "alt": "Older adult using a grab handle to get into the second row of a small MPV, a school backpack resting on the adjacent seat, candid, respectful, focus on entry.",
-    "width": 1200,
-    "height": 800,
-    "kind": "illustration"
+    "src": "/images/editorial/guide-photos/dtc-img-13813.webp",
+    "alt": "Burgundy Suzuki Ertiga parked at the roadside.",
+    "width": 900,
+    "height": 1200,
+    "source": "https://www.facebook.com/photo/?fbid=1235298911695739&set=pb.100056469240178.-2207520000",
+    "credit": "Duong Nguyen · Facebook",
+    "kind": "photo",
+    "inlinePhoto": {
+      "src": "/images/editorial/guide-photos/dtc-img-13820.webp",
+      "alt": "Side-door view of the Ertiga passenger row, showing the seat cushion, footwell and doorway.",
+      "width": 900,
+      "height": 1200,
+      "source": "https://www.facebook.com/photo/?fbid=1235298658362431&set=pb.100056469240178.-2207520000",
+      "credit": "Duong Nguyen · Facebook"
+    }
   },
   "used-nissan-navara-in-manila-will-your-equipment-fit-the-pickup-bed": {
     "src": "/images/editorial/used-nissan-navara-in-manila-will-your-equipment-fit-the-pickup-bed-cover.webp",
@@ -1438,11 +1488,21 @@
     "kind": "illustration"
   },
   "used-toyota-wigo-in-manila-for-deliveries-with-small-parcels": {
-    "src": "/images/editorial/used-toyota-wigo-in-manila-for-deliveries-with-small-parcels-cover.webp",
-    "alt": "Reusable delivery totes and small cardboard parcels arranged in a compact hatchback's boot with the back seats upright, overhead perspective.",
-    "width": 1200,
-    "height": 800,
-    "kind": "illustration"
+    "src": "/images/editorial/guide-photos/dtc-img-14349.webp",
+    "alt": "A Toyota Wigo hatchback viewed from behind, showing the rear door and short overhang.",
+    "width": 1280,
+    "height": 960,
+    "source": "https://www.facebook.com/photo/?fbid=1008484127710553&set=pb.100056469240178.-2207520000",
+    "credit": "Duong Nguyen · Facebook",
+    "kind": "photo",
+    "inlinePhoto": {
+      "src": "/images/editorial/guide-photos/dtc-img-14342.webp",
+      "alt": "Rear passenger bench of the Wigo with the seatback upright.",
+      "width": 900,
+      "height": 1200,
+      "source": "https://www.facebook.com/photo/?fbid=1008484461043853&set=pb.100056469240178.-2207520000",
+      "credit": "Duong Nguyen · Facebook"
+    }
   },
   "used-subaru-forester-reviewing-a-set-of-replacement-tyres": {
     "src": "/images/editorial/used-subaru-forester-reviewing-a-set-of-replacement-tyres-cover.webp",
@@ -1452,11 +1512,13 @@
     "kind": "illustration"
   },
   "used-mazda-3-hatchback-or-sedan-for-a-folding-bicycle": {
-    "src": "/images/editorial/used-mazda-3-hatchback-or-sedan-for-a-folding-bicycle-cover.webp",
-    "alt": "A folded commuter bicycle partly inside an open car boot, close shot of folded pedals, protective mat and luggage opening, realistic proportions.",
-    "width": 1200,
-    "height": 800,
-    "kind": "illustration"
+    "src": "/images/editorial/guide-photos/dtc-img-14152.webp",
+    "alt": "Rear view of a white Mazda 3 sedan showing the outline and lower edge of the boot lid.",
+    "width": 900,
+    "height": 1200,
+    "source": "https://www.facebook.com/photo/?fbid=1051280060097626&set=pb.100056469240178.-2207520000",
+    "credit": "Duong Nguyen · Facebook",
+    "kind": "photo"
   },
   "used-toyota-camry-for-a-rear-seat-passenger-in-metro-manila": {
     "src": "/images/editorial/used-toyota-camry-for-a-rear-seat-passenger-in-metro-manila-cover.webp",
@@ -1498,11 +1560,21 @@
     "credit": "Dong Huyen (tích xanh) · Facebook"
   },
   "which-used-car-works-for-a-wheelchair-that-folds-into-the-boot": {
-    "src": "/images/editorial/which-used-car-works-for-a-wheelchair-that-folds-into-the-boot-cover.webp",
-    "alt": "Folded wheelchair alongside the open boot of a hatchback.",
-    "width": 1200,
-    "height": 800,
-    "kind": "illustration"
+    "src": "/images/editorial/guide-photos/dtc-img-11997.webp",
+    "alt": "Open side-hinged tailgate showing the cargo floor, sill and rear seatbacks.",
+    "width": 1280,
+    "height": 960,
+    "source": "https://www.facebook.com/photo/?fbid=122219653652008877",
+    "credit": "DT Car - Quality Car Manila · Facebook",
+    "kind": "photo",
+    "inlinePhoto": {
+      "src": "/images/editorial/guide-photos/dtc-img-14338.webp",
+      "alt": "Open front doorway showing the seat height and sill for an in-person transfer assessment.",
+      "width": 900,
+      "height": 1200,
+      "source": "https://www.facebook.com/photo/?fbid=1010083934217239&set=pb.100056469240178.-2207520000",
+      "credit": "Duong Nguyen · Facebook"
+    }
   },
   "buying-a-second-hand-car-with-roof-rails-for-a-surfboard": {
     "src": "/images/editorial/buying-a-second-hand-car-with-roof-rails-for-a-surfboard-cover.webp",
@@ -1520,11 +1592,13 @@
     }
   },
   "used-car-in-manila-for-two-child-restraints-side-by-side": {
-    "src": "/images/editorial/used-car-in-manila-for-two-child-restraints-side-by-side-cover.webp",
-    "alt": "A family tries two child restraints side by side on a rear bench.",
-    "width": 1200,
-    "height": 800,
-    "kind": "illustration"
+    "src": "/images/editorial/guide-photos/dtc-img-13841.webp",
+    "alt": "Rear bench viewed through an open side door, showing the available seating width and front seatback.",
+    "width": 900,
+    "height": 1200,
+    "source": "https://www.facebook.com/photo/?fbid=1217692540123043&set=pb.100056469240178.-2207520000",
+    "credit": "Duong Nguyen · Facebook",
+    "kind": "photo"
   },
   "selling-a-car-with-a-lost-service-booklet-in-manila": {
     "src": "/images/editorial/selling-a-car-with-a-lost-service-booklet-in-manila-cover.webp",
@@ -1597,11 +1671,13 @@
     "kind": "illustration"
   },
   "appraising-a-car-with-a-recently-repaired-air-conditioner": {
-    "src": "/images/editorial/appraising-a-car-with-a-recently-repaired-air-conditioner-cover.webp",
-    "alt": "A technician checks the air-conditioning controls inside a car.",
-    "width": 1200,
-    "height": 800,
-    "kind": "illustration"
+    "src": "/images/editorial/guide-photos/dtc-img-14818.webp",
+    "alt": "Two adjustable rear air vents at the back of a centre console, where a passenger can check airflow.",
+    "width": 900,
+    "height": 1200,
+    "source": "https://www.facebook.com/photo/?fbid=848570720368562&set=pb.100056469240178.-2207520000",
+    "credit": "Duong Nguyen · Facebook",
+    "kind": "photo"
   },
   "selling-an-inherited-vehicle-requesting-a-preliminary-appraisal": {
     "src": "/images/editorial/selling-an-inherited-vehicle-requesting-a-preliminary-appraisal-cover.webp",
@@ -4328,6 +4404,77 @@
     "height": 841,
     "source": "https://www.facebook.com/photo/?fbid=122191388918953146",
     "credit": "Dong Huyen · Facebook",
+    "kind": "photo"
+  },
+  "nissan-terra-second-hand-listings-with-different-drivetrains": {
+    "src": "/images/editorial/guide-photos/dtc-img-13840.webp",
+    "alt": "A silver Nissan Terra from the rear, with the model name visible across the tailgate.",
+    "width": 900,
+    "height": 1200,
+    "source": "https://www.facebook.com/photo/?fbid=1217692550123042&set=pb.100056469240178.-2207520000",
+    "credit": "Duong Nguyen · Facebook",
+    "kind": "photo"
+  },
+  "a-used-car-with-a-gap-in-its-odometer-history": {
+    "src": "/images/editorial/guide-photos/dtc-img-11878.webp",
+    "alt": "Illuminated instrument cluster showing the trip distance and odometer as separate readings.",
+    "width": 1280,
+    "height": 720,
+    "source": "https://www.facebook.com/photo/?fbid=122222808878008877",
+    "credit": "DT Car - Quality Car Manila · Facebook",
+    "kind": "photo"
+  },
+  "compact-hatch-driving-seat-fit-field-guide": {
+    "src": "/images/editorial/guide-photos/dtc-img-14346.webp",
+    "alt": "Open front door of a compact hatchback showing the driving seat and steering wheel.",
+    "width": 900,
+    "height": 1200,
+    "source": "https://www.facebook.com/photo/?fbid=1008484307710535&set=pb.100056469240178.-2207520000",
+    "credit": "Duong Nguyen · Facebook",
+    "kind": "photo",
+    "inlinePhoto": {
+      "src": "/images/editorial/guide-photos/dtc-img-14347.webp",
+      "alt": "Dashboard and steering wheel of the hatchback as seen from inside the cabin.",
+      "width": 1280,
+      "height": 960,
+      "source": "https://www.facebook.com/photo/?fbid=1008484274377205&set=pb.100056469240178.-2207520000",
+      "credit": "Duong Nguyen · Facebook"
+    }
+  },
+  "used-toyota-wigo-with-a-tight-parking-approach": {
+    "src": "/images/editorial/guide-photos/dtc-img-14350.webp",
+    "alt": "Side profile of a parked Toyota Wigo showing its wheelbase, front door and rear overhang.",
+    "width": 1280,
+    "height": 960,
+    "source": "https://www.facebook.com/photo/?fbid=1008484091043890&set=pb.100056469240178.-2207520000",
+    "credit": "Duong Nguyen · Facebook",
+    "kind": "photo"
+  },
+  "checking-a-used-honda-civic-with-aftermarket-suspension": {
+    "src": "/images/editorial/guide-photos/dtc-img-11832.webp",
+    "alt": "White Honda Civic viewed from the side and rear, with the wheels, side skirt and road surface visible.",
+    "width": 1280,
+    "height": 960,
+    "source": "https://www.facebook.com/photo/?fbid=122225610338008877",
+    "credit": "DT Car - Quality Car Manila · Facebook",
+    "kind": "photo"
+  },
+  "small-suv-luggage-closure-test-field-guide": {
+    "src": "/images/editorial/guide-photos/dtc-img-14658.webp",
+    "alt": "Open cargo area of a compact SUV with the rear seats upright and the load sill visible.",
+    "width": 900,
+    "height": 1200,
+    "source": "https://www.facebook.com/photo/?fbid=946911497201150&set=pb.100056469240178.-2207520000",
+    "credit": "Duong Nguyen · Facebook",
+    "kind": "photo"
+  },
+  "seven-seater-luggage-closure-test-field-guide": {
+    "src": "/images/editorial/guide-photos/dtc-img-11293.webp",
+    "alt": "View through a raised tailgate showing the loading threshold, floor rails and rear seats folded to the sides.",
+    "width": 1040,
+    "height": 780,
+    "source": "https://www.facebook.com/photo/?fbid=122238052826008877",
+    "credit": "DT Car - Quality Car Manila · Facebook",
     "kind": "photo"
   }
 }
