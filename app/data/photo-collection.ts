@@ -1,5 +1,33 @@
 export type CollectionPhoto = { src: string; caption: string; captionVi?: string; width: number; height: number; source: string };
 export const collection: Record<number, CollectionPhoto> = {
+  "42": {
+    "src": "/images/editorial/guide-photos/dtc-img-00042.webp",
+    "caption": "Charging leads and marked vehicle bays beside a building.",
+    "width": 1437,
+    "height": 1074,
+    "source": "https://www.facebook.com/photo/?fbid=122166824030953146"
+  },
+  "53": {
+    "src": "/images/editorial/guide-photos/dtc-img-00053.webp",
+    "caption": "A worker beside a charging unit while another works at the base of the installation.",
+    "width": 1440,
+    "height": 928,
+    "source": "https://www.facebook.com/photo/?fbid=122201804618953146"
+  },
+  "5200": {
+    "src": "/images/editorial/guide-photos/dtc-img-05200.webp",
+    "caption": "Wall-mounted charging equipment beside a worker wearing a hard hat and reflective vest.",
+    "width": 1440,
+    "height": 990,
+    "source": "https://www.facebook.com/photo/?fbid=122104467255266247"
+  },
+  "9815": {
+    "src": "/images/editorial/guide-photos/dtc-img-09815.webp",
+    "caption": "Rear passenger access on a Ford Everest, showing the door opening, running board and rear wheel.",
+    "width": 900,
+    "height": 1200,
+    "source": "https://www.facebook.com/photo/?fbid=588310320981643"
+  },
   "356": {
     "src": "/images/collection/00356.webp",
     "caption": "Toyota MPV exterior",
