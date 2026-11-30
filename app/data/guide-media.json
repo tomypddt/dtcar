@@ -2815,7 +2815,18 @@
       "source": "https://www.facebook.com/dulichphilippinesdttour",
       "credit": "DT Tour · album tư liệu Ami"
     },
-    "source": "https://www.facebook.com/photo/?fbid=498472853298724"
+    "source": "https://www.facebook.com/photo/?fbid=498472853298724",
+    "additionalPhotos": [
+      {
+        "src": "/images/dt-tour/2025-26/little-3-ab85fa9606.webp",
+        "alt": "Khách ngồi quanh bàn dưới mái che trên nhà bè ở Little Boracay, Batangas.",
+        "width": 664,
+        "height": 1050,
+        "source": "/travel/little-boracay-batangas/",
+        "credit": "DT Tour · ảnh Lisa trong kho Ami chia sẻ",
+        "sectionHeading": "Tình huống thực tế"
+      }
+    ]
   },
   "fortune-island-cho-doan-muon-chu-yeu-chup-anh": {
     "src": "/images/dt-tour/2025-26/cc-fortune-island-path-to-greece-412a543880.webp",
@@ -2875,7 +2886,18 @@
       "source": "https://www.facebook.com/dulichphilippinesdttour",
       "credit": "DT Tour · kho ảnh Ami chia sẻ"
     },
-    "source": "https://www.facebook.com/photo/?fbid=122143882124790161"
+    "source": "https://www.facebook.com/photo/?fbid=122143882124790161",
+    "additionalPhotos": [
+      {
+        "src": "/images/dt-tour/2025-26/boracay-17-570c8a2940.webp",
+        "alt": "Hai khách mặc áo phao trải nghiệm dù kéo đôi từ thuyền ở Boracay.",
+        "width": 788,
+        "height": 1050,
+        "source": "/travel/parasailing-boracay/",
+        "credit": "DT Tour · kho ảnh Ami chia sẻ",
+        "sectionHeading": "Tình huống thực tế"
+      }
+    ]
   },
   "bohol-va-cebu-cho-nhom-co-mot-nguoi-ve-som": {
     "src": "/images/dt-tour/2025-26/fb-bohol-pamilacan-shoreline-and-boats-abea6162ec.webp",
@@ -4009,7 +4031,18 @@
       "height": 1200,
       "source": "https://www.facebook.com/photo/?fbid=122143882268790161",
       "credit": "Du Lịch Philippines - DT Tour · Facebook"
-    }
+    },
+    "additionalPhotos": [
+      {
+        "src": "/images/dt-tour/2025-26/boracay-19-ada60e8b98.webp",
+        "alt": "Dãy ghế nằm và ô che nắng dưới hàng dừa bên bãi biển Boracay.",
+        "width": 735,
+        "height": 980,
+        "source": "/travel/caticlan-ra-dao-boracay/",
+        "credit": "DT Tour · kho ảnh Ami chia sẻ",
+        "sectionHeading": "Cách áp dụng cho tình huống này"
+      }
+    ]
   },
   "cebu-activity-options-field-guide": {
     "src": "/images/editorial/guide-expansion/cebu-activity-options-field-guide.webp",
@@ -5511,7 +5544,18 @@
     "height": 1200,
     "source": "https://www.facebook.com/photo/?fbid=122160763442790161",
     "credit": "Du Lịch Philippines - DT Tour · Facebook",
-    "kind": "photo"
+    "kind": "photo",
+    "additionalPhotos": [
+      {
+        "src": "/images/dt-tour/2025-26/tagaytay-8-cc9ceb3dc6.webp",
+        "alt": "Mặt sân ướt và sương mù trước quán cà phê có tháp đồng hồ tại Tagaytay.",
+        "width": 1080,
+        "height": 810,
+        "source": "/travel/tagaytay-ngam-ho-taal/",
+        "credit": "DT Tour · ảnh Lisa trong kho Ami chia sẻ",
+        "sectionHeading": "Tình huống thực tế cần chuẩn bị"
+      }
+    ]
   },
   "tagaytay-comfort-stop-field-guide": {
     "src": "/images/editorial/guide-photos/dtc-img-02602.webp",
@@ -6216,6 +6260,24 @@
     "height": 911,
     "source": "https://www.facebook.com/photo/?fbid=937401992739139",
     "credit": "DT Car photo archive · Facebook",
+    "kind": "photo"
+  },
+  "cebu-comfort-stop-field-guide": {
+    "src": "/images/dt-tour/2025-26/cebu-53-6bcbc49b3a.webp",
+    "alt": "Khách ngồi trên xích đu dưới tán cây, cạnh bãi biển Cebu.",
+    "width": 724,
+    "height": 980,
+    "source": "/travel/moalboal-mot-buoi-o-bien/",
+    "credit": "DT Tour · kho ảnh Ami chia sẻ",
+    "kind": "photo"
+  },
+  "el-nido-ticket-line-items-field-guide": {
+    "src": "/images/dt-tour/2025-26/tele-el-nido-lagoons-3103404c83.webp",
+    "alt": "Bộ ảnh DT Tour ghi lại các thuyền có phao cân bằng, bãi cát và vách đá ở El Nido.",
+    "width": 800,
+    "height": 450,
+    "source": "/travel/hoang-hon-el-nido/",
+    "credit": "DT Tour · bộ ảnh Telegram ngày 1/8/2025",
     "kind": "photo"
   }
 }
