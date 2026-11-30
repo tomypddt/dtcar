@@ -622,6 +622,16 @@
         "height": 682,
         "source": "https://www.facebook.com/photo.php?fbid=122107795215388738",
         "credit": "Driver Recruitment Hub PH · Facebook"
+      },
+      {
+        "src": "/images/editorial/guide-photos/dtc-img-06588.webp",
+        "alt": "A line of electric vehicles parked in a staging area.",
+        "width": 1320,
+        "height": 880,
+        "source": "https://www.facebook.com/photo/?fbid=122134831023059737",
+        "credit": "DT Car 필리핀 명차 · Facebook",
+        "kind": "photo",
+        "sectionHeading": "Choose a route the fleet really runs"
       }
     ]
   },
@@ -755,7 +765,19 @@
     "source": "https://www.facebook.com/photo.php?fbid=1580645953827698",
     "width": 750,
     "height": 1000,
-    "credit": "Duong Nguyen · Facebook"
+    "credit": "Duong Nguyen · Facebook",
+    "additionalPhotos": [
+      {
+        "src": "/images/editorial/guide-photos/dtc-img-00567.webp",
+        "alt": "A used car cabin photographed with its gear selector and front seats visible.",
+        "width": 1086,
+        "height": 1120,
+        "source": "https://www.facebook.com/photo/?fbid=234629429683069",
+        "credit": "DT Car Xe chất Philippines · Facebook",
+        "kind": "photo",
+        "sectionHeading": "Show mileage, cabin and useful details"
+      }
+    ]
   },
   "used-car-inspection-checklist": {
     "src": "/images/editorial/used-car-inspection-checklist-cover.webp",
@@ -844,7 +866,19 @@
       "width": 1200,
       "height": 1200,
       "source": "https://www.facebook.com/photo.php?fbid=122361280364008877"
-    }
+    },
+    "additionalPhotos": [
+      {
+        "src": "/images/editorial/guide-photos/dtc-img-08130.webp",
+        "alt": "An open tailgate showing how the luggage area sits behind the rear seats.",
+        "width": 1280,
+        "height": 605,
+        "source": "https://www.facebook.com/photo/?fbid=122261569016080883",
+        "credit": "DT Car 菲信二手车 · Facebook",
+        "kind": "photo",
+        "sectionHeading": "Test the row you will use every week"
+      }
+    ]
   },
   "used-pickup-manila-work-family": {
     "src": "/images/editorial/used-pickup-manila-work-family-cover.webp",
@@ -948,7 +982,29 @@
     "width": 797,
     "height": 1200,
     "source": "https://www.facebook.com/photo.php?fbid=122190086960790161",
-    "kind": "photo"
+    "kind": "photo",
+    "additionalPhotos": [
+      {
+        "src": "/images/editorial/guide-photos/dtc-img-02582.webp",
+        "alt": "Vòng quay ven vịnh Manila nhìn vào lúc chạng vạng, trong album DT Tour.",
+        "width": 841,
+        "height": 1120,
+        "source": "https://www.facebook.com/photo/?fbid=122162082500790161",
+        "credit": "Du Lịch Philippines - DT Tour · Facebook",
+        "kind": "photo",
+        "sectionHeading": "Một phương án cho người lần đầu đến Manila"
+      },
+      {
+        "src": "/images/editorial/guide-photos/dtc-img-02587.webp",
+        "alt": "Khu đô thị ven vịnh Manila với hàng cọ và cầu đi bộ, trong album của DT Tour.",
+        "width": 1108,
+        "height": 1120,
+        "source": "https://www.facebook.com/photo/?fbid=122162082872790161",
+        "credit": "Du Lịch Philippines - DT Tour · Facebook",
+        "kind": "photo",
+        "sectionHeading": "Một phương án cho người lần đầu đến Manila"
+      }
+    ]
   },
   "cebu-hay-bohol-du-lich-tu-viet-nam": {
     "src": "/images/dt-tour/2025-26/fb-bohol-pamilacan-boats-offshore-20fda3f38f.webp",
@@ -1047,7 +1103,19 @@
     "width": 900,
     "height": 1200,
     "source": "https://www.facebook.com/photo.php?fbid=122377263014008877",
-    "kind": "photo"
+    "kind": "photo",
+    "additionalPhotos": [
+      {
+        "src": "/images/editorial/guide-photos/dtc-img-00906.webp",
+        "alt": "An automatic car’s gear selector and surrounding centre-console controls.",
+        "width": 840,
+        "height": 1120,
+        "source": "https://www.facebook.com/photo/?fbid=319697591176252",
+        "credit": "DT Car Xe chất Philippines · Facebook",
+        "kind": "photo",
+        "sectionHeading": "Ask about the exact transmission"
+      }
+    ]
   },
   "sell-car-with-two-sets-of-wheels-manila": {
     "src": "/images/editorial/sell-car-with-two-sets-of-wheels-manila-cover.webp",
@@ -1221,6 +1289,16 @@
         "height": 899,
         "source": "https://www.facebook.com/photo.php?fbid=271350879204733",
         "credit": "Mua bán ô tô cũ toàn quốc · Facebook"
+      },
+      {
+        "src": "/images/editorial/guide-photos/dtc-img-00500.webp",
+        "alt": "The driver’s seat, steering wheel and centre console seen through the open door.",
+        "width": 840,
+        "height": 1120,
+        "source": "https://www.facebook.com/photo/?fbid=220668794412466",
+        "credit": "DT Car Xe chất Philippines · Facebook",
+        "kind": "photo",
+        "sectionHeading": "Replicate a normal driving position"
       }
     ]
   },
@@ -1435,7 +1513,19 @@
       "height": 1200,
       "source": "https://www.facebook.com/photo/?fbid=122160763628790161",
       "credit": "Du Lịch Philippines - DT Tour · Facebook"
-    }
+    },
+    "additionalPhotos": [
+      {
+        "src": "/images/editorial/guide-photos/dtc-img-02608.webp",
+        "alt": "Một quán cà phê có đồ trang trí bằng len trong album Tagaytay.",
+        "width": 960,
+        "height": 913,
+        "source": "https://www.facebook.com/photo/?fbid=122165057636790161",
+        "credit": "Du Lịch Philippines - DT Tour · Facebook",
+        "kind": "photo",
+        "sectionHeading": "Chọn điểm dừng theo người đi cùng"
+      }
+    ]
   },
   "tour-manila-cho-khach-viet-co-chuyen-bay-toi": {
     "src": "/images/editorial/guide-photos/dtc-img-02677.webp",
@@ -1459,7 +1549,19 @@
     "width": 612,
     "height": 408,
     "kind": "photo",
-    "credit": "DT Tour · kho ảnh Ami chia sẻ"
+    "credit": "DT Tour · kho ảnh Ami chia sẻ",
+    "additionalPhotos": [
+      {
+        "src": "/images/editorial/guide-photos/dtc-img-02593.webp",
+        "alt": "Lối đi ven biển có hàng dừa trong album Cebu Ocean Park của DT Tour.",
+        "width": 840,
+        "height": 1120,
+        "source": "https://www.facebook.com/photo/?fbid=122162663126790161",
+        "credit": "Du Lịch Philippines - DT Tour · Facebook",
+        "kind": "photo",
+        "sectionHeading": "Lập hai lịch cùng điểm xuất phát"
+      }
+    ]
   },
   "tour-bohol-cho-nhom-co-tre-ngu-trua-dat-lich-rieng-the-nao": {
     "src": "/images/editorial/tour-bohol-cho-nhom-co-tre-ngu-trua-dat-lich-rieng-the-nao-cover.webp",
@@ -1753,7 +1855,19 @@
     "height": 803,
     "kind": "photo",
     "source": "https://www.facebook.com/photo.php?fbid=122188770242953146",
-    "credit": "Dong Huyen (tích xanh) · Facebook"
+    "credit": "Dong Huyen (tích xanh) · Facebook",
+    "additionalPhotos": [
+      {
+        "src": "/images/editorial/guide-photos/dtc-img-00837.webp",
+        "alt": "A vehicle raised in a workshop to provide access underneath.",
+        "width": 1320,
+        "height": 578,
+        "source": "/editorial-policy/",
+        "credit": "DT Car Xe chất Philippines · Facebook",
+        "kind": "photo",
+        "sectionHeading": "Inspection access"
+      }
+    ]
   },
   "which-used-car-works-for-a-wheelchair-that-folds-into-the-boot": {
     "src": "/images/editorial/guide-photos/dtc-img-11997.webp",
@@ -1770,7 +1884,19 @@
       "height": 1200,
       "source": "https://www.facebook.com/photo/?fbid=1010083934217239&set=pb.100056469240178.-2207520000",
       "credit": "Duong Nguyen · Facebook"
-    }
+    },
+    "additionalPhotos": [
+      {
+        "src": "/images/editorial/guide-photos/dtc-img-09452.webp",
+        "alt": "An open cargo area showing the lip between the loading edge and the boot floor.",
+        "width": 960,
+        "height": 720,
+        "source": "https://www.facebook.com/photo/?fbid=122208751712080883",
+        "credit": "DT Car 菲信二手车 · Facebook",
+        "kind": "photo",
+        "sectionHeading": "Folded chair size"
+      }
+    ]
   },
   "buying-a-second-hand-car-with-roof-rails-for-a-surfboard": {
     "src": "/images/editorial/buying-a-second-hand-car-with-roof-rails-for-a-surfboard-cover.webp",
@@ -1829,11 +1955,13 @@
     }
   },
   "selling-a-used-van-with-removable-passenger-seats": {
-    "src": "/images/editorial/selling-a-used-van-with-removable-passenger-seats-cover.webp",
-    "alt": "Worker unlatching the removable passenger bench of a parked van, strong view of floor mounting tracks and seat legs, no people seated.",
-    "width": 1200,
-    "height": 800,
-    "kind": "illustration"
+    "src": "/images/editorial/guide-photos/dtc-img-07689.webp",
+    "alt": "Cargo space and the back of the passenger seats, viewed through the open rear hatch.",
+    "width": 1280,
+    "height": 960,
+    "source": "https://www.facebook.com/photo/?fbid=122199860780080883",
+    "credit": "DT Car 菲信二手车 · Facebook",
+    "kind": "photo"
   },
   "selling-a-vehicle-used-for-ride-hailing-how-to-disclose-the-work-history": {
     "src": "/images/editorial/selling-a-vehicle-used-for-ride-hailing-how-to-disclose-the-work-history-cover.webp",
@@ -1842,7 +1970,19 @@
     "height": 1200,
     "source": "https://www.facebook.com/photo.php?fbid=1580646017161025",
     "kind": "photo",
-    "credit": "Duong Nguyen · Facebook"
+    "credit": "Duong Nguyen · Facebook",
+    "additionalPhotos": [
+      {
+        "src": "/images/editorial/guide-photos/dtc-img-07398.webp",
+        "alt": "A vehicle on a workshop lift, illustrating a service inspection.",
+        "width": 960,
+        "height": 604,
+        "source": "/editorial-policy/",
+        "credit": "DT Car 菲信二手车 · Facebook",
+        "kind": "photo",
+        "sectionHeading": "Maintenance interval"
+      }
+    ]
   },
   "selling-a-car-with-window-film-which-details-affect-inspection": {
     "src": "/images/editorial/selling-a-car-with-window-film-which-details-affect-inspection-cover.webp",
@@ -2011,7 +2151,19 @@
     "height": 990,
     "source": "https://www.facebook.com/photo/?fbid=122104467255266247",
     "credit": "VGreen Partner Philippines · Facebook",
-    "kind": "photo"
+    "kind": "photo",
+    "additionalPhotos": [
+      {
+        "src": "/images/editorial/guide-photos/dtc-img-03299.webp",
+        "alt": "A wall-mounted charger beside a connected electric car.",
+        "width": 840,
+        "height": 1120,
+        "source": "https://www.facebook.com/photo/?fbid=122216837396332853",
+        "credit": "Lisa Dong · Facebook",
+        "kind": "photo",
+        "sectionHeading": "Installation scope"
+      }
+    ]
   },
   "vinfast-quotation-for-a-buyer-who-already-has-an-ev-charger": {
     "src": "/images/editorial/vinfast-quotation-for-a-buyer-who-already-has-an-ev-charger-cover.webp",
@@ -2110,6 +2262,16 @@
         "height": 1200,
         "source": "https://www.facebook.com/photo/?fbid=122166334310790161",
         "credit": "Du Lịch Philippines - DT Tour · Facebook"
+      },
+      {
+        "src": "/images/editorial/guide-photos/dtc-img-02618.webp",
+        "alt": "Cửa gỗ chạm khắc tại nhà thờ San Agustin, Intramuros.",
+        "width": 896,
+        "height": 1120,
+        "source": "https://www.facebook.com/photo/?fbid=122166334424790161",
+        "credit": "Du Lịch Philippines - DT Tour · Facebook",
+        "kind": "photo",
+        "sectionHeading": "Điểm ưu tiên"
       }
     ]
   },
@@ -2786,6 +2948,16 @@
         "height": 1200,
         "source": "https://www.facebook.com/photo.php?fbid=122133297242780615",
         "credit": "DT Tour 菲信旅行社 · Facebook"
+      },
+      {
+        "src": "/images/editorial/guide-photos/dtc-img-02601.webp",
+        "alt": "Bờ biển Boracay nhìn từ trên cao trong album chuyến bay ngắm cảnh của DT Tour.",
+        "width": 720,
+        "height": 960,
+        "source": "https://www.facebook.com/photo/?fbid=122162912786790161",
+        "credit": "Du Lịch Philippines - DT Tour · Facebook",
+        "kind": "photo",
+        "sectionHeading": "Tình huống thực tế"
       }
     ]
   },
@@ -2881,6 +3053,16 @@
         "height": 1200,
         "source": "https://www.facebook.com/photo.php?fbid=122131586126780615",
         "credit": "DT Tour 菲信旅行社 · Facebook"
+      },
+      {
+        "src": "/images/editorial/guide-photos/dtc-img-02616.webp",
+        "alt": "Lối đi chính và trần nhà thờ San Agustin trong khu Intramuros.",
+        "width": 852,
+        "height": 1120,
+        "source": "https://www.facebook.com/photo/?fbid=122166334352790161",
+        "credit": "Du Lịch Philippines - DT Tour · Facebook",
+        "kind": "photo",
+        "sectionHeading": "Tình huống thực tế"
       }
     ]
   },
@@ -3219,6 +3401,16 @@
         "height": 1200,
         "source": "https://www.facebook.com/photo.php?fbid=122202700586953146",
         "credit": "Dong Huyen · Facebook"
+      },
+      {
+        "src": "/images/editorial/guide-photos/dtc-img-05154.webp",
+        "alt": "A yellow VinFast VF 3 outdoors, showing its appearance in daylight.",
+        "width": 730,
+        "height": 1120,
+        "source": "https://www.facebook.com/photo/?fbid=122162330978747133",
+        "credit": "Lisa Dong - DT Car · Facebook",
+        "kind": "photo",
+        "sectionHeading": "Match the demo to your parking routine"
       }
     ]
   },
@@ -3324,7 +3516,19 @@
       "height": 1280,
       "source": "https://www.facebook.com/photo.php?fbid=122384853650008877",
       "credit": "DT Car · Facebook"
-    }
+    },
+    "additionalPhotos": [
+      {
+        "src": "/images/editorial/guide-photos/dtc-img-07366.webp",
+        "alt": "A close photograph of the full wheel and tyre for identifying the area inspected.",
+        "width": 1280,
+        "height": 960,
+        "source": "https://www.facebook.com/photo/?fbid=122127109544080883",
+        "credit": "DT Car 菲信二手车 · Facebook",
+        "kind": "photo",
+        "sectionHeading": "Make it clear which wheel the photo shows"
+      }
+    ]
   },
   "used-car-appraisal-manila-uneven-cabin-trim": {
     "src": "/images/editorial/market-expansion/used-car-appraisal-manila-uneven-cabin-trim-cover.webp",
@@ -3404,11 +3608,13 @@
     }
   },
   "hoc-lai-philippines-thu-trinh-do-o-bai-tap": {
-    "src": "/images/editorial/market-expansion/hoc-lai-philippines-thu-trinh-do-o-bai-tap-cover.webp",
-    "alt": "Ảnh minh họa giáo viên quan sát học viên trong xe tập lái.",
-    "width": 764,
-    "height": 508,
-    "kind": "illustration",
+    "src": "/images/editorial/guide-photos/dtc-img-01916.webp",
+    "alt": "Tư thế hai tay đặt trên vô-lăng ô tô.",
+    "width": 910,
+    "height": 532,
+    "source": "https://www.facebook.com/photo/?fbid=872453402567332",
+    "credit": "DT Car Xe chất Philippines · Facebook",
+    "kind": "photo",
     "inlinePhoto": {
       "src": "/images/editorial/market-expansion/hoc-lai-philippines-thu-trinh-do-o-bai-tap-detail.webp",
       "alt": "Ảnh minh họa khu vực tập lái có cọc tiêu dành cho buổi đánh giá.",
@@ -3699,6 +3905,16 @@
         "height": 1200,
         "source": "https://www.facebook.com/photo/?fbid=122134185218790161",
         "credit": "Du Lịch Philippines - DT Tour · Facebook"
+      },
+      {
+        "src": "/images/editorial/guide-photos/dtc-img-02516.webp",
+        "alt": "Mặt vịnh Subic và đường chân trời nhìn từ chuyến đi trong album DT Tour.",
+        "width": 616,
+        "height": 806,
+        "source": "https://www.facebook.com/photo/?fbid=122134186064790161",
+        "credit": "Du Lịch Philippines - DT Tour · Facebook",
+        "kind": "photo",
+        "sectionHeading": "Chốt thời điểm cả nhóm phải có mặt"
       }
     ]
   },
@@ -4207,7 +4423,19 @@
       "height": 1050,
       "source": "https://www.facebook.com/dulichphilippinesdttour",
       "credit": "DT Tour · kho ảnh Ami chia sẻ"
-    }
+    },
+    "additionalPhotos": [
+      {
+        "src": "/images/editorial/guide-photos/dtc-img-02589.webp",
+        "alt": "Kayak trên bãi biển trong album hoạt động ở Cebu của DT Tour.",
+        "width": 840,
+        "height": 1120,
+        "source": "https://www.facebook.com/photo/?fbid=122162662910790161",
+        "credit": "Du Lịch Philippines - DT Tour · Facebook",
+        "kind": "photo",
+        "sectionHeading": "Cách áp dụng cho tình huống này"
+      }
+    ]
   },
   "coron-activity-options-field-guide": {
     "src": "/images/editorial/guide-expansion/coron-activity-options-field-guide.webp",
@@ -4401,6 +4629,16 @@
         "height": 1200,
         "source": "https://www.facebook.com/photo.php?fbid=122132031674780615",
         "credit": "DT Tour 菲信旅行社 · Facebook"
+      },
+      {
+        "src": "/images/editorial/guide-photos/dtc-img-02609.webp",
+        "alt": "Thuyền buồm trên mặt biển lúc hoàng hôn trong album Boracay của DT Tour.",
+        "width": 840,
+        "height": 1120,
+        "source": "https://www.facebook.com/photo/?fbid=122166204974790161",
+        "credit": "Du Lịch Philippines - DT Tour · Facebook",
+        "kind": "photo",
+        "sectionHeading": "Cách áp dụng cho tình huống này"
       }
     ]
   },
@@ -4475,6 +4713,16 @@
         "height": 1200,
         "source": "https://www.facebook.com/photo/?fbid=122190796334790161",
         "credit": "Du Lịch Philippines - DT Tour · Facebook"
+      },
+      {
+        "src": "/images/editorial/guide-photos/dtc-img-02607.webp",
+        "alt": "Một điểm dừng tham quan có tháp đồng hồ và hàng cây trong album Tagaytay của DT Tour.",
+        "width": 840,
+        "height": 1120,
+        "source": "https://www.facebook.com/photo/?fbid=122165057588790161",
+        "credit": "Du Lịch Philippines - DT Tour · Facebook",
+        "kind": "photo",
+        "sectionHeading": "Tình huống thực tế"
       }
     ]
   },
@@ -5729,7 +5977,19 @@
     "height": 1200,
     "source": "https://www.facebook.com/photo/?fbid=122161892396790161",
     "credit": "Du Lịch Philippines - DT Tour · Facebook",
-    "kind": "photo"
+    "kind": "photo",
+    "additionalPhotos": [
+      {
+        "src": "/images/editorial/guide-photos/dtc-img-02597.webp",
+        "alt": "Một món mì hải sản trong album chuyến tham quan Cebu của DT Tour.",
+        "width": 840,
+        "height": 1120,
+        "source": "https://www.facebook.com/photo/?fbid=122162663378790161",
+        "credit": "Du Lịch Philippines - DT Tour · Facebook",
+        "kind": "photo",
+        "sectionHeading": "Cách áp dụng cho tình huống này"
+      }
+    ]
   },
   "cebu-accessibility-field-guide": {
     "src": "/images/editorial/guide-photos/dtc-img-02749.webp",
@@ -6815,6 +7075,141 @@
     "height": 960,
     "source": "https://www.facebook.com/photo/?fbid=122179747766080883",
     "credit": "DT Car photo archive · Facebook",
+    "kind": "photo"
+  },
+  "selling-a-car-in-makati-with-restricted-parking-access": {
+    "src": "/images/editorial/guide-photos/dtc-img-00491.webp",
+    "alt": "A sedan in a numbered indoor parking bay, illustrating access at a viewing.",
+    "width": 1320,
+    "height": 990,
+    "source": "https://www.facebook.com/photo/?fbid=219670501178962",
+    "credit": "DT Car Xe chất Philippines · Facebook",
+    "kind": "photo"
+  },
+  "a-second-hand-sedan-for-a-wheelchair-in-the-boot": {
+    "src": "/images/editorial/guide-photos/dtc-img-08184.webp",
+    "alt": "An open sedan boot showing the available shape and loading opening.",
+    "width": 960,
+    "height": 720,
+    "source": "https://www.facebook.com/photo/?fbid=122254054880080883",
+    "credit": "DT Car 菲信二手车 · Facebook",
+    "kind": "photo"
+  },
+  "a-used-toyota-vios-with-two-different-trim-descriptions": {
+    "src": "/images/editorial/guide-photos/dtc-img-00435.webp",
+    "alt": "A rear view of a Toyota Vios, showing the body profile and rear badging.",
+    "width": 840,
+    "height": 1120,
+    "source": "/editorial-policy/",
+    "credit": "DT Car Xe chất Philippines · Facebook",
+    "kind": "photo"
+  },
+  "appraisal-of-an-ex-fleet-vehicle-sold-individually": {
+    "src": "/images/editorial/guide-photos/dtc-img-01801.webp",
+    "alt": "A line of turquoise electric taxis, illustrating a fleet configuration.",
+    "width": 1320,
+    "height": 880,
+    "source": "/editorial-policy/",
+    "credit": "DT Car Xe chất Philippines · Facebook",
+    "kind": "photo"
+  },
+  "pickup-dealer-offer-validity-field-guide": {
+    "src": "/images/editorial/guide-photos/dtc-img-08840.webp",
+    "alt": "A black pickup photographed side-on in a showroom.",
+    "width": 1280,
+    "height": 960,
+    "source": "https://www.facebook.com/photo/?fbid=122240487080080883",
+    "credit": "DT Car 菲信二手车 · Facebook",
+    "kind": "photo"
+  },
+  "family-sedan-dealer-offer-validity-field-guide": {
+    "src": "/images/editorial/guide-photos/dtc-img-00724.webp",
+    "alt": "A white sedan shown in profile beside a tree-lined road.",
+    "width": 1320,
+    "height": 990,
+    "source": "https://www.facebook.com/photo/?fbid=268674036278608",
+    "credit": "DT Car Xe chất Philippines · Facebook",
+    "kind": "photo"
+  },
+  "compact-car-dealer-offer-validity-field-guide": {
+    "src": "/images/editorial/guide-photos/dtc-img-00570.webp",
+    "alt": "A compact red hatchback shown from the side.",
+    "width": 1320,
+    "height": 990,
+    "source": "https://www.facebook.com/photo/?fbid=236511369494875",
+    "credit": "DT Car Xe chất Philippines · Facebook",
+    "kind": "photo"
+  },
+  "compact-car-intermittent-warning-field-guide": {
+    "src": "/images/editorial/guide-photos/dtc-img-00546.webp",
+    "alt": "A digital instrument cluster showing the layout of its gauges.",
+    "width": 840,
+    "height": 1120,
+    "source": "https://www.facebook.com/photo/?fbid=231581016654577",
+    "credit": "DT Car Xe chất Philippines · Facebook",
+    "kind": "photo"
+  },
+  "hoc-phi-lai-xe-so-tu-dong-o-manila-gom-nhung-khoan-nao": {
+    "src": "/images/editorial/guide-photos/dtc-img-00572.webp",
+    "alt": "Khoang lái ô tô có cần số tự động, dùng để minh họa loại xe tập.",
+    "width": 1320,
+    "height": 990,
+    "source": "https://www.facebook.com/photo/?fbid=236511379494874",
+    "credit": "DT Car Xe chất Philippines · Facebook",
+    "kind": "photo"
+  },
+  "vf-7-charging-access-field-guide": {
+    "src": "/images/editorial/guide-photos/dtc-img-06656.webp",
+    "alt": "A black VinFast VF 7 on display in a showroom.",
+    "width": 1120,
+    "height": 1120,
+    "source": "https://www.facebook.com/photo/?fbid=122133628647059737",
+    "credit": "DT Car 필리핀 명차 · Facebook",
+    "kind": "photo"
+  },
+  "coron-trip-start-point-field-guide": {
+    "src": "/images/editorial/guide-photos/dtc-img-02525.webp",
+    "alt": "Vách đá vôi bên vùng nước xanh trong album hành trình đảo Coron của DT Tour.",
+    "width": 840,
+    "height": 1120,
+    "source": "https://www.facebook.com/photo/?fbid=122136768482790161",
+    "credit": "Du Lịch Philippines - DT Tour · Facebook",
+    "kind": "photo"
+  },
+  "coron-travel-bag-plan-field-guide": {
+    "src": "/images/editorial/guide-photos/dtc-img-02626.webp",
+    "alt": "Bãi biển và thuyền nhỏ sát bờ trong album các bãi biển Coron.",
+    "width": 700,
+    "height": 1120,
+    "source": "https://www.facebook.com/photo/?fbid=122167398176790161",
+    "credit": "Du Lịch Philippines - DT Tour · Facebook",
+    "kind": "photo"
+  },
+  "tagaytay-separate-transport-field-guide": {
+    "src": "/images/editorial/guide-photos/dtc-img-02565.webp",
+    "alt": "Cảnh hồ Taal và đảo núi lửa nhìn từ trên cao trong album Tagaytay.",
+    "width": 840,
+    "height": 1120,
+    "source": "https://www.facebook.com/photo/?fbid=122160763730790161",
+    "credit": "Du Lịch Philippines - DT Tour · Facebook",
+    "kind": "photo"
+  },
+  "tagaytay-travel-bag-plan-field-guide": {
+    "src": "/images/editorial/guide-photos/dtc-img-02604.webp",
+    "alt": "Không gian nghỉ chân trong một quán cà phê ở Tagaytay.",
+    "width": 840,
+    "height": 1120,
+    "source": "https://www.facebook.com/photo/?fbid=122165057336790161",
+    "credit": "Du Lịch Philippines - DT Tour · Facebook",
+    "kind": "photo"
+  },
+  "cebu-trip-start-point-field-guide": {
+    "src": "/images/editorial/guide-photos/dtc-img-02594.webp",
+    "alt": "Hàng dừa, hồ bơi và bờ biển trong album Cebu của DT Tour.",
+    "width": 840,
+    "height": 1120,
+    "source": "https://www.facebook.com/photo/?fbid=122162663156790161",
+    "credit": "Du Lịch Philippines - DT Tour · Facebook",
     "kind": "photo"
   }
 }
