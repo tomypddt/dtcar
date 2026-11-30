@@ -58,5 +58,10 @@ export default function ProductsServices() {
         {group.id === "vinfast" && <Link className={styles.more} href={compareLimoMpvPath}>Compare Limo Green and MPV 7 →</Link>}
       </section>
     ))}
+    <section className={styles.catalogue}><h2>For fleets, workshops & property partners</h2><div className={styles.directoryGrid}>{[
+      ["Workshop support","Arrange maintenance, repairs and aftersales coordination.","/business/vinfast-workshop-service/","/images/refresh/workshop.webp"],
+      ["Fleet & installation projects","Discuss vehicle preparation, installation scope and field coordination.","/projects/","/images/refresh/fleet-technical.webp"],
+      ["Charging-site proposals","Share a location for screening and technical assessment.","/business/vgreen-charging-site-proposal/","/images/vgreen-site.jpeg"],
+    ].map(([title,description,href,image])=><Link className={styles.card} href={href} key={href}><img src={image} alt={title} loading="lazy" width={1200} height={720}/><div><h3>{title}</h3><p>{description}</p><span>Explore service →</span></div></Link>)}</div></section>
   </div></SubPage>;
 }

@@ -5,3 +5,5 @@
 .tableWrap{overflow-x:auto;margin-top:1rem}.variantTable{width:100%;min-width:420px;border-collapse:collapse;text-align:left}.variantTable caption{text-align:left;font-size:1.1rem;font-weight:750;padding:.45rem 0}.variantTable th,.variantTable td{border-bottom:1px solid #e2e4ea;padding:.75rem .8rem}.variantTable th{font-weight:750}.variantTable small{display:block;font-weight:400;color:#4a5561;margin-top:.3rem}.variantTable td{white-space:nowrap}
 
 .gallery img[data-format="portrait"]{object-fit:contain;background:#edf0f4}
+
+.stats>div,.priceGrid>div,.offers>div,.specGrid>div,.gallery figure{border-radius:5px;background:#fff;border-color:#e1e2dc}.gallery{gap:20px}.gallery figcaption{padding:18px}.priceGrid>div{border-top:3px solid #b8132b}.variantTable thead{background:#ecece5}
