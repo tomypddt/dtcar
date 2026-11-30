@@ -1,3 +1,4 @@
+import BusinessStory from "@/app/components/BusinessStory";
 import Link from 'next/link';
 import { PageHero, SubPage } from "@/app/components/Subpage";
 import { pageMetadata } from "@/app/data/site";

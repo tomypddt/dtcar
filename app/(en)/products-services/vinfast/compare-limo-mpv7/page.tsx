@@ -1,3 +1,4 @@
+import BusinessStory from "@/app/components/BusinessStory";
 import Link from "next/link";
 import { SubPage } from "@/app/components/Subpage";
 import { pageMetadata } from "@/app/data/site";
@@ -28,5 +29,5 @@ export default function LimoMpvComparison(){
   </div></section>
   <section className={layout.section}><h2>Ask for a quote by model</h2><div className={styles.related}>{choices.map(m=><a href={modelMessenger(m)} key={m.slug} data-enquiry-service={m.campaign}>Message DT Car about {m.name} ↗</a>)}</div></section>
   <p className={styles.note}>Specifications: <a href="https://platform.greengsm.ph/limo_green">Limo Green Philippine model sheet</a> · <a href="https://vinfastauto.us/investor-relations/news/vinfast-officially-launches-vf-mpv-7-in-the-philippines">VF MPV 7 Philippine launch</a>.</p>
- </article></SubPage>;
+ <BusinessStory area="vehicles" showPhoto={false}/></article></SubPage>;
 }

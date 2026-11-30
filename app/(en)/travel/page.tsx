@@ -1,3 +1,4 @@
+import BusinessStory from "@/app/components/BusinessStory";
 import PhotoCollection from "@/app/components/PhotoCollection";
 import { photoGroups, servicePhotoGroups } from "@/app/data/photo-collection";
 import EditorialHero from "@/app/components/EditorialHero";
@@ -39,4 +40,4 @@ export default function TravelPage(){return <SubPage>
   <section className="tourGallery"><div><p className="eyebrow">REAL DT TOUR JOURNEYS</p><h2>Photographs from the places we take our guests.</h2></div><div className="tourMasonry">{photos.map((src,i)=><figure key={src}><img loading="lazy" decoding="async" src={galleryPreview(src)} alt={`DT Tour Philippines journey ${i+1}`}/></figure>)}</div></section>
   <section className="travelStoryLink"><p className="eyebrow">DT TOUR JOURNAL</p><h2>Read the full travel story.</h2><p>Discover how DT Tour connects private transport, local coordination, nature, heritage and island experiences in one flexible journey.</p><Link prefetch={false} className="primary darkPrimary" href="/news/dt-tour-philippines-curated-journeys">Read the article →</Link></section>
   <section className="cta tourCta"><p className="eyebrow light">YOUR PHILIPPINES JOURNEY</p><h2>Tell us what you want to experience.</h2><p>We will help shape the route, transport and activities around your schedule.</p><a className="primary" target="_blank" rel="noreferrer" href="https://m.me/dulichphilippinesdttour">Message DT Tour</a></section>
-</SubPage>}
+<BusinessStory showPhoto={false} area="travel"/></SubPage>}

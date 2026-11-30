@@ -1,3 +1,4 @@
+import BusinessStory from "@/app/components/BusinessStory";
 import PhotoCollection from "@/app/components/PhotoCollection";
 import { photoGroups, servicePhotoGroups } from "@/app/data/photo-collection";
 import serviceReading from "@/app/data/service-reading.json";
@@ -86,5 +87,6 @@ export default async function AdLandingPage({ params }: Props) {
     </section>
     {extra && <p className={styles.more}><Link href={page.details.href}>{page.details.label} →</Link></p>}
   <PhotoCollection ids={page.slug === "tour-philippines" ? photoGroups.travel : page.slug === "vinfast" ? photoGroups.vinfast : photoGroups.used} vi={vi} title={vi ? "Thêm những góc nhìn thực tế" : "A closer look in photographs"} intro={page.slug === "tour-philippines" ? "Ảnh từ DT Tour: biển, vịnh, du thuyền và những trải nghiệm dọc hành trình." : "Photographs from our public channels. Confirm the exact vehicle, condition and availability with the team."}/>
-  </article></SubPage>;
+  {page.slug !== "tour-philippines" && <BusinessStory showPhoto={false} area={page.slug === "vinfast" ? "vehicles" : "used"}/>}
+</article></SubPage>;
 }

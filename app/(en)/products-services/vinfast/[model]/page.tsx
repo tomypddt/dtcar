@@ -1,3 +1,4 @@
+import BusinessStory from "@/app/components/BusinessStory";
 import PhotoCollection from "@/app/components/PhotoCollection";
 import { photoGroups, servicePhotoGroups } from "@/app/data/photo-collection";
 import Link from "next/link";
@@ -50,5 +51,5 @@ export default async function ModelPage({params}:Props){
     <section className={layout.section}><h2>Frequently asked questions</h2><div className={layout.faq}>{model.faq.map(([q,a])=><details key={q}><summary>{q}</summary><p>{a}</p></details>)}</div></section>
     <section className={layout.section}><h2>Compare other models</h2>{["limo-green","mpv-7"].includes(model.slug) && <p className={styles.note}><Link href={compareLimoMpvPath}>Read the Limo Green vs VF MPV 7 comparison →</Link></p>}<div className={styles.related}>{vinfastAdModels.filter(m=>m.slug!==model.slug).map(m=><Link key={m.slug} href={vinfastModelPath(m.slug)}>{m.name} · From {peso(m.withPlan)} →</Link>)}</div><details className={styles.sources}><summary>Sources and photo credits</summary><ul>{model.sources.map(([name,href])=><li key={href}><a href={href}>{name}</a></li>)}</ul><p>Images are supplied by VinFast or from the DT Car photo library. Colours, equipment and availability can vary.</p></details></section>
   {model.slug === "vf3" && <PhotoCollection ids={[13147,13148,13215]} title="VF 3 through DT Car’s lens" intro="Real vehicle photographs from Lisa Dong’s DT Car channel. Colours and availability should be confirmed with the sales team."/>}
-  </article></SubPage>;
+  <BusinessStory showPhoto={false} area="vehicles"/></article></SubPage>;
 }

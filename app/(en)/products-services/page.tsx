@@ -21,7 +21,7 @@ const categories: { id: string; title: string; pages: CategoryPage[] }[] = [
     id: "vinfast", title: "Cars",
     pages: [
       { slug: "vinfast", title: "VinFast", description: "Explore the electric vehicle range, with prices, photos and individual model pages.", action: "Explore VinFast" },
-      { slug: "used-cars", title: "Buy a used car", description: "Browse the latest published selection of pre-owned cars, with listed prices and mileage.", action: "See used cars" },
+      { slug: "used-cars", title: "Buy a used car", description: "View published vehicle examples, then confirm current stock, condition, records and viewing arrangements with the team.", action: "See used cars" },
       { slug: "sell-your-car", title: "Sell your car", description: "See how DT Car appraises and buys used cars, and what to send for a quote.", action: "Get an appraisal" },
     ],
   },
@@ -46,7 +46,7 @@ export default function ProductsServices() {
         <div className={styles.directoryGrid}>
           {group.pages.map(page => (
             <Link className={`${styles.card} ${styles.categoryCard}`} key={page.slug} href={adPath(page.slug)} lang={page.lang}>
-              <img src={adImage(page.slug)} alt="" width={1200} height={720} loading="lazy" decoding="async"/>
+              <img src={page.slug==="vinfast"?"/images/collection/13148.webp":page.slug==="used-cars"?"/images/collection/00360.webp":page.slug==="sell-your-car"?"/images/collection/00359.webp":"/images/collection/15057.webp"} alt="" width={1200} height={720} loading="lazy" decoding="async"/>
               <div>
                 <h3>{page.title}</h3>
                 <p>{page.description}</p>

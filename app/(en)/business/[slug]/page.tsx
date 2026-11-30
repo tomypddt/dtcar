@@ -1,3 +1,5 @@
+import BusinessStory from "@/app/components/BusinessStory";
+import {capabilityForService} from "@/app/data/business-capabilities";
 import PhotoCollection from "@/app/components/PhotoCollection";
 import { photoGroups, servicePhotoGroups } from "@/app/data/photo-collection";
 import {serviceSearchDescriptions} from "@/app/data/search-titles";
@@ -58,7 +60,7 @@ export default async function ServicePage({ params }: Props) {
         </div>
         <img src={service.image} alt="" fetchPriority="high" />
       </header>
-      {servicePhotoGroups[service.slug] && <PhotoCollection ids={photoGroups[servicePhotoGroups[service.slug]]} title="A closer look" intro={servicePhotoGroups[service.slug] === "used" ? "Vehicle photographs from our public channels. Ask the team for current stock, condition and availability." : "Photographs from DT Car and our public business channels."}/> }
+      {servicePhotoGroups[service.slug] && <PhotoCollection ids={photoGroups[servicePhotoGroups[service.slug]].filter(id=>![13147,358,2091,5147].includes(id))} title="A closer look" intro={servicePhotoGroups[service.slug] === "used" ? "Vehicle photographs from our public channels. Ask the team for current stock, condition and availability." : "Photographs from DT Car and our public business channels."}/> }
       <div className="guideLayout">
         <div className="guideContent">
           {service.filipino && <p className="guideFilipino" lang="fil">{service.filipino}</p>}
@@ -78,6 +80,7 @@ export default async function ServicePage({ params }: Props) {
           <div><strong>DT Car Philippines</strong><a href="tel:+639060185666">+63 906 018 5666</a><Link prefetch={false} href="/contact/">Contact and language options</Link></div>
         </aside>
       </div>
+    {capabilityForService[service.slug] && <BusinessStory area={capabilityForService[service.slug]}/>}
     </article>
   </SubPage>;
 }

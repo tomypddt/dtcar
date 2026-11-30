@@ -14,6 +14,7 @@ export const profileLanguages = {
 
 export const organization = {
   "@type": "Organization",
+  legalName: "DT Car Auto Services",
   "@id": organizationId,
   name: brand,
   url: origin + "/",

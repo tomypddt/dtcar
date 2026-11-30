@@ -7,7 +7,7 @@ import { useState } from "react";
 
 const projects = [
   { tag: "VINFAST", title: "Sales & aftersales ecosystem", text: "Vehicle consultation, delivery coordination and workshop support in the Philippines.", image: "/images/vinfast-signing-primary.jpeg" },
-  { tag: "GREEN GSM", title: "Fleet preparation & installation", text: "Software, dash cams, taxi meters, stickers, driver recruitment, vehicle rental and fleet sales — including Green and LimoGreen.", image: "/images/refresh/fleet-yard.webp" },
+  { tag: "GREEN GSM", title: "Fleet preparation & installation", text: "Stickers, SIM-enabled dash cams, taxi meters and software preparation for Green and LimoGreen fleets, coordinated by vehicle and batch.", image: "/images/refresh/fleet-yard.webp" },
   { tag: "V-GREEN", title: "Charging network expansion", text: "Site sourcing, technical surveys, documentation and construction coordination for charging infrastructure.", image: "/images/vgreen-site.jpeg" },
   { tag: "XENTROMALL", title: "Mobility technology rollout", text: "Sticker installation, SIM-enabled dash cams and taxi meter deployment for operational fleets.", image: "/images/xentromall.jpeg" },
 ];
