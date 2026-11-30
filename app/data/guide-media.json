@@ -1017,7 +1017,18 @@
     "width": 900,
     "height": 1200,
     "source": "https://www.facebook.com/photo.php?fbid=122374363298008877",
-    "kind": "photo"
+    "kind": "photo",
+    "additionalPhotos": [
+      {
+        "src": "/images/collection/13211.webp",
+        "alt": "Yellow and black cabin trim on the rear seats and door of a modified car.",
+        "width": 960,
+        "height": 1280,
+        "source": "https://www.facebook.com/photo/?fbid=122131207850747133&set=pb.61572413993211.-2207520000",
+        "credit": "Lisa Dong · Facebook",
+        "sectionHeading": "Photograph the handover configuration"
+      }
+    ]
   },
   "vinfast-vf3-quote-two-commute-patterns": {
     "src": "/images/editorial/vinfast-vf3-quote-two-commute-patterns-cover.webp",
@@ -1175,6 +1186,15 @@
         "width": 1200,
         "height": 800,
         "source": "https://www.facebook.com/photo.php?fbid=122373360134008877",
+        "sectionHeading": "Build a repair timeline"
+      },
+      {
+        "src": "/images/collection/02091.webp",
+        "alt": "A detached engine assembly in a workshop beside a vehicle on a lift.",
+        "width": 1500,
+        "height": 1068,
+        "source": "https://www.facebook.com/photo/?fbid=942519172227421",
+        "credit": "DT Car photo archive · Facebook",
         "sectionHeading": "Build a repair timeline"
       }
     ]
@@ -3063,7 +3083,18 @@
       "height": 1400,
       "source": "https://www.facebook.com/photo.php?fbid=1006911259121545",
       "credit": "DT Car · Facebook"
-    }
+    },
+    "additionalPhotos": [
+      {
+        "src": "/images/collection/13147.webp",
+        "alt": "Front view of red and yellow VinFast VF 3s with their grilles and lamp trim visible.",
+        "width": 1500,
+        "height": 1229,
+        "source": "https://www.facebook.com/photo/?fbid=122174663084747133&set=pb.61572413993211.-2207520000",
+        "credit": "Lisa Dong · Facebook",
+        "sectionHeading": "Show which area you want to change"
+      }
+    ]
   },
   "used-suv-manila-compare-rear-vents-and-controls": {
     "src": "/images/editorial/market-expansion/used-suv-manila-compare-rear-vents-and-controls-cover.webp",
@@ -4109,7 +4140,18 @@
       "height": 962,
       "source": "https://www.facebook.com/photo/?fbid=122163572882953146",
       "credit": "Dong Huyen · Facebook"
-    }
+    },
+    "additionalPhotos": [
+      {
+        "src": "/images/collection/13215.webp",
+        "alt": "A blue VinFast VF 3 with a presentation bow in the showroom.",
+        "width": 1058,
+        "height": 1500,
+        "source": "https://www.facebook.com/photo/?fbid=122160906158747133&set=pb.61572413993211.-2207520000",
+        "credit": "Lisa Dong · Facebook",
+        "sectionHeading": "What to check in this situation"
+      }
+    ]
   },
   "compact-hatch-parking-aid-display-field-guide": {
     "src": "/images/editorial/facebook-refresh/compact-hatch-parking-aid-display-field-guide-cover.webp",
@@ -4399,7 +4441,18 @@
     "height": 2048,
     "source": "/news/vgreen-charging-network-philippines/",
     "credit": "DT Car project archive",
-    "kind": "photo"
+    "kind": "photo",
+    "additionalPhotos": [
+      {
+        "src": "/images/collection/05151.webp",
+        "alt": "A visitor in a hard hat examines wall-mounted equipment at a V-Green charging site.",
+        "width": 1400,
+        "height": 949,
+        "source": "https://www.facebook.com/photo/?fbid=122170418030747133",
+        "credit": "Lisa Dong · Facebook",
+        "sectionHeading": "Applying this to your decision"
+      }
+    ]
   },
   "budgeting-depot-time-for-taxi-meter-installations": {
     "src": "/images/story-gsm-fleet.jpeg",
@@ -6145,6 +6198,24 @@
     "height": 1280,
     "alt": "Two people inspect a black vehicle with its bonnet open before appraisal.",
     "credit": "DT Car 菲信二手车 · Facebook",
+    "kind": "photo"
+  },
+  "what-to-send-for-a-remote-suv-valuation": {
+    "src": "/images/collection/00357.webp",
+    "alt": "A white Porsche SUV photographed from the front quarter in a parking bay.",
+    "width": 960,
+    "height": 1280,
+    "source": "https://www.facebook.com/photo/?fbid=122104525275548166",
+    "credit": "DT Car photo archive · Facebook",
+    "kind": "photo"
+  },
+  "small-suv-tyre-quote-field-guide": {
+    "src": "/images/collection/02057.webp",
+    "alt": "Front and rear wheels of a white Mercedes-Benz SUV viewed from the front quarter.",
+    "width": 1284,
+    "height": 911,
+    "source": "https://www.facebook.com/photo/?fbid=937401992739139",
+    "credit": "DT Car photo archive · Facebook",
     "kind": "photo"
   }
 }
