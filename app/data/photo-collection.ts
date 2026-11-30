@@ -1,5 +1,68 @@
 export type CollectionPhoto = { src: string; caption: string; captionVi?: string; width: number; height: number; source: string };
 export const collection: Record<number, CollectionPhoto> = {
+  "17": {
+    "src": "/images/collection/00017.webp",
+    "caption": "A laptop set up in front of a turquoise fleet vehicle during technical work.",
+    "width": 1320,
+    "height": 1122,
+    "source": "https://www.facebook.com/photo/?fbid=122174414030953146"
+  },
+  "34": {
+    "src": "/images/collection/00034.webp",
+    "caption": "Outdoor charging equipment, with cables and connectors visible on the right.",
+    "width": 1326,
+    "height": 838,
+    "source": "https://www.facebook.com/photo/?fbid=122153654012953146"
+  },
+  "71": {
+    "src": "/images/collection/00071.webp",
+    "caption": "The underside of an electric vehicle, with the drive assembly and orange high-voltage cables in view.",
+    "width": 1400,
+    "height": 788,
+    "source": "https://www.facebook.com/photo/?fbid=122145641780953146"
+  },
+  "1943": {
+    "src": "/images/collection/01943.webp",
+    "caption": "Several VinFast VF 3s outside a shopping centre, seen from beside the blue car.",
+    "width": 1400,
+    "height": 1050,
+    "source": "https://www.facebook.com/photo/?fbid=577405158738826"
+  },
+  "1954": {
+    "src": "/images/collection/01954.webp",
+    "caption": "A row of VinFast VF 3s parked along the street.",
+    "width": 1050,
+    "height": 1400,
+    "source": "https://www.facebook.com/photo/?fbid=737501272729213"
+  },
+  "1976": {
+    "src": "/images/collection/01976.webp",
+    "caption": "Rear bench, head restraints and seat belts viewed through the open tailgate.",
+    "width": 1147,
+    "height": 950,
+    "source": "https://www.facebook.com/photo/?fbid=767199256426081"
+  },
+  "2023": {
+    "src": "/images/collection/02023.webp",
+    "caption": "The digital instrument cluster photographed from the driver’s seat.",
+    "width": 1400,
+    "height": 933,
+    "source": "https://www.facebook.com/photo/?fbid=874022359077103"
+  },
+  "2057": {
+    "src": "/images/collection/02057.webp",
+    "caption": "A white Mercedes-Benz SUV photographed from the front quarter.",
+    "width": 1284,
+    "height": 911,
+    "source": "https://www.facebook.com/photo/?fbid=937401992739139"
+  },
+  "5151": {
+    "src": "/images/collection/05151.webp",
+    "caption": "A hard-hat site visitor beside wall-mounted V-Green charging equipment.",
+    "width": 1400,
+    "height": 949,
+    "source": "https://www.facebook.com/photo/?fbid=122170418030747133"
+  },
   "42": {
     "src": "/images/editorial/guide-photos/dtc-img-00042.webp",
     "caption": "Charging leads and marked vehicle bays beside a building.",
@@ -298,5 +361,5 @@ export const collection: Record<number, CollectionPhoto> = {
     "captionVi": "Góc nhìn qua đầm nước xanh"
   }
 };
-export const photoGroups = {"vinfast": [13147, 13148, 13167, 13211, 13215, 13119], "used": [356, 357, 358, 359, 360, 361, 1879, 1880], "workshop": [2084, 2089, 2090, 2091], "fleet": [1911, 1912, 1915], "charging": [5147, 5148], "team": [13084, 13224, 2891, 1898], "travel": [14979, 14980, 15001, 15008, 15010, 15044, 15047, 15057, 15058, 15061]};
+export const photoGroups = {"vinfast": [1943, 13148, 1976, 13167, 13211, 13215, 13119], "used": [2057, 1879, 356, 357, 358, 359, 360, 361, 1880], "workshop": [2084, 71, 2089, 2090, 2091], "fleet": [1911, 17, 1915, 1912], "charging": [5147, 34, 5148, 5151], "team": [13084, 13224, 2891, 1898], "travel": [14979, 14980, 15001, 15008, 15010, 15044, 15047, 15057, 15058, 15061]};
 export const servicePhotoGroups: Record<string, keyof typeof photoGroups> = {"vinfast-test-drive": "vinfast", "electric-fleet-quotation-philippines": "fleet", "used-cars-manila": "used", "sell-my-car-manila": "used", "fleet-installation": "fleet", "vinfast-workshop-service": "workshop", "vgreen-charging-site-proposal": "charging"};

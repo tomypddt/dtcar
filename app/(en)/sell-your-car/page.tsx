@@ -31,7 +31,7 @@ export default function SellYourCar() {
         </div>
         <aside><strong>What happens next?</strong><p>Our team reviews your details and discusses a time and place to see the car. The final offer depends on its condition and records. You can review the offer before deciding to sell.</p><Link href="/products-services/sell-your-car/">See the purchase and bank settlement process →</Link></aside>
       </section>
-<PhotoCollection ids={[356,357,359,361,9815]} title="Vehicles from our used-car channel" intro="For an appraisal, send exterior views and close-ups of the cabin, wheels and any visible damage. The Ford Everest photo shows the passenger-side access and running board."/>
+<PhotoCollection ids={[2057,2023,1880,9815]} title="Which photos to send for an appraisal" intro="Start with a front-quarter view, the instrument cluster and the cabin. Add side views and close-ups of any damage so the team can assess your car."/>
     </SubPage>
   );
 }

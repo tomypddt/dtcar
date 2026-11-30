@@ -169,11 +169,13 @@
       "tagaytay-8",
       "subic-7",
       "subic-1",
+      "dt-tour-phong-canh-nui",
       "little-9",
       "subic-24",
       "tagaytay-1"
     ],
     "checklist-di-lan": [
+      "dt-tour-lan-binh-khi",
       "boracay-15",
       "boracay-16",
       "cebu-4",
@@ -1110,6 +1112,18 @@
       "source": "https://commons.wikimedia.org/wiki/File:9421Limao,_Calauan,_Laguna_60.jpg",
       "license": "CC BY-SA 4.0",
       "licenseHref": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "dt-tour-lan-binh-khi": {
+      "src": "/images/collection/02742.webp",
+      "caption": "Người lặn mang kính và bộ thở giữa đàn cá.",
+      "credit": "DT Tour",
+      "source": "https://www.facebook.com/photo/?fbid=122192934134790161"
+    },
+    "dt-tour-phong-canh-nui": {
+      "src": "/images/collection/02790.webp",
+      "caption": "Du khách trên bãi cỏ dưới chân núi.",
+      "credit": "DT Tour",
+      "source": "https://www.facebook.com/photo/?fbid=122199698894790161"
     }
   }
 }
