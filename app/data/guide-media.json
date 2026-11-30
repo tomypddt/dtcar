@@ -80,11 +80,13 @@
     "credit": "DT Car – Quality Car Manila · Facebook"
   },
   "used-ford-everest-appraisal-manila": {
-    "src": "/images/editorial/used-ford-everest-appraisal-manila-cover.webp",
-    "alt": "An automotive appraiser at knee level examining the running board and tyre of a tall used SUV.",
-    "width": 1200,
-    "height": 800,
-    "kind": "illustration"
+    "src": "/images/editorial/guide-photos/dtc-img-09815.webp",
+    "alt": "Open rear passenger door, running board and rear wheel of the SUV in DT Car’s Ford Everest listing.",
+    "width": 900,
+    "height": 1200,
+    "source": "https://www.facebook.com/photo/?fbid=588310320981643",
+    "credit": "DT Car Xe chất Philippines · Facebook",
+    "kind": "photo"
   },
   "used-car-viewing-from-another-city": {
     "src": "/images/editorial/used-car-viewing-from-another-city-cover.webp",
@@ -1265,11 +1267,13 @@
     "kind": "illustration"
   },
   "tour-manila-cho-khach-viet-lan-dau-o-makati-hay-gan-diem-tham-quan": {
-    "src": "/images/editorial/tour-manila-cho-khach-viet-lan-dau-o-makati-hay-gan-diem-tham-quan-cover.webp",
-    "alt": "Khung cảnh đô thị Manila nhìn từ phòng khách sạn.",
-    "width": 1200,
-    "height": 800,
-    "kind": "illustration"
+    "src": "/images/editorial/guide-photos/dtc-img-02576.webp",
+    "alt": "Mái ngói, tường đá và lối đi giữa các công trình trong hành trình tham quan Manila.",
+    "width": 895,
+    "height": 1200,
+    "source": "https://www.facebook.com/photo/?fbid=122162082242790161",
+    "credit": "Du Lịch Philippines - DT Tour · Facebook",
+    "kind": "photo"
   },
   "di-philippines-cung-hai-gia-dinh-bao-gia-tour-rieng-va-chia-chi-phi": {
     "src": "/images/editorial/di-philippines-cung-hai-gia-dinh-bao-gia-tour-rieng-va-chia-chi-phi-cover.webp",
@@ -1569,11 +1573,21 @@
     "kind": "photo"
   },
   "selling-a-used-delivery-van-with-shelves-installed": {
-    "src": "/images/editorial/selling-a-used-delivery-van-with-shelves-installed-cover.webp",
-    "alt": "A worker checks storage shelves inside a delivery van.",
-    "width": 1200,
-    "height": 800,
-    "kind": "illustration"
+    "src": "/images/editorial/guide-photos/dtc-img-00068.webp",
+    "alt": "Rear three-quarter view of a panel van with enclosed cargo sides.",
+    "width": 1440,
+    "height": 960,
+    "source": "https://www.facebook.com/photo/?fbid=122145641672953146",
+    "credit": "Dong Huyen · Facebook",
+    "kind": "photo",
+    "inlinePhoto": {
+      "src": "/images/editorial/guide-photos/dtc-img-00066.webp",
+      "alt": "Empty ribbed cargo floor and front partition viewed through the open rear door.",
+      "width": 807,
+      "height": 1200,
+      "source": "https://www.facebook.com/photo/?fbid=122145641594953146",
+      "credit": "Dong Huyen · Facebook"
+    }
   },
   "selling-your-car-after-the-windscreen-was-replaced": {
     "src": "/images/editorial/selling-your-car-after-the-windscreen-was-replaced-cover.webp",
@@ -1687,11 +1701,13 @@
     }
   },
   "vinfast-ev-quotation-with-an-optional-wall-charger-separate-the-costs": {
-    "src": "/images/editorial/vinfast-ev-quotation-with-an-optional-wall-charger-separate-the-costs-cover.webp",
-    "alt": "A residential AC wallbox with coiled charging cable beside a parked car.",
-    "width": 1200,
-    "height": 800,
-    "kind": "illustration"
+    "src": "/images/editorial/guide-photos/dtc-img-05200.webp",
+    "alt": "Wall-mounted charging equipment beside a worker wearing a hard hat and reflective vest.",
+    "width": 1440,
+    "height": 990,
+    "source": "https://www.facebook.com/photo/?fbid=122104467255266247",
+    "credit": "VGreen Partner Philippines · Facebook",
+    "kind": "photo"
   },
   "vinfast-quotation-for-a-buyer-who-already-has-an-ev-charger": {
     "src": "/images/editorial/vinfast-quotation-for-a-buyer-who-already-has-an-ev-charger-cover.webp",
@@ -1773,7 +1789,17 @@
       "height": 1200,
       "source": "https://www.facebook.com/photo.php?fbid=122131586036780615",
       "credit": "DT Tour 菲信旅行社 · Facebook"
-    }
+    },
+    "additionalPhotos": [
+      {
+        "src": "/images/editorial/guide-photos/dtc-img-02575.webp",
+        "alt": "Góc nhìn qua vòm tối ra cầu đá, mái ngói và các lớp kiến trúc ở Intramuros.",
+        "width": 894,
+        "height": 1200,
+        "source": "https://www.facebook.com/photo/?fbid=122162082164790161",
+        "credit": "Du Lịch Philippines - DT Tour · Facebook"
+      }
+    ]
   },
   "lich-tham-quan-manila-khi-troi-mua-cho-gia-dinh-tu-viet-nam": {
     "src": "/images/editorial/lich-tham-quan-manila-khi-troi-mua-cho-gia-dinh-tu-viet-nam-cover.webp",
@@ -1832,11 +1858,21 @@
     "kind": "illustration"
   },
   "tour-bohol-cho-cap-doi-viet-chi-co-mot-ngay-ranh": {
-    "src": "/images/editorial/tour-bohol-cho-cap-doi-viet-chi-co-mot-ngay-ranh-cover.webp",
-    "alt": "Hai du khách đi bộ dọc bãi biển ở Bohol vào buổi sáng.",
-    "width": 1200,
-    "height": 800,
-    "kind": "illustration"
+    "src": "/images/editorial/guide-photos/dtc-img-02540.webp",
+    "alt": "Sóng nhỏ ven bãi cát trong bộ ảnh Bohol của DT Tour.",
+    "width": 917,
+    "height": 1200,
+    "source": "https://www.facebook.com/photo/?fbid=122139937652790161",
+    "credit": "Du Lịch Philippines - DT Tour · Facebook",
+    "kind": "photo",
+    "inlinePhoto": {
+      "src": "/images/editorial/guide-photos/dtc-img-02541.webp",
+      "alt": "Hồ bơi dưới tán dừa trong bộ ảnh nghỉ dưỡng Bohol của DT Tour.",
+      "width": 912,
+      "height": 1200,
+      "source": "https://www.facebook.com/photo/?fbid=122139937880790161",
+      "credit": "Du Lịch Philippines - DT Tour · Facebook"
+    }
   },
   "dat-xe-o-philippines-cho-doan-viet-can-hai-xe-di-cung": {
     "src": "/images/editorial/dat-xe-o-philippines-cho-doan-viet-can-hai-xe-di-cung-cover.webp",
@@ -4248,5 +4284,50 @@
       "source": "https://www.facebook.com/photo.php?fbid=122201165246953146",
       "credit": "Dong Huyen · Facebook"
     }
+  },
+  "ev-charging-site-restaurant-hotel": {
+    "src": "/images/editorial/guide-photos/dtc-img-00042.webp",
+    "alt": "Charging leads and marked vehicle bays beside a building.",
+    "width": 1437,
+    "height": 1074,
+    "source": "https://www.facebook.com/photo/?fbid=122166824030953146",
+    "credit": "Dong Huyen · Facebook",
+    "kind": "photo",
+    "inlinePhoto": {
+      "src": "/images/editorial/guide-photos/dtc-img-05213.webp",
+      "alt": "A drinks counter and sheltered seating in VGreen’s site photo.",
+      "width": 1440,
+      "height": 1080,
+      "source": "https://www.facebook.com/photo/?fbid=122128010655266247",
+      "credit": "VGreen Partner Philippines · Facebook"
+    },
+    "additionalPhotos": [
+      {
+        "src": "/images/editorial/guide-photos/dtc-img-00053.webp",
+        "alt": "A worker beside a charging unit while another works at the base of the installation.",
+        "width": 1440,
+        "height": 928,
+        "source": "https://www.facebook.com/photo/?fbid=122201804618953146",
+        "credit": "Dong Huyen · Facebook"
+      }
+    ]
+  },
+  "manila-meal-time-field-guide": {
+    "src": "/images/editorial/guide-photos/dtc-img-02678.webp",
+    "alt": "Bàn ăn ngoài trời nhìn ra vòng quay ven vịnh lúc hoàng hôn ở Manila.",
+    "width": 891,
+    "height": 1200,
+    "source": "https://www.facebook.com/photo/?fbid=122190087380790161",
+    "credit": "Du Lịch Philippines - DT Tour · Facebook",
+    "kind": "photo"
+  },
+  "how-to-estimate-a-vinfast-charging-stop-on-a-road-trip": {
+    "src": "/images/editorial/guide-photos/dtc-img-00048.webp",
+    "alt": "An electric car parked alongside a charging unit with its cable looped at the side.",
+    "width": 1440,
+    "height": 841,
+    "source": "https://www.facebook.com/photo/?fbid=122191388918953146",
+    "credit": "Dong Huyen · Facebook",
+    "kind": "photo"
   }
 }
