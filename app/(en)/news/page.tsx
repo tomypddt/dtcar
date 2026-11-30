@@ -46,7 +46,7 @@ export default function NewsPage() {
 
   return (
     <SubPage>
-      <PageHero label="DT CAR NEWS" title="News from DT Car" text="Vehicle handovers, workshop updates, fleet projects, EV charging sites, community events and DT Tour stories." />
+      <PageHero label="DT Car NEWS" title="News from DT Car" text="Vehicle handovers, workshop updates, fleet projects, EV charging sites, community events and DT Tour stories." />
       <section aria-label="Featured story" className="journalGrid" style={{ paddingTop: "clamp(24px, 5vw, 72px)", paddingBottom: 0 }}>
         <StoryCard story={featured} featured />
       </section>

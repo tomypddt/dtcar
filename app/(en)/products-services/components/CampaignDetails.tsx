@@ -23,7 +23,7 @@ export default function CampaignDetails({page}:{page:AdLanding}){
    <ol className={styles.steps}>{detail.steps.map((item,i)=><li key={item.title}><span aria-hidden="true">{i+1}</span><div><h3>{item.title}</h3><p>{item.text}</p></div></li>)}</ol>
   </section>
   <section className={styles.conversion}><div>
-   <p className={layout.kicker}>{vi?"NHẮN DT CAR":"MESSAGE DT CAR"}</p><h2>{vi?"Gửi nhu cầu của bạn":"Start with a message"}</h2>
+   <p className={layout.kicker}>{vi?"NHẮN DT Car":"MESSAGE DT Car"}</p><h2>{vi?"Gửi nhu cầu của bạn":"Start with a message"}</h2>
    <a className={layout.button} href={adMessenger(page)} data-enquiry-service={page.campaign} target="_blank" rel="noopener noreferrer">{page.action} ↗</a>
    {detail.contacts && <ul className={styles.links}>{detail.contacts.map(link=><li key={link.label}><a href={link.href} data-enquiry-service={link.method==="phone"?page.campaign:undefined}>{link.label}</a></li>)}</ul>}
    {detail.cross && <p className={styles.cross}><a href={detail.cross.href}>{detail.cross.label} →</a></p>}

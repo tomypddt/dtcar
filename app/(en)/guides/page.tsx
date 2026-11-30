@@ -15,7 +15,7 @@ export default function GuidesPage() {
     slug,title,description,category,service,lang,photoWidth,image:photo
   }));
   return <SubPage><section className="knowledgeHub">
-    <header className="knowledgeHead"><p className="eyebrow">DT CAR FIELD GUIDE</p>
+    <header className="knowledgeHead"><p className="eyebrow">DT Car FIELD GUIDE</p>
       <h1>Car, EV and driver guides in the Philippines</h1>
       <a className="toolLink" href="/tools/ev-cost-calculator/">Try the EV energy cost calculator →</a>
     </header><GuideDirectory cards={cards}/>

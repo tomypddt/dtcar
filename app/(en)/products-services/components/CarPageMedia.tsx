@@ -6,7 +6,7 @@ const price=(num:number)=>"₱"+num.toLocaleString("en-PH");
 
 export function UsedCarPost(){
   return <section className={layout.section} aria-labelledby="inventory-title">
-    <p className={layout.kicker}>DT CAR · QUALITY CAR MANILA</p>
+    <p className={layout.kicker}>DT Car · QUALITY CAR MANILA</p>
     <h2 id="inventory-title">Used-car list from our <time dateTime={usedCarPost.isoDate}>{usedCarPost.date}</time> Facebook post</h2>
     <p className={styles.stockNote}><strong>Posted list, not live inventory.</strong> These were the asking prices and odometer readings in the original post. Confirm current price, availability and financing eligibility with DT Car before making an appointment.</p>
     {usedCarPost.groups.map(group=><section className={styles.stockTable} key={group.name}>
@@ -22,7 +22,7 @@ export function UsedCarPost(){
 
 export function LisaBuyingGallery(){
   return <section className={layout.section} aria-labelledby="campaign-gallery">
-    <p className={layout.kicker}>DT CAR · WE BUY CARS</p><h2 id="campaign-gallery">Lisa’s We Buy Cars campaign</h2>
+    <p className={layout.kicker}>DT Car · WE BUY CARS</p><h2 id="campaign-gallery">Lisa’s We Buy Cars campaign</h2>
     <p className={styles.note}>Original images from DT Car’s published We Buy Cars posts.</p>
     <div className={styles.postGallery}>{lisaBuyingGallery.map(({key,caption,lang,source})=><figure key={key} lang={lang}><a href={lisaBuyingImage(key)}><img src={adPreview(lisaBuyingImage(key))} alt={caption} width={512} height={640} loading="lazy" decoding="async"/></a><figcaption>{caption} · <a href={source}>Original Facebook post ↗</a></figcaption></figure>)}</div>
   </section>;
