@@ -1283,6 +1283,15 @@
         "height": 1200,
         "source": "https://www.facebook.com/photo.php?fbid=1020360751082238",
         "credit": "Dong Thu Huyen · Facebook"
+      },
+      {
+        "src": "/images/editorial/guide-photos/dtc-img-08748.webp",
+        "source": "https://www.facebook.com/photo/?fbid=122235127742080883",
+        "width": 1440,
+        "height": 1080,
+        "alt": "Red, yellow and blue VinFast VF 3 vehicles displayed side by side.",
+        "credit": "DT Car 菲信二手车 · Facebook",
+        "sectionHeading": "Separate a sample from an available vehicle"
       }
     ]
   },
@@ -2341,7 +2350,16 @@
     "height": 583,
     "source": "https://www.facebook.com/photo.php?fbid=122384488412008877",
     "kind": "photo",
-    "credit": "DT Car – Quality Car Manila · Facebook"
+    "credit": "DT Car – Quality Car Manila · Facebook",
+    "inlinePhoto": {
+      "src": "/images/editorial/guide-photos/dtc-img-08767.webp",
+      "source": "https://www.facebook.com/photo/?fbid=122235262310080883",
+      "width": 1080,
+      "height": 1440,
+      "alt": "Two wall-mounted EV charging units and their electrical conduit at a DT Car source site.",
+      "credit": "DT Car 菲信二手车 · Facebook",
+      "sectionHeading": "Collect electrical information safely"
+    }
   },
   "fleet-dashcam-meter-installation": {
     "src": "/images/editorial/fleet-dashcam-meter-installation-cover.webp",
@@ -3287,6 +3305,15 @@
         "height": 900,
         "source": "https://www.facebook.com/photo.php?fbid=1591885952703698",
         "credit": "Duong Nguyen · Facebook"
+      },
+      {
+        "src": "/images/editorial/guide-photos/dtc-img-08926.webp",
+        "source": "https://www.facebook.com/photo/?fbid=122233266314080883",
+        "width": 1440,
+        "height": 960,
+        "alt": "Two-tone rear-seat upholstery photographed through the open rear door.",
+        "credit": "DT Car 菲信二手车 · Facebook",
+        "sectionHeading": "Check the seat as a complete assembly"
       }
     ]
   },
@@ -6082,6 +6109,42 @@
     "height": 1400,
     "alt": "A row of VinFast VF 3s parked along the street.",
     "credit": "DT Car · Facebook",
+    "kind": "photo"
+  },
+  "comparing-used-vehicles-with-mismatched-service-dates": {
+    "src": "/images/editorial/guide-photos/dtc-img-08528.webp",
+    "source": "https://www.facebook.com/photo/?fbid=122255927480080883",
+    "width": 1280,
+    "height": 960,
+    "alt": "DT Car service facility with several vehicles positioned in workshop bays.",
+    "credit": "DT Car 菲信二手车 · Facebook",
+    "kind": "photo"
+  },
+  "compact-car-actual-mileage-evidence-field-guide": {
+    "src": "/images/editorial/guide-photos/dtc-img-08337.webp",
+    "source": "https://www.facebook.com/photo/?fbid=122175864482080883",
+    "width": 960,
+    "height": 1280,
+    "alt": "Digital instrument cluster photographed from the driver’s seat with the odometer visible.",
+    "credit": "DT Car 菲信二手车 · Facebook",
+    "kind": "photo"
+  },
+  "pickup-cold-start-viewing-field-guide": {
+    "src": "/images/editorial/guide-photos/dtc-img-08300.webp",
+    "source": "https://www.facebook.com/photo/?fbid=122140448384080883",
+    "width": 1280,
+    "height": 960,
+    "alt": "Black Ford pickup photographed indoors before a used-vehicle viewing.",
+    "credit": "DT Car 菲信二手车 · Facebook",
+    "kind": "photo"
+  },
+  "a-sale-price-subject-to-inspection-in-metro-manila": {
+    "src": "/images/editorial/guide-photos/dtc-img-08274.webp",
+    "source": "https://www.facebook.com/photo/?fbid=122134866122080883",
+    "width": 960,
+    "height": 1280,
+    "alt": "Two people inspect a black vehicle with its bonnet open before appraisal.",
+    "credit": "DT Car 菲信二手车 · Facebook",
     "kind": "photo"
   }
 }
