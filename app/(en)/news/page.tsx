@@ -25,7 +25,7 @@ function StoryCard({ story, featured = false }: { story: Article; featured?: boo
         <img src={galleryPreview(story.hero)} alt={story.heroAlt ?? ""} loading={featured ? "eager" : "lazy"} decoding="async" />
       </Link>
       <div>
-        <small>{story.category} · <time dateTime={new Date(story.date + " UTC").toISOString().slice(0, 10)}>{story.date}</time></small>
+        <small>{story.category} · <time dateTime={new Date(story.date + " UTC").toISOString().slice(0, 10)}>{story.category==="DT TOUR"?new Date(story.date+" UTC").toLocaleDateString("vi-VN",{timeZone:"UTC"}):story.date}</time></small>
         {featured ? <h2><Link href={href} prefetch={false}>{story.title}</Link></h2> : <h3 style={{ fontSize: "clamp(24px, 2.4vw, 38px)", lineHeight: 1.12, letterSpacing: "-0.035em", margin: "14px 0" }}><Link href={href} prefetch={false}>{story.title}</Link></h3>}
         <p>{story.dek}</p>
         <Link className="readLink" href={href} prefetch={false} aria-label={story.category==="DT TOUR"?`Đọc bài: ${story.title}`:`Read the full story: ${story.title}`}>{story.category==="DT TOUR"?"Đọc bài viết →":"Read the full story →"}</Link>
