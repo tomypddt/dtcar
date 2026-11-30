@@ -184,11 +184,13 @@
     "kind": "photo"
   },
   "ev-charging-time-estimate": {
-    "src": "/images/editorial/ev-charging-time-estimate-cover.webp",
-    "alt": "A cable connects an electric car to a public charger in a shaded parking bay.",
-    "width": 1200,
-    "height": 800,
-    "kind": "illustration"
+    "src": "/images/collection/01915.webp",
+    "alt": "An electric fleet vehicle parked beside charging equipment.",
+    "width": 1080,
+    "height": 1440,
+    "source": "https://www.facebook.com/photo/?fbid=582642758215066",
+    "credit": "Ảnh tư liệu DT Car · Facebook",
+    "kind": "photo"
   },
   "ev-charging-site-parking-layout": {
     "src": "/images/editorial/ev-charging-site-parking-layout-cover.webp",
@@ -1917,11 +1919,21 @@
     "kind": "photo"
   },
   "vinfast-service-appointment-checklist": {
-    "src": "/images/editorial/vinfast-service-appointment-checklist-cover.webp",
-    "alt": "A service adviser inspecting a parked electric vehicle's dashboard with its owner in a well-lit service reception bay, no readable diagnostic screen or branding.",
-    "width": 1200,
-    "height": 800,
-    "kind": "illustration"
+    "src": "/images/collection/02084.webp",
+    "alt": "Vehicle service bays inside the workshop.",
+    "width": 1500,
+    "height": 1031,
+    "source": "https://www.facebook.com/photo/?fbid=942518928894112",
+    "credit": "Ảnh tư liệu DT Car · Facebook",
+    "kind": "photo",
+    "inlinePhoto": {
+      "src": "/images/collection/02089.webp",
+      "alt": "A vehicle raised on a lift in the workshop.",
+      "width": 1500,
+      "height": 1000,
+      "source": "https://www.facebook.com/photo/?fbid=942519112227427",
+      "credit": "Ảnh tư liệu DT Car · Facebook"
+    }
   },
   "charging-site-proposal-checklist": {
     "src": "/images/editorial/charging-site-proposal-checklist-cover.webp",
@@ -2288,11 +2300,21 @@
     "kind": "illustration"
   },
   "preparing-for-a-commercial-charger-site-survey": {
-    "src": "/images/editorial/preparing-for-a-commercial-charger-site-survey-illustration.webp",
-    "alt": "A site surveyor measures a parking aisle before charger installation.",
-    "width": 1200,
-    "height": 800,
-    "kind": "illustration"
+    "src": "/images/collection/05147.webp",
+    "alt": "Charging equipment and ground work at an EV charging site.",
+    "width": 1280,
+    "height": 960,
+    "source": "https://www.facebook.com/photo/?fbid=122163629972747133",
+    "credit": "Ảnh tư liệu DT Car · Facebook",
+    "kind": "photo",
+    "inlinePhoto": {
+      "src": "/images/collection/05148.webp",
+      "alt": "Close-up of charging equipment during site work.",
+      "width": 960,
+      "height": 1280,
+      "source": "https://www.facebook.com/photo/?fbid=122163629996747133",
+      "credit": "Ảnh tư liệu DT Car · Facebook"
+    }
   },
   "vf3-daylight-vs-covered-parking-test": {
     "src": "/images/editorial/market-expansion/vf3-daylight-vs-covered-parking-test-cover.webp",
