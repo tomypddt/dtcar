@@ -5789,5 +5789,98 @@
     "source": "https://www.facebook.com/photo/?fbid=942519112227427",
     "alt": "White SUV raised on a workshop lift with a rear wheel removed.",
     "kind": "photo"
+  },
+  "tagaytay-accessibility-field-guide": {
+    "src": "/images/editorial/guide-photos/dtcar-5f4614a5a728191460.webp",
+    "width": 890,
+    "height": 1200,
+    "source": "https://www.facebook.com/photo.php?fbid=122117386220780615",
+    "alt": "Mặt hồ Taal và đảo núi lửa nhìn từ điểm ngắm cảnh ở Tagaytay.",
+    "credit": "DT Tour 菲信旅行社 · Facebook",
+    "kind": "photo"
+  },
+  "fleet-home-public-charging-mix": {
+    "src": "/images/editorial/fleet-home-public-charging-mix-cover.webp",
+    "width": 960,
+    "height": 588,
+    "source": "https://www.facebook.com/photo.php?fbid=122374728974008877",
+    "alt": "Electric taxis parked beside charging posts under an illuminated canopy at night.",
+    "kind": "photo"
+  },
+  "sell-two-company-cars-manila": {
+    "src": "/images/editorial/sell-financed-car-appraisal-manila-cover.webp",
+    "width": 900,
+    "height": 1200,
+    "source": "https://www.facebook.com/photo.php?fbid=122377261904008877",
+    "alt": "Front view of a black BMW sedan, one example of the vehicle photographs to keep with each car’s appraisal file.",
+    "kind": "photo",
+    "additionalPhotos": [
+      {
+        "src": "/images/editorial/sell-two-company-cars-manila-cover.webp",
+        "width": 1200,
+        "height": 900,
+        "source": "https://www.facebook.com/photo.php?fbid=122377262678008877",
+        "alt": "Side view of a black Audi sedan, showing both wheel arches and the doors.",
+        "sectionHeading": "Prepare a two-line vehicle register"
+      },
+      {
+        "src": "/images/editorial/selling-a-car-previously-used-near-the-coast-cover.webp",
+        "width": 900,
+        "height": 1200,
+        "source": "https://www.facebook.com/photo.php?fbid=122377262768008877",
+        "alt": "Rear three-quarter view of the same Audi A6, showing the boot, rear bumper and left side.",
+        "sectionHeading": "Prepare a two-line vehicle register"
+      }
+    ]
+  },
+  "selling-a-company-vehicle-with-employee-belongings-and-installed-devices": {
+    "src": "/images/editorial/selling-a-company-vehicle-with-employee-belongings-and-installed-devices-cover.webp",
+    "width": 900,
+    "height": 1200,
+    "source": "https://www.facebook.com/photo.php?fbid=122377268156008877",
+    "alt": "Rear passenger cabin with seat-back screens, a centre console and loose items in the door pocket.",
+    "kind": "photo",
+    "additionalPhotos": [
+      {
+        "src": "/images/editorial/trade-in-when-replacement-car-is-delayed-cover.webp",
+        "width": 900,
+        "height": 1200,
+        "source": "https://www.facebook.com/photo.php?fbid=122377268312008877",
+        "alt": "Front cabin with a dashboard display and a second screen in the centre console.",
+        "sectionHeading": "Company devices"
+      }
+    ]
+  },
+  "vinfast-vf-5-for-apartment-renters-compare-charging-options-before-a-quote": {
+    "src": "/images/editorial/vinfast-vf-5-for-apartment-renters-compare-charging-options-before-a-quote-cover.webp",
+    "width": 1200,
+    "height": 1063,
+    "source": "https://www.facebook.com/photo.php?fbid=122371519478008877",
+    "alt": "White VinFast VF 5 shown head-on beside a showroom information stand.",
+    "kind": "photo"
+  },
+  "vinfast-vf-5-for-a-move-from-petrol-take-your-last-fuel-log-to-the-demo": {
+    "src": "/images/editorial/vinfast-vf-5-for-a-move-from-petrol-take-your-last-fuel-log-to-the-demo-cover.webp",
+    "width": 534,
+    "height": 590,
+    "source": "https://www.facebook.com/photo.php?fbid=122371519250008877",
+    "alt": "White VinFast VF 5 seen from the front corner at a showroom.",
+    "kind": "photo"
+  },
+  "limo-green-battery-terms-field-guide": {
+    "src": "/images/editorial/vinfast-family-ev-for-a-household-with-two-parking-locations-cover.webp",
+    "width": 1200,
+    "height": 900,
+    "source": "https://www.facebook.com/photo.php?fbid=122371937084008877",
+    "alt": "White VinFast Limo Green on display with the model name on its front plate.",
+    "kind": "photo"
+  },
+  "buying-a-vinfast-ev-before-a-change-of-workplace": {
+    "src": "/images/editorial/buying-a-vinfast-ev-before-a-change-of-workplace-cover.webp",
+    "width": 600,
+    "height": 588,
+    "source": "https://www.facebook.com/photo.php?fbid=122371519034008877",
+    "alt": "Red VinFast VF 5 on display inside a shopping centre.",
+    "kind": "photo"
   }
 }
