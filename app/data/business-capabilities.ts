@@ -110,24 +110,24 @@ export const capabilities = {
     ]
   },
   "travel": {
-    "label": "DT TOUR",
-    "title": "A trip planned around your group.",
-    "intro": "DT Tour coordinates private Philippine itineraries, airport transfers, intercity transport, accommodation and local activities around the people travelling.",
+    "label": "DU LỊCH PHILIPPINES · DT TOUR",
+    "title": "Lên lịch theo nhóm của bạn.",
+    "intro": "DT Tour điều phối lịch trình riêng, đón sân bay, xe liên tỉnh, lưu trú và hoạt động tại Philippines. Mỗi phương án bắt đầu từ ngày đi và nhu cầu của những người cùng hành trình.",
     "image": "15061",
-    "caption": "A lagoon view from the DT Tour collection",
+    "caption": "Đầm nước nhìn từ hành trình DT Tour",
     "href": "/products-services/tour-philippines/",
     "steps": [
       [
-        "Share the whole journey",
-        "Send flights, pickup points, passenger count, luggage and preferred language. Include children, older travellers and activity preferences."
+        "Gửi thông tin cả hành trình",
+        "Cho biết chuyến bay, điểm đón/trả, số khách, hành lý và ngôn ngữ hỗ trợ. Báo trước trẻ em, người lớn tuổi và nhu cầu vận động."
       ],
       [
-        "Plan the pace",
-        "Allow for airport meeting time, roads, hotel check-in and meals. Agree alternatives for weather or local availability."
+        "Chọn nhịp đi phù hợp",
+        "Tính cả thời gian gặp ở sân bay, di chuyển, nhận phòng và ăn uống. Thống nhất phương án thay thế khi thời tiết hoặc lịch địa phương thay đổi."
       ],
       [
-        "Confirm the details",
-        "Request vehicle and room details, meals, tickets, waiting time, overtime, deposits and change conditions in one proposal."
+        "Chốt rõ trước khi đi",
+        "Yêu cầu xác nhận loại xe, phòng, bữa ăn, vé, giờ chờ, phụ trội, tiền cọc và điều kiện đổi/hủy. Nhóm công tác nên trao đổi yêu cầu chứng từ từ đầu."
       ]
     ]
   }

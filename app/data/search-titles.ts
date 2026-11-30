@@ -16,7 +16,7 @@ export const storySearchTitles: Record<string,string> = {
  'green-gsm-driver-recruitment':'Green GSM Driver Recruitment with DT Car',
  'vgreen-charging-network-philippines':'DT Car’s V-Green Charging Infrastructure Projects',
  'meals-of-hope-community-program':'Meals of Hope: DT Car’s Community Program',
- 'dt-tour-philippines-curated-journeys':'DT Tour: Private Philippine Travel Experiences',
+ 'dt-tour-philippines-curated-journeys':'DT Tour: Du lịch Philippines theo lịch trình riêng',
 };
 export const guideSearchTitles:Record<string,string>={
 'vinfast-vf3-price-philippines':'VinFast VF 3 Price Philippines: Compare Options | DT Car',

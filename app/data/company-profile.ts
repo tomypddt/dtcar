@@ -1,7 +1,7 @@
 export const companyProfiles={
   "en": {
     "label": "DT CAR AUTO SERVICES",
-    "title": "Local knowledge. Hands-on delivery.",
+    "title": "Local knowledge. Practical delivery.",
     "intro": "Vehicle sales, workshop coordination, fleet projects and private travel in the Philippines — connected by one local team.",
     "about": "A clear scope. A responsible contact.",
     "body": "DT Car brings customer enquiries and partner requirements into practical plans. Our coordination is based in Metro Manila, with project contacts in Cebu and Davao. Confirm the location, receiving team and available scope for your enquiry before travelling.",
@@ -12,7 +12,7 @@ export const companyProfiles={
       "Workshop & aftersales",
       "Fleet installation",
       "Charging-site projects",
-      "DT Tour"
+      "Du lịch Philippines · DT Tour"
     ],
     "descriptions": [
       "Model consultation, dealer quotations, vehicle allocation and handover coordination.",
@@ -20,7 +20,7 @@ export const companyProfiles={
       "Service enquiries matched to the vehicle, workshop location and work required.",
       "Stickers, SIM-enabled dash cameras, taxi meters and software preparation, tracked by batch.",
       "Property sourcing, owner liaison, technical survey and construction coordination.",
-      "Private Philippine itineraries, airport transfers, transport and local travel arrangements."
+      "Lịch trình riêng tại Philippines, đón sân bay, xe di chuyển và hỗ trợ địa phương."
     ],
     "method": "How we work",
     "steps": [
@@ -118,7 +118,7 @@ export const companyProfiles={
       "维修与售后协调",
       "车队设备安装",
       "充电站项目",
-      "DT Tour 旅行"
+      "Du lịch Philippines · DT Tour"
     ],
     "descriptions": [
       "车型咨询、经销商报价、车辆分配及交付协调。",
@@ -126,7 +126,7 @@ export const companyProfiles={
       "根据车型、地点和实际维修需求联系相应服务团队。",
       "车辆贴纸、SIM 行车记录仪、计价器及软件准备，按车辆批次跟进。",
       "场地开发、业主沟通、技术勘察及施工协调。",
-      "菲律宾私人行程、机场接送、交通及当地旅行安排。"
+      "Lịch trình riêng tại Philippines, đón sân bay, xe di chuyển và hỗ trợ địa phương."
     ],
     "method": "我们的工作方式",
     "steps": [

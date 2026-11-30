@@ -26,9 +26,9 @@ const categories: { id: string; title: string; pages: CategoryPage[] }[] = [
     ],
   },
   {
-    id: "services", title: "Travel",
+    id: "services", title: "Du lịch",
     pages: [
-      { slug: "tour-philippines", lang: "vi", title: "Tour Philippines", description: "Chọn điểm đến, xem giá tham khảo, hình ảnh và lịch trình từng tour của DT Tour.", action: "Xem các tour" },
+      { slug: "tour-philippines", lang: "vi", title: "Du lịch Philippines", description: "Chọn điểm đến, xem giá tham khảo, hình ảnh và lịch trình từng tour của DT Tour.", action: "Xem các tour" },
     ],
   },
 ];

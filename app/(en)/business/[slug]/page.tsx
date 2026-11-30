@@ -80,7 +80,7 @@ export default async function ServicePage({ params }: Props) {
           <div><strong>DT Car Philippines</strong><a href="tel:+639060185666">+63 906 018 5666</a><Link prefetch={false} href="/contact/">Contact and language options</Link></div>
         </aside>
       </div>
-    {capabilityForService[service.slug] && <BusinessStory area={capabilityForService[service.slug]}/>}
+    {capabilityForService[service.slug] && <BusinessStory showPhoto={!["vinfast-vf6-vf7-philippines","electric-fleet-quotation-philippines"].includes(service.slug)} area={capabilityForService[service.slug]}/>}
     </article>
   </SubPage>;
 }

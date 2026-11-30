@@ -9,8 +9,9 @@ type AnalyticsWindow=Window&{dataLayer?:unknown[];gtag?:(...args:unknown[])=>voi
 function subscribe(callback:()=>void){window.addEventListener('dtcar-consent',callback);window.addEventListener('storage',callback);return()=>{window.removeEventListener('dtcar-consent',callback);window.removeEventListener('storage',callback);};}
 function choice(){try{return localStorage.getItem(key)||'unset';}catch{return 'unset';}}
 function save(value:string){try{localStorage.setItem(key,value);}catch{}window.dispatchEvent(new Event('dtcar-consent'));}
-export default function Analytics(){
+export default function Analytics({language='en'}:{language?:string}){
  const consent=useSyncExternalStore(subscribe,choice,()=> 'pending');const path=usePathname();
+ const vi=language==='vi'||!!path&&(/^\/(travel|products-services\/tour-philippines)(\/|$)/.test(path)||path.startsWith('/news/dt-tour-philippines-curated-journeys'));
  useEffect(()=>{const w=window as AnalyticsWindow;if(consent!=='yes')return;w.dataLayer=w.dataLayer||[];if(!w.gtag){w.gtag=function(){
 // gtag uses the standard arguments-shaped queue entry.
 // eslint-disable-next-line prefer-rest-params
@@ -18,5 +19,5 @@ w.dataLayer?.push(arguments);
 };w.gtag('js',new Date());w.gtag('config',measurementId,{send_page_view:false,page_location:analyticsPageLocation(window.location),allow_google_signals:false,allow_ad_personalization_signals:false});const script=document.createElement('script');script.async=true;script.src='https://www.googletagmanager.com/gtag/js?id='+measurementId;document.head.appendChild(script);}w.gtag('event','page_view',{send_to:measurementId,page_location:analyticsPageLocation(window.location),page_referrer:document.referrer?new URL(document.referrer).origin:'',page_title:document.title});},[consent,path]);
  const revoke=()=>{save('no');window.location.reload();};
  if(consent==='pending')return null;
- return <>{consent==='unset'?<aside className="analyticsChoice" aria-label="Analytics preference"><p>Allow optional Google Analytics cookies to help us understand page visits and contact-button clicks? <Link href="/privacy/">Privacy details</Link></p><div><button onClick={()=>save('yes')}>Allow analytics</button><button onClick={()=>save('no')}>No thanks</button></div></aside>:<button className="analyticsSettings" onClick={()=>consent==='yes'?revoke():save('unset')}>{consent==='yes'?'Turn off analytics':'Analytics settings'}</button>}</>;
+ return <>{consent==='unset'?<aside className="analyticsChoice" aria-label={vi?"Tùy chọn đo lường":"Analytics preference"}><p>{vi?'Bạn có đồng ý dùng cookie Google Analytics tùy chọn để đo lượt truy cập và lượt nhấn nút liên hệ? ':'Allow optional Google Analytics cookies to help us understand page visits and contact-button clicks? '}<Link href="/privacy/">{vi?'Chi tiết quyền riêng tư':'Privacy details'}</Link></p><div><button onClick={()=>save('yes')}>{vi?'Đồng ý':'Allow analytics'}</button><button onClick={()=>save('no')}>{vi?'Không, cảm ơn':'No thanks'}</button></div></aside>:<button className="analyticsSettings" onClick={()=>consent==='yes'?revoke():save('unset')}>{consent==='yes'?(vi?'Tắt đo lường':'Turn off analytics'):(vi?'Tùy chọn đo lường':'Analytics settings')}</button>}</>;
 }

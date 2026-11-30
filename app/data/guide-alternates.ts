@@ -9,7 +9,6 @@ const topics = [
   ["used-car-viewing-from-another-city","kiem-tra-xe-cu-tu-xa-manila"],
   ["car-trade-in-philippines","manila-trade-in-korean","paano-ikumpara-trade-in-kotse"],
   ["ban-xe-cu-manila","manila-maiche-zhongwen-yugu","manila-used-car-korean-appraisal","paano-magpa-appraise-ng-kotse"],
-  ["manila-business-meetings-driver","dat-xe-dua-don-doan-cong-tac-manila"],
   ["vinfast-battery-subscription-comparison","feilvbin-vinfast-dianchi-baojia"],
   ["vinfast-service-appointment-checklist","hen-xuong-vinfast-manila-tieng-viet"]
 ];

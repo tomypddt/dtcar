@@ -1,38 +1,38 @@
 [
   {
     "slug": "airport-meet-and-greet-manila",
-    "title": "Manila airport pickup: how to find your driver after landing",
-    "description": "Confirm the airport meeting point, pickup contact and hotel branch before your private transfer in Manila.",
-    "category": "PRIVATE TRANSPORT",
+    "title": "Đón sân bay Manila: tìm tài xế sau khi hạ cánh",
+    "description": "Xác nhận điểm gặp, người liên hệ và đúng chi nhánh khách sạn trước chuyến xe riêng từ sân bay Manila.",
+    "category": "XE RIÊNG & ĐƯA ĐÓN",
     "service": "travel",
     "photo": "/images/BEBB1179-9D48-4222-B07C-FAAD69DE40F0.jpeg",
-    "summary": "Ask for a meeting point you can recognise on foot, a driver contact and a fallback if either phone loses signal. Send the arrival date in Philippine local time, especially on an overnight flight.",
+    "summary": "Hỏi điểm hẹn có thể nhận ra khi đi bộ, số liên hệ của tài xế và cách xử lý nếu mất sóng. Gửi ngày đến theo giờ Philippines, nhất là với chuyến bay qua đêm.",
     "sections": [
       {
-        "heading": "Before departure",
+        "heading": "Trước khi khởi hành",
         "paragraphs": [
-          "Give the flight number and the hotel name with its street or district. Two branches of the same hotel can be a long drive apart. Ask the operator to send the confirmed terminal, the meeting instructions and any pickup restrictions together so everyone is working from the same message. Save an offline copy."
+          "Gửi số chuyến bay và tên khách sạn kèm đường hoặc khu vực. Hai chi nhánh cùng thương hiệu có thể cách nhau khá xa. Nhờ đơn vị điều phối gửi chung thông tin nhà ga đã xác nhận, hướng dẫn gặp và quy định đón khách để mọi người dùng cùng một thông tin. Lưu một bản xem được khi không có mạng."
         ]
       },
       {
-        "heading": "If you cannot see the driver",
+        "heading": "Nếu chưa thấy tài xế",
         "paragraphs": [
-          "Stay at the agreed spot while you contact dispatch. Describe a visible sign or bay number and ask where to walk before changing levels or crossing to another pickup area. Confirm the driver's name and vehicle details against the dispatch message before boarding."
+          "Ở tại điểm đã hẹn và liên hệ điều phối. Mô tả biển chỉ dẫn hoặc số ô đón khách; hỏi rõ đường đi trước khi đổi tầng hay sang khu khác. Đối chiếu tên tài xế và thông tin xe với tin nhắn xác nhận trước khi lên xe."
         ]
       }
     ],
     "checklist": [
-      "Flight and local date",
-      "Meeting point and fallback",
-      "Hotel branch and driver contact"
+      "Chuyến bay và ngày đến theo giờ địa phương",
+      "Điểm gặp và phương án liên lạc dự phòng",
+      "Chi nhánh khách sạn và liên hệ tài xế"
     ],
     "references": [
       {
-        "label": "DT Tour · Manila private transport",
+        "label": "DT Tour · Xe riêng và đưa đón Manila",
         "href": "/travel/"
       }
     ],
-    "lang": "en-PH",
+    "lang": "vi",
     "related": [
       "manila-van-luggage-capacity",
       "manila-multiple-hotel-pickup"
@@ -41,38 +41,38 @@
   },
   {
     "slug": "manila-transfer-delayed-flight",
-    "title": "A delayed flight into Manila: how to update a booked transfer",
-    "description": "Update a booked Manila airport pickup when a flight is delayed, rebooked or moved past midnight.",
-    "category": "PRIVATE TRANSPORT",
+    "title": "Chuyến bay đến Manila bị trễ: cập nhật xe đón đã đặt",
+    "description": "Cách cập nhật xe đón sân bay Manila khi chuyến bay trễ, đổi chuyến hoặc chuyển sang ngày hôm sau.",
+    "category": "XE RIÊNG & ĐƯA ĐÓN",
     "service": "travel",
     "photo": "/images/3B201622-AA7A-4A05-B30C-C22C209A3814.jpeg",
-    "summary": "Tell dispatch as soon as the airline changes your flight. A driver following the original flight number may have no way to connect it to a replacement flight.",
+    "summary": "Báo điều phối ngay khi hãng bay thay đổi lịch. Tài xế theo dõi số chuyến cũ có thể không biết bạn đã được chuyển sang chuyến khác.",
     "sections": [
       {
-        "heading": "A rebooking changes the pickup details",
+        "heading": "Đổi chuyến đồng nghĩa đổi thông tin đón",
         "paragraphs": [
-          "Send the booking reference for your transfer, old and new flight numbers, new arrival date and the airline's latest terminal information. Keep the hotel destination in the message. For a delay past midnight, spell out the date instead of writing “tonight.”"
+          "Gửi mã đặt xe, số chuyến cũ và mới, ngày đến mới và thông tin nhà ga mới nhất từ hãng bay. Giữ địa chỉ khách sạn trong tin nhắn. Nếu trễ qua nửa đêm, ghi rõ ngày thay vì chỉ nói “tối nay”."
         ]
       },
       {
-        "heading": "What to confirm before accepting an update",
+        "heading": "Xác nhận trước khi chốt lịch mới",
         "paragraphs": [
-          "Ask when waiting time starts, how much is included and how the operator handles a missed connection. A flight landing at 21:00 and passengers ready at 22:00 are two different events. Get written confirmation of the revised meeting point, price if changed and the person to contact after landing."
+          "Hỏi thời điểm bắt đầu tính giờ chờ, thời gian đã bao gồm và cách xử lý khi lỡ chuyến nối. Máy bay hạ cánh lúc 21 giờ và khách sẵn sàng lên xe lúc 22 giờ là hai mốc khác nhau. Xin xác nhận bằng tin nhắn về điểm gặp, mức giá nếu thay đổi và người liên hệ sau khi hạ cánh."
         ]
       }
     ],
     "checklist": [
-      "Old and new flight numbers",
-      "Revised local date",
-      "Written waiting arrangement"
+      "Số chuyến cũ và mới",
+      "Ngày đến mới theo giờ địa phương",
+      "Thỏa thuận giờ chờ bằng văn bản"
     ],
     "references": [
       {
-        "label": "DT Tour · Manila private transport",
+        "label": "DT Tour · Xe riêng và đưa đón Manila",
         "href": "/travel/"
       }
     ],
-    "lang": "en-PH",
+    "lang": "vi",
     "related": [
       "manila-van-luggage-capacity",
       "manila-multiple-hotel-pickup"
@@ -81,38 +81,38 @@
   },
   {
     "slug": "manila-van-luggage-capacity",
-    "title": "Manila van rental with driver: will the luggage fit?",
-    "description": "Choose a private van for a Manila trip using passenger numbers, bag sizes and the proposed seating layout.",
-    "category": "PRIVATE TRANSPORT",
+    "title": "Thuê xe có tài xế ở Manila: hành lý có đủ chỗ không?",
+    "description": "Chọn xe riêng ở Manila theo số khách, kích thước hành lý và bố trí ghế thực tế.",
+    "category": "XE RIÊNG & ĐƯA ĐÓN",
     "service": "travel",
     "photo": "/images/BEBB1179-9D48-4222-B07C-FAAD69DE40F0.jpeg",
-    "summary": "Count people and bags separately. A vehicle advertised for seven occupants can have much less luggage room with every passenger row in use.",
+    "summary": "Đếm số người và số hành lý riêng. Xe quảng cáo đủ bảy người có thể còn rất ít chỗ để vali khi dùng hết các hàng ghế.",
     "sections": [
       {
-        "heading": "Send a luggage manifest",
+        "heading": "Gửi danh sách hành lý",
         "paragraphs": [
-          "For example, a party of five might carry four checked cases, five small bags and a folded stroller. Give the approximate dimensions of the largest item and say which bags must stay upright. Ask for confirmation against the proposed vehicle with the required seats in place."
+          "Ví dụ, năm khách có thể mang bốn vali ký gửi, năm túi nhỏ và một xe đẩy gấp. Cho biết kích thước gần đúng của món lớn nhất và túi nào phải để đứng. Yêu cầu xác nhận trên đúng loại xe dự kiến, với đủ ghế cho đoàn."
         ]
       },
       {
-        "heading": "Decide on a larger vehicle before pickup",
+        "heading": "Chọn xe lớn hơn trước giờ đón",
         "paragraphs": [
-          "If dispatch suggests folding a seat, check that everyone still has a passenger seat. Ask for a picture of the actual luggage area or its dimensions. For two vehicles, agree which one takes each passenger group and who holds the hotel address if the vehicles get separated."
+          "Nếu điều phối đề xuất gập ghế, kiểm tra rằng tất cả khách vẫn có ghế ngồi. Xin ảnh hoặc kích thước khoang hành lý thực tế. Nếu đi hai xe, thống nhất xe nào chở từng nhóm và ai giữ địa chỉ khách sạn khi hai xe tách nhau."
         ]
       }
     ],
     "checklist": [
-      "Number of passengers",
-      "Largest bag dimensions",
-      "Confirmed seat layout"
+      "Số hành khách",
+      "Kích thước món hành lý lớn nhất",
+      "Bố trí ghế đã xác nhận"
     ],
     "references": [
       {
-        "label": "DT Tour · Manila private transport",
+        "label": "DT Tour · Xe riêng và đưa đón Manila",
         "href": "/travel/"
       }
     ],
-    "lang": "en-PH",
+    "lang": "vi",
     "related": [
       "airport-meet-and-greet-manila",
       "manila-multiple-hotel-pickup"
@@ -121,38 +121,38 @@
   },
   {
     "slug": "manila-private-driver-overtime",
-    "title": "Manila car hire with driver: how to compare overtime charges",
-    "description": "Compare full-day driver quotes in Manila with a worked overtime example and a checklist of extra charges.",
-    "category": "PRIVATE TRANSPORT",
+    "title": "Thuê xe cả ngày ở Manila: so sánh phụ phí quá giờ",
+    "description": "So sánh báo giá xe có tài xế tại Manila bằng ví dụ tính giờ vượt và các khoản phụ phí.",
+    "category": "XE RIÊNG & ĐƯA ĐÓN",
     "service": "travel",
     "photo": "/images/3B201622-AA7A-4A05-B30C-C22C209A3814.jpeg",
-    "summary": "Compare quotes against the same pickup time, final drop-off and route. A cheaper day rate can cost more once the included hours run out.",
+    "summary": "So báo giá với cùng giờ đón, giờ trả cuối và tuyến đường. Giá ngày rẻ hơn có thể thành đắt hơn khi vượt số giờ đã bao gồm.",
     "sections": [
       {
-        "heading": "Price the day you actually need",
+        "heading": "Tính theo ngày đi thực tế",
         "paragraphs": [
-          "Suppose an itinerary takes ten hours. An illustrative ₱4,000 offer covering eight hours plus ₱400 per extra hour totals ₱4,800 before extras. A ₱4,600 ten-hour offer is cheaper for that itinerary if other inclusions match. These example figures are for comparison only."
+          "Giả sử lịch cần mười giờ. Báo giá minh họa ₱4.000 cho tám giờ, cộng ₱400 mỗi giờ thêm, thành ₱4.800 trước các khoản khác. Gói mười giờ ₱4.600 sẽ rẻ hơn nếu các hạng mục còn lại tương đương. Đây chỉ là số ví dụ để học cách so sánh, không phải báo giá hiện hành."
         ]
       },
       {
-        "heading": "Define the end of the booking",
+        "heading": "Làm rõ thời điểm kết thúc",
         "paragraphs": [
-          "Ask whether the clock starts at your pickup or when the vehicle leaves its base. Check how a partial extra hour is rounded and who authorises an extension. Request separate lines for parking, tolls and out-of-area charges. Give the group leader a copy before the day begins."
+          "Hỏi giờ được tính từ lúc đón khách hay khi xe rời bãi. Kiểm tra cách làm tròn phần giờ lẻ và ai được duyệt gia hạn. Yêu cầu tách phí đỗ xe, đường bộ và đi ngoài khu vực. Gửi bản thỏa thuận cho trưởng nhóm trước ngày đi."
         ]
       }
     ],
     "checklist": [
-      "Hours included",
-      "Overtime and rounding",
-      "Extras and approval contact"
+      "Số giờ đã bao gồm",
+      "Phụ phí quá giờ và cách làm tròn",
+      "Khoản khác và người duyệt"
     ],
     "references": [
       {
-        "label": "DT Tour · Manila private transport",
+        "label": "DT Tour · Xe riêng và đưa đón Manila",
         "href": "/travel/"
       }
     ],
-    "lang": "en-PH",
+    "lang": "vi",
     "related": [
       "manila-business-meetings-driver"
     ],
@@ -160,38 +160,38 @@
   },
   {
     "slug": "manila-business-meetings-driver",
-    "title": "Booking a Manila driver for a day of business meetings",
-    "description": "Plan pickups, waiting time and route changes for a Manila business itinerary with several meetings.",
-    "category": "PRIVATE TRANSPORT",
+    "title": "Đặt xe có tài xế cho một ngày họp tại Manila",
+    "description": "Lên kế hoạch điểm đón, giờ chờ và đổi tuyến cho ngày công tác nhiều cuộc hẹn ở Manila.",
+    "category": "XE RIÊNG & ĐƯA ĐÓN",
     "service": "travel",
     "photo": "/images/BEBB1179-9D48-4222-B07C-FAAD69DE40F0.jpeg",
-    "summary": "Build the booking around the meeting with the least schedule flexibility. Give dispatch actual building entrances, meeting windows and the latest acceptable arrival time.",
+    "summary": "Xây lịch quanh cuộc hẹn ít linh hoạt nhất. Gửi đúng lối vào tòa nhà, khung giờ họp và giờ muộn nhất có thể đến.",
     "sections": [
       {
-        "heading": "Use a stop sheet",
+        "heading": "Lập danh sách từng điểm dừng",
         "paragraphs": [
-          "List the district, building name, visitor entrance and a contact for each stop. Two meetings in the same district can have different vehicle access arrangements. Mark whether the driver should wait nearby or return at a set time. Share route changes with one dispatcher so the driver receives a single version."
+          "Ghi khu vực, tên tòa nhà, lối vào dành cho khách và người liên hệ ở từng điểm. Hai cuộc họp cùng khu vẫn có quy định xe ra vào khác nhau. Ghi rõ tài xế chờ gần đó hay quay lại theo giờ. Gửi mọi thay đổi qua một đầu mối để tài xế nhận một phiên bản lịch thống nhất."
         ]
       },
       {
-        "heading": "Plan for a meeting that runs over",
+        "heading": "Dự phòng khi cuộc họp kéo dài",
         "paragraphs": [
-          "If meeting one ends late, decide in advance which later stop can move. A driver cannot promise a fixed journey time. Agree a message such as “Ready at lobby B in ten minutes” and identify who can approve extra hours. For confidential meetings, give dispatch pickup details without sending the meeting agenda."
+          "Thống nhất trước điểm nào phía sau có thể đổi giờ. Tài xế không thể cam kết thời gian di chuyển cố định. Dùng thông báo cụ thể như “mười phút nữa gặp ở sảnh B” và xác định ai được duyệt giờ thêm. Với cuộc họp riêng tư, chỉ gửi thông tin đón trả cần thiết, không cần gửi nội dung cuộc họp."
         ]
       }
     ],
     "checklist": [
-      "Anchor meeting",
-      "Lobby and waiting plan",
-      "Person approving route changes"
+      "Cuộc hẹn quan trọng nhất",
+      "Sảnh đón và phương án chờ",
+      "Người duyệt thay đổi tuyến"
     ],
     "references": [
       {
-        "label": "DT Tour · Manila private transport",
+        "label": "DT Tour · Xe riêng và đưa đón Manila",
         "href": "/travel/"
       }
     ],
-    "lang": "en-PH",
+    "lang": "vi",
     "related": [
       "private-manila-tour-with-seniors"
     ],
@@ -199,38 +199,38 @@
   },
   {
     "slug": "private-manila-tour-with-seniors",
-    "title": "Planning a private Manila day tour with older travellers",
-    "description": "Plan a Manila tour around boarding comfort, walking distances, mobility aids and breaks.",
-    "category": "PRIVATE TRANSPORT",
+    "title": "Lên lịch tham quan Manila cùng người lớn tuổi",
+    "description": "Sắp xếp chuyến đi Manila theo nhu cầu lên xuống xe, quãng đi bộ, dụng cụ hỗ trợ và thời gian nghỉ.",
+    "category": "XE RIÊNG & ĐƯA ĐÓN",
     "service": "travel",
     "photo": "/images/3B201622-AA7A-4A05-B30C-C22C209A3814.jpeg",
-    "summary": "Build the day around comfortable boarding, short walks and planned breaks. Ask about the specific passenger's preferences before confirming a vehicle or route.",
+    "summary": "Ưu tiên lên xuống xe thuận tiện, đi bộ vừa sức và nghỉ theo kế hoạch. Hỏi nhu cầu của từng người trước khi chốt xe hay tuyến.",
     "sections": [
       {
-        "heading": "Start from the passenger's day",
+        "heading": "Bắt đầu từ sức và nhịp sinh hoạt của khách",
         "paragraphs": [
-          "Ask how long the group wants to spend between breaks, whether steps are comfortable and how much walking is practical at one stop. For a folding mobility aid, send its folded dimensions. Ask for photos of the proposed vehicle entrance and request confirmation that it can carry both the aid and the group."
+          "Hỏi nhóm muốn nghỉ sau bao lâu, có thuận tiện đi bậc thang không và quãng đi bộ phù hợp ở mỗi điểm. Với dụng cụ hỗ trợ gấp gọn, gửi kích thước khi gấp. Xin ảnh lối lên xe và xác nhận xe chở được cả nhóm cùng dụng cụ."
         ]
       },
       {
-        "heading": "Keep the easiest stop optional",
+        "heading": "Giữ một điểm tham quan linh hoạt",
         "paragraphs": [
-          "Choose one main visit, a meal stop and an optional final visit. Before booking, ask where the driver can legally collect the group and how far that point is from the entrance. If a passenger needs accessible transport or an adapted vehicle, get explicit confirmation of the equipment before paying."
+          "Chọn một điểm chính, một nơi ăn và một điểm cuối có thể bỏ qua nếu mệt. Hỏi xe được đón hợp lệ ở đâu và cách cửa vào bao xa. Nếu cần xe chuyên dụng hoặc thiết bị hỗ trợ tiếp cận, phải xác nhận cụ thể trang bị trước khi thanh toán."
         ]
       }
     ],
     "checklist": [
-      "Boarding preference",
-      "Distance from drop-off",
-      "Space for mobility aids"
+      "Nhu cầu lên xuống xe",
+      "Khoảng cách từ điểm trả tới cửa vào",
+      "Chỗ cho dụng cụ hỗ trợ"
     ],
     "references": [
       {
-        "label": "DT Tour · Manila private transport",
+        "label": "DT Tour · Xe riêng và đưa đón Manila",
         "href": "/travel/"
       }
     ],
-    "lang": "en-PH",
+    "lang": "vi",
     "related": [
       "manila-multiple-hotel-pickup"
     ],
@@ -238,38 +238,38 @@
   },
   {
     "slug": "manila-multiple-hotel-pickup",
-    "title": "How to book a Manila transfer from two or more hotels",
-    "description": "Coordinate several hotel pickups for one Manila transfer and compare a shared van with separate vehicles.",
-    "category": "PRIVATE TRANSPORT",
+    "title": "Đặt xe đón từ hai khách sạn trở lên tại Manila",
+    "description": "Phối hợp nhiều điểm đón ở Manila và so sánh một xe chung với nhiều xe riêng.",
+    "category": "XE RIÊNG & ĐƯA ĐÓN",
     "service": "travel",
     "photo": "/images/BEBB1179-9D48-4222-B07C-FAAD69DE40F0.jpeg",
-    "summary": "Send each hotel branch, passenger count and bag count in pickup order. Ask whether a single vehicle can reach the final stop within your time window.",
+    "summary": "Gửi đúng chi nhánh khách sạn, số người và số hành lý theo thứ tự đón. Hỏi một xe có thể đến điểm cuối trong khung giờ yêu cầu hay không.",
     "sections": [
       {
-        "heading": "Avoid waiting at the wrong lobby",
+        "heading": "Tránh chờ nhầm sảnh",
         "paragraphs": [
-          "Send map pins and lobby names rather than hotel brands alone. Make one person at each hotel the pickup contact. If two guests share a large bag, assign it to the stop where it will actually be loaded. A group message should show each party its own ready time."
+          "Gửi vị trí bản đồ và tên sảnh, không chỉ tên thương hiệu khách sạn. Mỗi khách sạn có một người làm đầu mối đón. Nếu hai khách dùng chung một vali lớn, ghi tại điểm vali thực sự được đưa lên xe. Tin nhắn chung cần ghi giờ sẵn sàng riêng cho từng nhóm."
         ]
       },
       {
-        "heading": "Compare one van with separate pickups",
+        "heading": "So một xe chung với nhiều chuyến riêng",
         "paragraphs": [
-          "For a fixed airport departure, ask dispatch to estimate both arrangements. One vehicle can simplify a group booking but adds waiting and loading at each stop. Separate transfers may make sense if the hotels lie on opposite sides of the destination or one party has a different flight."
+          "Với giờ ra sân bay cố định, nhờ điều phối tính cả hai phương án. Một xe chung dễ quản lý nhưng thêm thời gian chờ và xếp hành lý ở từng điểm. Xe riêng có thể phù hợp khi khách sạn nằm khác hướng hoặc các nhóm đi khác chuyến bay."
         ]
       }
     ],
     "checklist": [
-      "Exact hotel branches",
-      "Ready time by group",
-      "Final destination and deadline"
+      "Đúng chi nhánh khách sạn",
+      "Giờ sẵn sàng của từng nhóm",
+      "Điểm cuối và hạn giờ đến"
     ],
     "references": [
       {
-        "label": "DT Tour · Manila private transport",
+        "label": "DT Tour · Xe riêng và đưa đón Manila",
         "href": "/travel/"
       }
     ],
-    "lang": "en-PH",
+    "lang": "vi",
     "related": [
       "thue-xe-co-tai-xe-manila"
     ],
@@ -1721,40 +1721,40 @@
   },
   {
     "slug": "manila-jichang-jieji-zhongwen",
-    "title": "马尼拉机场接机，中文旅客应给司机哪些信息？",
-    "description": "中文旅客预约马尼拉机场接机时可直接使用的询价模板和航班变更清单。",
-    "category": "PRIVATE TRANSPORT",
+    "title": "Đón sân bay Manila: mẫu thông tin gửi đội điều phối",
+    "description": "Mẫu yêu cầu xe đón sân bay Manila và danh sách cần cập nhật khi đổi chuyến bay.",
+    "category": "XE RIÊNG & ĐƯA ĐÓN",
     "service": "travel",
     "photo": "/images/BEBB1179-9D48-4222-B07C-FAAD69DE40F0.jpeg",
-    "lang": "zh-Hans",
+    "lang": "vi",
     "date": "2026-11-25",
-    "summary": "发给调度航班号、菲律宾当地抵达日期、人数、行李数量和酒店分店。若需要中文沟通，订车时确认是中文客服协调，还是随车人员会中文。",
+    "summary": "Gửi số chuyến, ngày đến theo giờ Philippines, số khách, số hành lý và chi nhánh khách sạn. Nếu cần hỗ trợ tiếng Trung, làm rõ người tư vấn hay người đi cùng xe có thể giao tiếp bằng ngôn ngữ đó.",
     "sections": [
       {
-        "heading": "两段行程要分别说明",
+        "heading": "Tách rõ từng chặng cần đặt",
         "paragraphs": [
-          "“我们［日期］乘［航班号］到马尼拉，［人数］人、［数量］件大行李，送到［酒店全名和地址］。请确认见面地点、车型和等候安排。”如果第二天还想包车，将次日行程另列，避免把单程接机报成整天用车。"
+          "“Nhóm tôi đến Manila ngày [ngày], chuyến [số chuyến], có [số khách] người và [số kiện] hành lý lớn, đến [tên và địa chỉ khách sạn]. Xin xác nhận điểm gặp, loại xe và giờ chờ.” Nếu hôm sau cần xe cả ngày, gửi lịch riêng để tránh nhầm chuyến đón một chiều với gói dùng xe cả ngày."
         ]
       },
       {
-        "heading": "航班或航站楼变更时",
+        "heading": "Khi đổi chuyến hoặc nhà ga",
         "paragraphs": [
-          "把航空公司的新航班号和预计到达时间发给调度，确认是否影响司机安排。先保存司机或值班联系人的信息，约定找不到对方时在哪里等。多人同行可指定一人联络，其余人在约定地点集合。"
+          "Gửi số chuyến mới và giờ đến dự kiến từ hãng bay, rồi xác nhận có ảnh hưởng bố trí tài xế không. Lưu số tài xế hoặc người trực và thống nhất nơi chờ nếu chưa gặp được nhau. Đoàn nhiều người nên chỉ định một người liên lạc, còn lại tập trung tại điểm hẹn."
         ]
       }
     ],
     "checklist": [
-      "当地抵达日期",
-      "行李及酒店分店",
-      "接机联络方式"
+      "Ngày đến theo giờ địa phương",
+      "Hành lý và chi nhánh khách sạn",
+      "Đầu mối đón sân bay"
     ],
     "related": [
       "airport-meet-and-greet-manila"
     ],
     "references": [
       {
-        "href": "/travel/",
-        "label": "DT Car · 服务信息"
+        "label": "DT Tour · Xe riêng và đưa đón Manila",
+        "href": "/travel/"
       }
     ]
   },
@@ -1878,40 +1878,40 @@
   },
   {
     "slug": "manila-golf-bag-driver-korean",
-    "title": "마닐라 골프 이동 차량 예약 시 골프백과 짐 계산하기",
-    "description": "마닐라 골프 이동 일정에 맞춰 골프백·캐리어 공간, 차량 대기 시간과 공항 드롭을 확인하세요.",
-    "category": "PRIVATE TRANSPORT",
+    "title": "Đặt xe đi golf ở Manila: tính chỗ cho túi gậy và vali",
+    "description": "Xác nhận chỗ hành lý, thời gian chờ và chặng sân bay khi thuê xe đi golf tại Manila.",
+    "category": "XE RIÊNG & ĐƯA ĐÓN",
     "service": "travel",
     "photo": "/images/BEBB1179-9D48-4222-B07C-FAAD69DE40F0.jpeg",
-    "lang": "ko",
+    "lang": "vi",
     "date": "2026-11-25",
-    "summary": "승객 수와 골프백 수를 따로 알려 주세요. 공항에서 골프장으로 바로 이동한다면 캐리어까지 모두 실은 상태에서 좌석을 확보할 수 있는지 확인해야 합니다.",
+    "summary": "Báo riêng số khách và số túi gậy. Nếu từ sân bay đến thẳng sân golf, cần xác nhận đủ ghế khi xe chở đồng thời cả vali và túi gậy.",
     "sections": [
       {
-        "heading": "예약 메시지에 넣을 정보",
+        "heading": "Thông tin cần gửi khi đặt xe",
         "paragraphs": [
-          "예를 들어 네 명이 각자 골프백과 큰 캐리어를 하나씩 가져온다면 큰 짐만 여덟 개입니다. 접이식 카트나 부피가 큰 항공 커버가 있으면 가장 긴 짐의 길이도 보내세요. 제시된 차량에서 좌석을 접어야 한다면 실제로 몇 명이 탈 수 있는지 다시 물어보세요."
+          "Ví dụ, bốn người mỗi người mang một túi gậy và một vali lớn là tám món hành lý lớn. Nếu có xe kéo gấp hoặc vỏ bảo vệ cồng kềnh, gửi chiều dài món lớn nhất. Nếu phải gập ghế trên xe được đề xuất, hỏi lại số khách thực tế còn có thể ngồi."
         ]
       },
       {
-        "heading": "라운드가 끝나는 시간까지 고려",
+        "heading": "Tính cả giờ kết thúc vòng golf",
         "paragraphs": [
-          "클럽하우스에서 다시 만날 장소와 드라이버의 대기 조건을 확인하세요. 티오프 시간 변경이나 라운드 지연 시 누구에게 알리는지, 추가 시간이 어떻게 계산되는지도 합의하세요. 마지막 일정이 공항이라면 호텔에 들러 짐을 찾는 시간도 경로에 포함하세요."
+          "Chốt điểm gặp lại tại câu lạc bộ và điều kiện tài xế chờ. Thống nhất báo cho ai khi đổi giờ phát bóng hoặc vòng chơi kéo dài, cùng cách tính giờ thêm. Nếu chặng cuối ra sân bay, tính cả thời gian ghé khách sạn lấy hành lý."
         ]
       }
     ],
     "checklist": [
-      "골프백과 캐리어 개수",
-      "티오프와 픽업 지점",
-      "대기 및 초과 시간"
+      "Số túi gậy và vali",
+      "Giờ phát bóng và điểm đón",
+      "Điều kiện chờ và quá giờ"
     ],
     "related": [
       "manila-van-luggage-capacity"
     ],
     "references": [
       {
-        "href": "/travel/",
-        "label": "DT Car 서비스 안내"
+        "label": "DT Tour · Xe riêng và đưa đón Manila",
+        "href": "/travel/"
       }
     ]
   },

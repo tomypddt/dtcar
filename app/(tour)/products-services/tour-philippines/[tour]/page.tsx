@@ -18,7 +18,7 @@ const campaign=adLandings.find(p=>p.slug==="tour-philippines")!;
 export async function generateMetadata({params}:Props){const t=getTour((await params).tour);return pageMetadata({path:tourPath(t.slug),title:t.heading+" | DT Tour Philippines",description:t.summary,locale:"vi_VN",image:t.photo?.src});}
 export default async function TourDetail({params}:Props){
  const t=getTour((await params).tour);
- return <SubPage><article lang="vi" className={styles.wrap}>
+ return <SubPage vi><article lang="vi" className={styles.wrap}>
   <nav className={styles.crumb} aria-label="Đường dẫn"><Link href={tourRoot}>Các tour Philippines</Link><span>/</span><span aria-current="page">{t.name}</span></nav>
   <header className={t.photo?styles.hero:styles.directoryIntro}><div>
    <p className={styles.kicker}>DT TOUR · {t.duration}</p><h1>{t.heading}</h1><p className={styles.lead}>{t.summary}</p>
@@ -33,7 +33,7 @@ export default async function TourDetail({params}:Props){
     <article><div><h3>Phòng, bữa ăn và hoạt động</h3><p>Xin tên khách sạn, loại phòng, bữa ăn, vé tham quan, người hướng dẫn và thiết bị cho từng hoạt động.</p></div></article>
     <article><div><h3>Các khoản chưa bao gồm</h3><p>Hỏi rõ vé máy bay, bảo hiểm, chi tiêu cá nhân, hoạt động tự chọn, tiền cọc và điều kiện đổi hoặc hủy.</p></div></article>
   </div></section>
-  <section className={css.conversion}><div><p className={styles.kicker}>NHẮN DT TOUR</p><h2>Nhận lịch và giá theo đoàn</h2><a className={styles.button} href={adMessenger(campaign)} target="_blank" rel="noopener noreferrer" data-enquiry-service={campaign.campaign}>Nhắn DT Tour ↗</a><p className={css.cross}><a href="https://www.facebook.com/dulichphilippinesdttour">Xem Page Du lịch Philippines – DT Tour ↗</a></p></div><CopyEnquiry vi text={`Chào DT Tour, mình muốn xem tour ${t.name}. Nhóm __ người, đi ngày __, khởi hành từ __. Giờ bay dự kiến __. Có trẻ em/người lớn tuổi __. Cho mình xin lịch trình PDF, giá trọn nhóm và các khoản đã/chưa bao gồm nhé.`}/></section>
-  <section className={styles.section}><h2>Xem các tour khác</h2><p><Link href={tourRoot}>Về danh sách tour Philippines →</Link></p><p><Link href="/travel/#dt-tour-journal">Đọc cẩm nang Travel →</Link></p></section>
+  <section className={css.conversion}><div><p className={styles.kicker}>NHẮN DT TOUR</p><h2>Nhận lịch và giá theo đoàn</h2><a className={styles.button} href={adMessenger(campaign)} target="_blank" rel="noopener noreferrer" data-enquiry-service={campaign.campaign}>Nhắn DT Tour ↗</a><p className={css.cross}><a href="https://www.facebook.com/dulichphilippinesdttour">Xem Trang Du lịch Philippines – DT Tour ↗</a></p></div><CopyEnquiry vi text={`Chào DT Tour, mình muốn xem tour ${t.name}. Nhóm __ người, đi ngày __, khởi hành từ __. Giờ bay dự kiến __. Có trẻ em/người lớn tuổi __. Cho mình xin lịch trình PDF, giá trọn nhóm và các khoản đã/chưa bao gồm nhé.`}/></section>
+  <section className={styles.section}><h2>Xem các tour khác</h2><p><Link href={tourRoot}>Về danh sách tour Philippines →</Link></p><p><Link href="/travel/#dt-tour-journal">Đọc cẩm nang du lịch →</Link></p></section>
  </article></SubPage>;
 }

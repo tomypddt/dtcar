@@ -1,3 +1,4 @@
+import PhotoCollection from "@/app/components/PhotoCollection";
 import BusinessStory from "@/app/components/BusinessStory";
 import Link from 'next/link';
 import { PageHero, SubPage } from "@/app/components/Subpage";
@@ -30,6 +31,7 @@ export default function SellYourCar() {
         </div>
         <aside><strong>What happens next?</strong><p>Our team reviews your details and discusses a time and place to see the car. The final offer depends on its condition and records. You can review the offer before deciding to sell.</p><Link href="/products-services/sell-your-car/">See the purchase and bank settlement process →</Link></aside>
       </section>
+<PhotoCollection ids={[356,357,359,361]} title="Vehicles from our used-car channel" intro="Real vehicle photographs from DT Car’s archive. Send photographs of your own car for an appraisal; these examples are not a live stock list."/>
     </SubPage>
   );
 }

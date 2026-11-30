@@ -1,47 +1,5 @@
-export type CollectionPhoto = { src: string; caption: string; width: number; height: number; source: string };
+export type CollectionPhoto = { src: string; caption: string; captionVi?: string; width: number; height: number; source: string };
 export const collection: Record<number, CollectionPhoto> = {
-  "13147": {
-    "src": "/images/collection/13147.webp",
-    "caption": "Lisa Dong with a colourful VF 3 line-up",
-    "width": 1500,
-    "height": 1229,
-    "source": "https://www.facebook.com/photo/?fbid=122174663084747133&set=pb.61572413993211.-2207520000"
-  },
-  "13148": {
-    "src": "/images/collection/13148.webp",
-    "caption": "VF 3 vehicles in multiple colours",
-    "width": 1500,
-    "height": 1002,
-    "source": "https://www.facebook.com/photo/?fbid=122174663588747133&set=pb.61572413993211.-2207520000"
-  },
-  "13167": {
-    "src": "/images/collection/13167.webp",
-    "caption": "A VinFast SUV photographed outdoors",
-    "width": 1500,
-    "height": 1002,
-    "source": "https://www.facebook.com/photo/?fbid=122184144380747133&set=pb.61572413993211.-2207520000"
-  },
-  "13211": {
-    "src": "/images/collection/13211.webp",
-    "caption": "A closer look at a customised cabin",
-    "width": 960,
-    "height": 1280,
-    "source": "https://www.facebook.com/photo/?fbid=122131207850747133&set=pb.61572413993211.-2207520000"
-  },
-  "13215": {
-    "src": "/images/collection/13215.webp",
-    "caption": "Lisa Dong beside a VF 3 prepared with a presentation bow",
-    "width": 1058,
-    "height": 1500,
-    "source": "https://www.facebook.com/photo/?fbid=122160906158747133&set=pb.61572413993211.-2207520000"
-  },
-  "13119": {
-    "src": "/images/collection/13119.webp",
-    "caption": "Lisa Dong beside a Green GSM vehicle",
-    "width": 1500,
-    "height": 1181,
-    "source": "https://www.facebook.com/photo/?fbid=122170406510747133&set=pb.61572413993211.-2207520000"
-  },
   "356": {
     "src": "/images/collection/00356.webp",
     "caption": "Toyota MPV exterior",
@@ -98,6 +56,34 @@ export const collection: Record<number, CollectionPhoto> = {
     "height": 1280,
     "source": "https://www.facebook.com/photo/?fbid=958551923957479"
   },
+  "1898": {
+    "src": "/images/collection/01898.webp",
+    "caption": "Vietnamese Entrepreneurs Day gathering",
+    "width": 1500,
+    "height": 989,
+    "source": "https://www.facebook.com/photo/?fbid=968457932966878"
+  },
+  "1911": {
+    "src": "/images/collection/01911.webp",
+    "caption": "Lisa Dong among Green GSM vehicles",
+    "width": 960,
+    "height": 1440,
+    "source": "https://www.facebook.com/photo/?fbid=574870708992271"
+  },
+  "1912": {
+    "src": "/images/collection/01912.webp",
+    "caption": "At the Green GSM Philippines launch display",
+    "width": 960,
+    "height": 1440,
+    "source": "https://www.facebook.com/photo/?fbid=574870732325602"
+  },
+  "1915": {
+    "src": "/images/collection/01915.webp",
+    "caption": "An electric fleet vehicle beside charging equipment",
+    "width": 1080,
+    "height": 1440,
+    "source": "https://www.facebook.com/photo/?fbid=582642758215066"
+  },
   "2084": {
     "src": "/images/collection/02084.webp",
     "caption": "Inside the workshop: vehicle bays and work areas",
@@ -126,26 +112,12 @@ export const collection: Record<number, CollectionPhoto> = {
     "height": 1068,
     "source": "https://www.facebook.com/photo/?fbid=942519172227421"
   },
-  "1911": {
-    "src": "/images/collection/01911.webp",
-    "caption": "Lisa Dong among Green GSM vehicles",
-    "width": 960,
-    "height": 1440,
-    "source": "https://www.facebook.com/photo/?fbid=574870708992271"
-  },
-  "1912": {
-    "src": "/images/collection/01912.webp",
-    "caption": "At the Green GSM Philippines launch display",
-    "width": 960,
-    "height": 1440,
-    "source": "https://www.facebook.com/photo/?fbid=574870732325602"
-  },
-  "1915": {
-    "src": "/images/collection/01915.webp",
-    "caption": "An electric fleet vehicle beside charging equipment",
-    "width": 1080,
-    "height": 1440,
-    "source": "https://www.facebook.com/photo/?fbid=582642758215066"
+  "2891": {
+    "src": "/images/collection/02891.webp",
+    "caption": "A group photograph at the VinFast–DT Car signing",
+    "width": 1280,
+    "height": 715,
+    "source": "https://www.facebook.com/photo/?fbid=662400500239291"
   },
   "5147": {
     "src": "/images/collection/05147.webp",
@@ -168,6 +140,48 @@ export const collection: Record<number, CollectionPhoto> = {
     "height": 1080,
     "source": "https://www.facebook.com/photo/?fbid=122130320720747133&set=pb.61572413993211.-2207520000"
   },
+  "13119": {
+    "src": "/images/collection/13119.webp",
+    "caption": "Lisa Dong beside a Green GSM vehicle",
+    "width": 1500,
+    "height": 1181,
+    "source": "https://www.facebook.com/photo/?fbid=122170406510747133&set=pb.61572413993211.-2207520000"
+  },
+  "13147": {
+    "src": "/images/collection/13147.webp",
+    "caption": "Lisa Dong with a colourful VF 3 line-up",
+    "width": 1500,
+    "height": 1229,
+    "source": "https://www.facebook.com/photo/?fbid=122174663084747133&set=pb.61572413993211.-2207520000"
+  },
+  "13148": {
+    "src": "/images/collection/13148.webp",
+    "caption": "VF 3 vehicles in multiple colours",
+    "width": 1500,
+    "height": 1002,
+    "source": "https://www.facebook.com/photo/?fbid=122174663588747133&set=pb.61572413993211.-2207520000"
+  },
+  "13167": {
+    "src": "/images/collection/13167.webp",
+    "caption": "A VinFast SUV photographed outdoors",
+    "width": 1500,
+    "height": 1002,
+    "source": "https://www.facebook.com/photo/?fbid=122184144380747133&set=pb.61572413993211.-2207520000"
+  },
+  "13211": {
+    "src": "/images/collection/13211.webp",
+    "caption": "A closer look at a customised cabin",
+    "width": 960,
+    "height": 1280,
+    "source": "https://www.facebook.com/photo/?fbid=122131207850747133&set=pb.61572413993211.-2207520000"
+  },
+  "13215": {
+    "src": "/images/collection/13215.webp",
+    "caption": "Lisa Dong beside a VF 3 prepared with a presentation bow",
+    "width": 1058,
+    "height": 1500,
+    "source": "https://www.facebook.com/photo/?fbid=122160906158747133&set=pb.61572413993211.-2207520000"
+  },
   "13224": {
     "src": "/images/collection/13224.webp",
     "caption": "Lisa Dong at a business gathering",
@@ -175,89 +189,85 @@ export const collection: Record<number, CollectionPhoto> = {
     "height": 1500,
     "source": "https://www.facebook.com/photo/?fbid=122161995284747133&set=pb.61572413993211.-2207520000"
   },
-  "2891": {
-    "src": "/images/collection/02891.webp",
-    "caption": "A group photograph at the VinFast–DT Car signing",
-    "width": 1280,
-    "height": 715,
-    "source": "https://www.facebook.com/photo/?fbid=662400500239291"
-  },
-  "1898": {
-    "src": "/images/collection/01898.webp",
-    "caption": "Vietnamese Entrepreneurs Day gathering",
-    "width": 1500,
-    "height": 989,
-    "source": "https://www.facebook.com/photo/?fbid=968457932966878"
-  },
   "14979": {
     "src": "/images/collection/14979.webp",
     "caption": "Clear water and an offshore boat",
     "width": 1290,
     "height": 826,
-    "source": "https://www.facebook.com/photo/?fbid=122138454410790161&set=pb.61573704839146.-2207520000"
+    "source": "https://www.facebook.com/photo/?fbid=122138454410790161&set=pb.61573704839146.-2207520000",
+    "captionVi": "Làn nước trong xanh và thuyền ngoài khơi"
   },
   "14980": {
     "src": "/images/collection/14980.webp",
     "caption": "Palm trees along a white-sand beach",
     "width": 986,
     "height": 1440,
-    "source": "https://www.facebook.com/photo/?fbid=122138454470790161&set=pb.61573704839146.-2207520000"
+    "source": "https://www.facebook.com/photo/?fbid=122138454470790161&set=pb.61573704839146.-2207520000",
+    "captionVi": "Hàng dừa dọc bãi cát trắng"
   },
   "15001": {
     "src": "/images/collection/15001.webp",
     "caption": "Time on the water with a kayak",
     "width": 1108,
     "height": 1440,
-    "source": "https://www.facebook.com/photo/?fbid=122139625094790161&set=pb.61573704839146.-2207520000"
+    "source": "https://www.facebook.com/photo/?fbid=122139625094790161&set=pb.61573704839146.-2207520000",
+    "captionVi": "Trải nghiệm chèo thuyền kayak"
   },
   "15008": {
     "src": "/images/collection/15008.webp",
     "caption": "An elevated view over the coast",
     "width": 1112,
     "height": 1440,
-    "source": "https://www.facebook.com/photo/?fbid=122140514936790161&set=pb.61573704839146.-2207520000"
+    "source": "https://www.facebook.com/photo/?fbid=122140514936790161&set=pb.61573704839146.-2207520000",
+    "captionVi": "Góc nhìn bờ biển từ trên cao"
   },
   "15010": {
     "src": "/images/collection/15010.webp",
     "caption": "A meal during a coastal journey",
     "width": 1200,
     "height": 1440,
-    "source": "https://www.facebook.com/photo/?fbid=122140515068790161&set=pb.61573704839146.-2207520000"
+    "source": "https://www.facebook.com/photo/?fbid=122140515068790161&set=pb.61573704839146.-2207520000",
+    "captionVi": "Bữa ăn trong chuyến đi ven biển"
   },
   "15044": {
     "src": "/images/collection/15044.webp",
     "caption": "A walk beside the marina",
     "width": 1136,
     "height": 1280,
-    "source": "https://www.facebook.com/photo/?fbid=122134185350790161&set=pb.61573704839146.-2207520000"
+    "source": "https://www.facebook.com/photo/?fbid=122134185350790161&set=pb.61573704839146.-2207520000",
+    "captionVi": "Dạo bước bên bến du thuyền"
   },
   "15047": {
     "src": "/images/collection/15047.webp",
     "caption": "On board a yacht",
     "width": 1042,
     "height": 1280,
-    "source": "https://www.facebook.com/photo/?fbid=122134185692790161&set=pb.61573704839146.-2207520000"
+    "source": "https://www.facebook.com/photo/?fbid=122134185692790161&set=pb.61573704839146.-2207520000",
+    "captionVi": "Trải nghiệm trên du thuyền"
   },
   "15057": {
     "src": "/images/collection/15057.webp",
     "caption": "Exploring a lagoon by boat",
     "width": 1080,
     "height": 1440,
-    "source": "https://www.facebook.com/photo/?fbid=122136768332790161&set=pb.61573704839146.-2207520000"
+    "source": "https://www.facebook.com/photo/?fbid=122136768332790161&set=pb.61573704839146.-2207520000",
+    "captionVi": "Khám phá đầm nước bằng thuyền"
   },
   "15058": {
     "src": "/images/collection/15058.webp",
     "caption": "A beach beneath limestone cliffs",
     "width": 1080,
     "height": 1440,
-    "source": "https://www.facebook.com/photo/?fbid=122136768392790161&set=pb.61573704839146.-2207520000"
+    "source": "https://www.facebook.com/photo/?fbid=122136768392790161&set=pb.61573704839146.-2207520000",
+    "captionVi": "Bãi biển dưới những vách đá vôi"
   },
   "15061": {
     "src": "/images/collection/15061.webp",
     "caption": "A view across a sheltered lagoon",
     "width": 1080,
     "height": 1440,
-    "source": "https://www.facebook.com/photo/?fbid=122136768554790161&set=pb.61573704839146.-2207520000"
+    "source": "https://www.facebook.com/photo/?fbid=122136768554790161&set=pb.61573704839146.-2207520000",
+    "captionVi": "Góc nhìn qua đầm nước xanh"
   }
 };
 export const photoGroups = {"vinfast": [13147, 13148, 13167, 13211, 13215, 13119], "used": [356, 357, 358, 359, 360, 361, 1879, 1880], "workshop": [2084, 2089, 2090, 2091], "fleet": [1911, 1912, 1915], "charging": [5147, 5148], "team": [13084, 13224, 2891, 1898], "travel": [14979, 14980, 15001, 15008, 15010, 15044, 15047, 15057, 15058, 15061]};

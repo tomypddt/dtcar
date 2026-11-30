@@ -1,43 +1,23 @@
 import BusinessStory from "@/app/components/BusinessStory";
 import PhotoCollection from "@/app/components/PhotoCollection";
-import { photoGroups, servicePhotoGroups } from "@/app/data/photo-collection";
 import EditorialHero from "@/app/components/EditorialHero";
 import JournalTourList from "./JournalTourList";
 import TravelJournal from "./TravelJournal";
-import { travel as photos } from "@/app/data/stories";
-import { galleryPreview } from "@/app/data/gallery";
-import {guides, guidePath} from "@/app/data/guides";
+import {guides,guidePath} from "@/app/data/guides";
 import Link from "next/link";
-import { PageHero, SubPage } from "@/app/components/Subpage";
-import { pageMetadata } from "@/app/data/site";
-
-export const metadata = pageMetadata({
-  path: "/travel/",
-  title: "Manila Car Rental With Driver & Private Tours | DT Tour",
-  description: "Request a Manila car with driver, airport pickup or private Philippine itinerary. Send your group size, luggage, stops and travel dates to DT Tour.",
-});
-
-
-
-
-export default function TravelPage(){return <SubPage>
-  <EditorialHero label="DT TOUR · PHILIPPINES" title="A journey that feels like yours." text="Island days, mountain escapes and time together. Discover our Philippine itineraries, with private transport and local trip coordination." image="/images/BEBB1179-9D48-4222-B07C-FAAD69DE40F0.jpeg" caption="On board a yacht in the Philippines" action="Explore our itineraries" href="#itineraries" tone="travel"/>
-  <section className="detailIntro"><p className="eyebrow">TRAVEL WITH DT TOUR</p><div><h2>Real places. Thoughtful itineraries. Local support.</h2><p>DT Tour plans complete Philippines experiences for Vietnamese, Chinese and international guests. Our team coordinates itineraries, private transport, local assistance and activity reservations around the way each guest wants to travel.</p><a className="primary darkPrimary" target="_blank" rel="noreferrer" href="https://m.me/dulichphilippinesdttour">Plan a trip on Messenger</a><p lang="vi"><a href="#gia-tour"><strong>Xem giá tour khởi điểm ↓</strong></a></p></div></section>
-  <PhotoCollection ids={photoGroups.travel} title="Find your kind of escape." intro="Coastal views, lagoon journeys, yacht days and moments along the way — selected from DT Tour’s photographs. Share the experiences you like when requesting your itinerary."/>
-  <TravelJournal/>
-  <div id="itineraries"><JournalTourList/></div>
-  <section className="detailGrid"><article><span>01</span><h3>Heritage &amp; culture</h3><p>Historic architecture, local food and flexible private-day itineraries.</p></article><article><span>02</span><h3>Nature &amp; highlands</h3><p>Waterfalls, forest pools, hot springs and cool-weather retreats.</p></article><article><span>03</span><h3>Islands &amp; the sea</h3><p>Yachts, beaches, water activities and coastal escapes planned end to end.</p></article></section>
-  <section className="detailIntro"><p className="eyebrow">MANILA PRIVATE TRANSPORT</p><div>
-    <h2>How do I arrange a car with a driver in Manila?</h2>
-    <p>Send DT Tour your pickup date and location, passenger count, number of bags, planned stops and final drop-off. For airport transfers include the flight number and terminal if confirmed. Ask the team to confirm the meeting point, vehicle and contact details before arrival.</p>
-    <h3>Airport transfer or a full day with a driver?</h3>
-    <p>For a single transfer, request the price for the exact pickup and destination. If you need the driver to wait at meetings or visit several places, send the complete route and expected finish time. Ask how extra hours, tolls, parking and changes caused by a delayed flight will be handled in your quotation.</p>
-    <h3>What vehicle size should I request?</h3>
-    <p>State both the number of passengers and the luggage you need to carry. Four travellers with large cases can need more space than the same group on a day trip. Tell DT Tour about bulky items or access needs before the team confirms a vehicle.</p>
-    <a className="primary darkPrimary" href="https://m.me/dulichphilippinesdttour">Request a transport quote</a>
-  </div></section>
-  <section className="travelReading"><details><summary>Travel guides & practical information</summary><ul>{guides.filter(guide => guide.service === "travel").map(guide => <li key={guide.slug}><Link lang={guide.lang} href={guidePath(guide.slug)}>{guide.title}</Link></li>)}</ul></details></section>
-  <section className="tourGallery"><div><p className="eyebrow">REAL DT TOUR JOURNEYS</p><h2>Photographs from the places we take our guests.</h2></div><div className="tourMasonry">{photos.map((src,i)=><figure key={src}><img loading="lazy" decoding="async" src={galleryPreview(src)} alt={`DT Tour Philippines journey ${i+1}`}/></figure>)}</div></section>
-  <section className="travelStoryLink"><p className="eyebrow">DT TOUR JOURNAL</p><h2>Read the full travel story.</h2><p>Discover how DT Tour connects private transport, local coordination, nature, heritage and island experiences in one flexible journey.</p><Link prefetch={false} className="primary darkPrimary" href="/news/dt-tour-philippines-curated-journeys">Read the article →</Link></section>
-  <section className="cta tourCta"><p className="eyebrow light">YOUR PHILIPPINES JOURNEY</p><h2>Tell us what you want to experience.</h2><p>We will help shape the route, transport and activities around your schedule.</p><a className="primary" target="_blank" rel="noreferrer" href="https://m.me/dulichphilippinesdttour">Message DT Tour</a></section>
-<BusinessStory showPhoto={false} area="travel"/></SubPage>}
+import {SubPage} from "@/app/components/Subpage";
+import {pageMetadata} from "@/app/data/site";
+export const metadata=pageMetadata({path:"/travel/",title:"Du lịch Philippines, tour riêng và xe đưa đón | DT Tour",description:"Khám phá Philippines cùng DT Tour: tour riêng, đón sân bay, thuê xe có tài xế và lịch trình theo nhóm. Tư vấn bằng tiếng Việt.",locale:"vi_VN",image:"/images/collection/15057.webp"});
+export default function TravelPage(){return <SubPage vi><div lang="vi">
+<EditorialHero label="DT TOUR · DU LỊCH PHILIPPINES" title="Một hành trình, đúng ý bạn." text="Từ biển đảo đến những chuyến đi cuối tuần gần Manila. DT Tour cùng bạn chọn điểm đến, sắp xếp xe và lên lịch theo thời gian của cả nhóm." image="/images/collection/15057.webp" caption="Khám phá đầm nước bằng thuyền · ảnh từ DT Tour" action="Xem lịch trình và giá tour" href="#itineraries" tone="travel"/>
+<section className="detailIntro"><p className="eyebrow">ĐỒNG HÀNH CÙNG DT TOUR</p><div><h2>Hiểu điểm đến. Chăm từng chặng đi.</h2><p>Chúng tôi tiếp nhận nhu cầu bằng tiếng Việt, điều phối xe riêng, lưu trú và hoạt động tại Philippines. Lịch trình được xây theo ngày bay, số khách, hành lý và nhịp đi mong muốn của nhóm.</p><a className="primary darkPrimary" href="https://m.me/dulichphilippinesdttour">Nhắn DT Tour để lên lịch</a></div></section>
+<div id="itineraries"><JournalTourList/></div>
+<section className="detailGrid"><article><span>01</span><h3>Văn hóa và phố cổ</h3><p>Kiến trúc lịch sử, ẩm thực địa phương và những chuyến tham quan riêng trong ngày.</p></article><article><span>02</span><h3>Thiên nhiên và nghỉ dưỡng</h3><p>Thác nước, suối nóng, vùng cao mát mẻ và thời gian nghỉ ngơi cho cả gia đình.</p></article><article><span>03</span><h3>Biển đảo và du thuyền</h3><p>Chọn bãi biển, tuyến đảo và hoạt động dưới nước phù hợp với lịch trình, độ tuổi và sở thích.</p></article></section>
+<PhotoCollection vi ids={[14979,14980,15001,15008,15010,15044,15047,15058,15061]} title="Những khoảnh khắc trên đường đi" intro="Ảnh từ kho DT Tour. Gửi những trải nghiệm bạn thích để đội tư vấn gợi ý lịch trình phù hợp."/>
+<BusinessStory showPhoto={false} area="travel"/>
+<section className="detailIntro"><p className="eyebrow">XE RIÊNG VÀ ĐÓN SÂN BAY</p><div><h2>Đặt xe có tài xế ở Manila thế nào?</h2><p>Gửi ngày đi, điểm đón/trả, số khách, số kiện hành lý và các điểm dừng. Nếu đón sân bay, thêm số chuyến bay và nhà ga đã xác nhận. Chốt điểm gặp, loại xe và người liên hệ trước khi đến.</p><h3>Đưa đón một chặng hay thuê xe cả ngày?</h3><p>Với chuyến một chặng, báo đúng điểm đón và điểm đến. Nếu cần tài xế chờ họp hoặc ghé nhiều nơi, gửi toàn bộ tuyến và giờ kết thúc dự kiến. Báo giá cần làm rõ giờ chờ, phụ trội, phí đường bộ, đỗ xe và cách xử lý khi chuyến bay trễ.</p><h3>Chọn xe theo cả số khách và hành lý</h3><p>Cùng bốn người nhưng đi cùng vali lớn sẽ cần chỗ khác với chuyến tham quan trong ngày. Báo trước hành lý cồng kềnh, trẻ em hoặc nhu cầu hỗ trợ di chuyển để thống nhất phương án xe.</p><a className="primary darkPrimary" href="https://m.me/dulichphilippinesdttour">Hỏi giá xe và đón sân bay</a></div></section>
+<TravelJournal/>
+<section className="travelReading"><details><summary>Hướng dẫn và thông tin du lịch</summary><ul>{guides.filter(g=>g.service==="travel").map(g=><li key={g.slug}><Link lang={g.lang} href={guidePath(g.slug)}>{g.title}</Link></li>)}</ul></details></section>
+<section className="travelStoryLink"><p className="eyebrow">CÂU CHUYỆN DT TOUR</p><h2>Hành trình bắt đầu từ những người cùng đi.</h2><p>Cách DT Tour kết nối xe riêng, hỗ trợ địa phương và trải nghiệm thiên nhiên, văn hóa trong một lịch trình linh hoạt.</p><Link className="primary darkPrimary" href="/news/dt-tour-philippines-curated-journeys/">Đọc câu chuyện →</Link></section>
+<section className="cta tourCta"><p className="eyebrow light">CHUYẾN ĐI PHILIPPINES CỦA BẠN</p><h2>Bạn muốn trải nghiệm điều gì?</h2><p>Gửi ngày dự kiến, số người và điểm khởi hành. DT Tour sẽ cùng bạn làm rõ tuyến đi, phương tiện và chi phí.</p><a className="primary" href="https://m.me/dulichphilippinesdttour">Nhắn DT Tour</a></section>
+</div></SubPage>}

@@ -5,11 +5,11 @@ export type TourPhoto={src:string;caption:string;source?:string;credit?:string;l
 const page="https://www.facebook.com/dulichphilippinesdttour/";
 const guide=(k:keyof typeof guideMedia):TourPhoto=>{
  const v: {src:string;alt:string;source?:string;kind:string}=guideMedia[k];
- return {src:v.src,caption:v.alt,source:v.source,credit:v.kind==="illustration"?"Ảnh minh họa · DT Tour":"Page DT Tour"};
+ return {src:v.src,caption:v.alt,source:v.source,credit:v.kind==="illustration"?"Ảnh minh họa · DT Tour":"Trang DT Tour"};
 };
 const own=(...keys:(keyof typeof ownPhotos)[]):TourPhoto[]=>keys.map(k=>ownPhotos[k]);
 const cc=(key:string,caption:string,credit:string,lic:string,href:string,version:string,id="by-sa"):TourPhoto=>({src:"/images/dt-tour/"+key+".webp",caption,credit,license:lic,licenseHref:"https://creativecommons.org/licenses/"+id+"/"+version+"/",source:href});
-const el1=cc("el-nido-big-lagoon","Big Lagoon, El Nido","nennnn","CC BY 2.0","https://commons.wikimedia.org/wiki/File:El_Nido_Palawan_Big_Lagoon.jpg","2.0","by");
+const el1=cc("el-nido-big-lagoon","Đầm Big Lagoon tại El Nido","nennnn","CC BY 2.0","https://commons.wikimedia.org/wiki/File:El_Nido_Palawan_Big_Lagoon.jpg","2.0","by");
 const el2=cc("el-nido-seven-commandos","Bãi Seven Commandos nhìn từ biển, El Nido","Fabio Achilli","CC BY 2.0","https://commons.wikimedia.org/wiki/File:Seven_Commando_Beach,_El_Nido,_Philippines_(36703369760).jpg","2.0","by");
 const el3=cc("el-nido-bacuit-reef","Cảnh san hô trong vịnh Bacuit, El Nido","Vyacheslav Argenberg","CC BY 4.0","https://commons.wikimedia.org/wiki/File:Coral,_Bacuit_Bay,_El_Nido,_Palawan,_Philippines.jpg","4.0","by");
 const cor1=cc("coron-kayangan-lake","Cảnh hồ Kayangan và núi đá vôi, Coron","Franz C. Trinidad","CC BY-SA 4.0","https://commons.wikimedia.org/wiki/File:Kayangan_Lake_in_Coron.jpg","4.0");

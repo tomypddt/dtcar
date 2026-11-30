@@ -90,7 +90,7 @@ export default async function GuidePage({params}: Props) {
      },
    ],
  };
- return <SubPage><JsonLd data={structuredData}/>
+ return <SubPage vi={isTravel}><JsonLd data={structuredData}/>
  <article className="serviceGuide knowledgeArticle" lang={g.lang}>
  <nav className="guideCrumbs" aria-label="Breadcrumb"><Link href="/">{labels.home}</Link><span>/</span><Link href="/guides/">{labels.guides}</Link><span>/</span><span>{g.category}</span></nav>
  <header className="knowledgeHead"><p className="eyebrow">{g.category}</p><h1>{g.title}</h1><p>{g.description}</p><small>DT Car Philippines · <time dateTime={g.date}>{formattedDate}</time></small></header>

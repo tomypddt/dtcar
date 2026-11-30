@@ -41,10 +41,10 @@ export default async function AdLandingPage({ params }: Props) {
   const vi = page.lang === "vi";
   const extra = serviceCampaignDetails[page.slug];
   const url = origin + adPath(page.slug);
-  return <SubPage><JsonLd data={{"@graph":[
+  return <SubPage vi={vi}><JsonLd data={{"@graph":[
     {"@type":"Service","@id":url+"#service",name:page.label,description:page.summary,url,provider:{"@id":organizationId},areaServed:{ "@type":"Country", name:"Philippines" }},
     {"@type":"BreadcrumbList",itemListElement:[
-      {"@type":"ListItem",position:1,name:"Products / Services",item:origin+adHubPath},
+      {"@type":"ListItem",position:1,name:vi?"Sản phẩm / Dịch vụ":"Products / Services",item:origin+adHubPath},
       {"@type":"ListItem",position:2,name:page.label,item:url}
     ]}
   ]}}/><article lang={page.lang} className={styles.wrap}>

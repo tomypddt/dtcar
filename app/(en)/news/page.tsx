@@ -14,7 +14,7 @@ const topics = [
   { id: "vehicles", title: "Vehicle sales and service", categories: ["VINFAST NEWS", "VINFAST SALES", "SPECIAL DELIVERY", "VINFAST OWNERS EVENT", "WORKSHOP", "PRE-OWNED VEHICLES"] },
   { id: "fleet-and-charging", title: "Fleet and EV infrastructure", categories: ["GSM PROJECT", "XENTRO MALL", "V-GREEN", "V-GREEN EXPANSION", "INDUSTRY NEWS", "DRIVER RECRUITMENT", "AGENT NETWORK"] },
   { id: "company-and-community", title: "Company and community", categories: [] },
-  { id: "travel", title: "Travel", categories: ["DT TOUR"] },
+  { id: "travel", title: "Du lịch", categories: ["DT TOUR"] },
 ];
 
 function StoryCard({ story, featured = false }: { story: Article; featured?: boolean }) {
@@ -28,7 +28,7 @@ function StoryCard({ story, featured = false }: { story: Article; featured?: boo
         <small>{story.category} · <time dateTime={new Date(story.date + " UTC").toISOString().slice(0, 10)}>{story.date}</time></small>
         {featured ? <h2><Link href={href} prefetch={false}>{story.title}</Link></h2> : <h3 style={{ fontSize: "clamp(24px, 2.4vw, 38px)", lineHeight: 1.12, letterSpacing: "-0.035em", margin: "14px 0" }}><Link href={href} prefetch={false}>{story.title}</Link></h3>}
         <p>{story.dek}</p>
-        <Link className="readLink" href={href} prefetch={false} aria-label={`Read the full story: ${story.title}`}>Read the full story →</Link>
+        <Link className="readLink" href={href} prefetch={false} aria-label={story.category==="DT TOUR"?`Đọc bài: ${story.title}`:`Read the full story: ${story.title}`}>{story.category==="DT TOUR"?"Đọc bài viết →":"Read the full story →"}</Link>
       </div>
     </article>
   );
