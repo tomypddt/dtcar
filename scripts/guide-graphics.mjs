@@ -74,7 +74,8 @@ export async function createGuideGraphics(guides, media, directory) {
     .resize({ width: 152 }).png().toBuffer();
 
   for (const guide of guides) {
-    if (media[guide.slug]) continue;
+    const existing = media[guide.slug];
+    if (existing && existing.src !== `/images/gallery/guide-covers/${guide.slug}.webp`) continue;
     const cover = join(directory, guide.slug + ".webp");
     await (await artwork(guide, logo))
       .webp({ quality: 86 })
