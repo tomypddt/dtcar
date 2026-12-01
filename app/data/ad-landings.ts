@@ -48,7 +48,7 @@ export const adLandings: AdLanding[] = [
     slug: "sell-your-car", campaign: "dtcar_sell_your_car", lang: "en",
     label: "Sell your car to DT Car", area: "Metro Manila · Vehicle appraisal",
     title: "Sell your used car to DT Car in Metro Manila",
-    summary: "Send your car details and photos to DT Car We Buy Cars for an appraisal. Selling before a move or still paying off a loan? Ask about a viewing and settlement coordination.",
+    summary: "Selling a used car in Metro Manila? Send DT Car your vehicle details and photos for an appraisal. Ask about a viewing and next steps if you have a loan.",
     imageAlt: "Lisa in an original DT Car We Buy Cars campaign creative",
     imageNote: "Ảnh Lisa từ bài đăng của DT Car We Buy Cars.",
     messenger: "61596445001029", action: "Send my car for appraisal",

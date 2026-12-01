@@ -10,3 +10,31 @@
 /business/ads/tu-van-bang-lai/ /guides/nguoi-viet-da-co-bang-lai-muon-hoi-thu-tuc-o-philippines-bat-dau-tu-dau/ 301
 /vi/tu-van-bang-lai-philippines /guides/nguoi-viet-da-co-bang-lai-muon-hoi-thu-tuc-o-philippines-bat-dau-tu-dau/ 301
 /vi/tu-van-bang-lai-philippines/ /guides/nguoi-viet-da-co-bang-lai-muon-hoi-thu-tuc-o-philippines-bat-dau-tu-dau/ 301
+
+# Legacy Products / Services routes: redirect permanently to their canonical pages.
+/business/ads /products-services/ 301
+/business/ads/ /products-services/ 301
+/business/ads/sell-your-car /products-services/sell-your-car/ 301
+/business/ads/sell-your-car/ /products-services/sell-your-car/ 301
+/business/ads/tour-philippines /products-services/tour-philippines/ 301
+/business/ads/tour-philippines/ /products-services/tour-philippines/ 301
+/business/ads/used-cars /products-services/used-cars/ 301
+/business/ads/used-cars/ /products-services/used-cars/ 301
+/business/ads/vinfast /products-services/vinfast/ 301
+/business/ads/vinfast/ /products-services/vinfast/ 301
+/business/ads/vinfast/limo-green /products-services/vinfast/limo-green/ 301
+/business/ads/vinfast/limo-green/ /products-services/vinfast/limo-green/ 301
+/business/ads/vinfast/mpv-7 /products-services/vinfast/mpv-7/ 301
+/business/ads/vinfast/mpv-7/ /products-services/vinfast/mpv-7/ 301
+/business/ads/vinfast/vf3 /products-services/vinfast/vf3/ 301
+/business/ads/vinfast/vf3/ /products-services/vinfast/vf3/ 301
+/business/ads/vinfast/vf5 /products-services/vinfast/vf5/ 301
+/business/ads/vinfast/vf5/ /products-services/vinfast/vf5/ 301
+/business/ads/vinfast/vf6 /products-services/vinfast/vf6/ 301
+/business/ads/vinfast/vf6/ /products-services/vinfast/vf6/ 301
+/business/ads/vinfast/vf7 /products-services/vinfast/vf7/ 301
+/business/ads/vinfast/vf7/ /products-services/vinfast/vf7/ 301
+/business/ads/vinfast/vf8 /products-services/vinfast/vf8/ 301
+/business/ads/vinfast/vf8/ /products-services/vinfast/vf8/ 301
+/business/ads/vinfast/vf9 /products-services/vinfast/vf9/ 301
+/business/ads/vinfast/vf9/ /products-services/vinfast/vf9/ 301
