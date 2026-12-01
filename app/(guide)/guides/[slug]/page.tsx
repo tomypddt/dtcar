@@ -17,6 +17,10 @@ type Props = { params: Promise<{ slug: string }> };
 export const dynamicParams = false;
 export const generateStaticParams = () => guides.map(({slug}) => ({slug}));
 const getGuide = (slug: string) => guides.find(g => g.slug === slug) ?? notFound();
+const canonicalGuideReferences: Readonly<Record<string, string>> = {
+  "/products-services/hoc-lai-xe/": "/guides/hoc-lai-xe-so-tu-dong-o-manila-khi-chua-tung-cam-lai/",
+  "/products-services/tu-van-bang-lai/": "/guides/nguoi-viet-da-co-bang-lai-muon-hoi-thu-tuc-o-philippines-bat-dau-tu-dau/",
+};
 function closedGuideDescription(g: typeof guides[number]) {
  return g.service.startsWith("green-gsm-") ? (g.lang === "fil-PH" ? "Sarado ang pampublikong intake ng DT Car. " : "DT Car public intake is closed. ") + g.description : g.description;
 }
@@ -81,7 +85,14 @@ export default async function GuidePage({params}: Props) {
  const illustrationCredit = ({vi:"Ảnh minh họa do AI tạo · DT Car", "fil-PH":"Larawang likha ng AI · DT Car", "zh-Hans":"AI 插图 · DT Car", ko:"AI 제작 일러스트 · DT Car"} as Record<string, string>)[g.lang] ?? "AI-generated illustration · DT Car";
  const references = g.references.filter(reference =>
    !closed || !/m\.me|platform\.greengsm|facebook\.com/.test(reference.href)
- );
+ ).flatMap(reference => {
+   const href = reference.href;
+   const localHref = href.startsWith(origin + "/") ? href.slice(origin.length) : href;
+   const canonical = canonicalGuideReferences[localHref];
+   if (!canonical) return [reference];
+   if (canonical === guidePath(g.slug)) return [];
+   return [{ ...reference, href: href.startsWith(origin + "/") ? origin + canonical : canonical }];
+ });
  const photoAtSection = guidePhotosBySection(g);
  const serviceCard = guideServiceBySlug[g.slug];
  const cardCopy = serviceCard && (g.lang === "vi"
