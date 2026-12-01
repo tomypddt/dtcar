@@ -2512,6 +2512,7 @@
   },
   {
     "slug": "limo-green-and-vf-mpv-7-under-subscription",
+    "updated": "2026-12-01",
     "title": "Limo Green and VF MPV 7 under subscription",
     "category": "VinFast Philippines",
     "service": "vinfast-test-drive",
@@ -2528,12 +2529,17 @@
       {
         "heading": "Before you commit",
         "paragraphs": [
-          "Add the applicable recurring fees and your intended ownership period to each quote. A starting-price difference alone cannot give a lifetime cost."
+          "Add the applicable recurring fees and your intended ownership period to each quote. A starting-price difference alone cannot give a lifetime cost.",
+          "VinFast Philippines announced a Christmas promotion through 31 December 2026. It offered eligible first owners of the Limo Green and VF MPV 7 a 20% battery subscription discount for as long as they owned the vehicle. VinFast also advertised an additional free year of battery subscription for the VF MPV 7, subject to eligibility. For a quote during the promotion, ask the dealer to confirm the free period, the fee afterward and the mileage band in writing."
         ]
       }
     ],
     "checklist": [],
     "references": [
+      {
+        "label": "VinFast Philippines Christmas promotion (30 November 2026)",
+        "href": "https://vinfastauto.ph/en/a-gift-for-every-mile-celebrate-christmas-with-exclusive-offers-from-vinfast"
+      },
       {
         "label": "VinFast Philippines · Official price list",
         "href": "https://vinfastauto.ph/en/price-list"

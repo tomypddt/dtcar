@@ -171,6 +171,7 @@ const content: Guide[] = [
   },
   {
     "slug": "vinfast-battery-subscription-comparison",
+    "updated": "2026-12-01",
     "title": "VinFast Battery Subscription or Battery Included?",
     "description": "A practical way to compare upfront price, monthly battery fees, mileage and ownership assumptions for a Philippine VinFast purchase.",
     "category": "OWNERSHIP",
@@ -194,6 +195,7 @@ const content: Guide[] = [
       {
         "heading": "Questions beyond the monthly fee",
         "paragraphs": [
+          "VinFast Philippines says it retains ownership of the high-voltage battery under a subscription. The contract can be renewed every two years, and the program covers replacement below 70% battery state of health, subject to its terms. Use the mileage band and transfer conditions from your written quote when comparing ownership costs.",
           "Clarify responsibility for battery servicing, the conditions for any replacement entitlement and the process when selling or transferring the vehicle. Request the full terms instead of relying on a short advertising line.",
           "Also check what happens when you drive less, pause use or sell earlier than planned. These situations can matter more than a small monthly difference. Keep the written answer with your quotation."
         ]
@@ -214,6 +216,10 @@ const content: Guide[] = [
       "Budget charging separately."
     ],
     "references": [
+      {
+        "label": "VinFast Philippines battery subscription guide (30 November 2026)",
+        "href": "https://vinfastauto.ph/en/vinfast-battery-subscription-everything-you-need-to-know"
+      },
       {
         "label": "VinFast Philippines official price list",
         "href": "https://vinfastauto.ph/en/price-list"
@@ -1186,7 +1192,7 @@ export const guides = content.map(original => {
   const additionalLinks = linksByGuide[original.slug] ?? [];
   const guide = {
     ...original,
-    updated: answers.length || additionalLinks.length ? "2026-11-26" : original.date,
+    updated: original.updated ?? (answers.length || additionalLinks.length ? "2026-11-26" : original.date),
     sections: [...original.sections, ...answers],
     related: [...new Set([...additionalLinks, ...original.related])],
   };
