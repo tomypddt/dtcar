@@ -19,7 +19,11 @@ export const generateStaticParams = () => guides.map(({slug}) => ({slug}));
 const getGuide = (slug: string) => guides.find(g => g.slug === slug) ?? notFound();
 const canonicalGuideReferences: Readonly<Record<string, string>> = {
   "/products-services/hoc-lai-xe/": "/guides/hoc-lai-xe-so-tu-dong-o-manila-khi-chua-tung-cam-lai/",
+  "/vi/hoc-lai-xe-philippines/": "/guides/hoc-lai-xe-so-tu-dong-o-manila-khi-chua-tung-cam-lai/",
+  "/business/ads/hoc-lai-xe/": "/guides/hoc-lai-xe-so-tu-dong-o-manila-khi-chua-tung-cam-lai/",
   "/products-services/tu-van-bang-lai/": "/guides/nguoi-viet-da-co-bang-lai-muon-hoi-thu-tuc-o-philippines-bat-dau-tu-dau/",
+  "/vi/tu-van-bang-lai-philippines/": "/guides/nguoi-viet-da-co-bang-lai-muon-hoi-thu-tuc-o-philippines-bat-dau-tu-dau/",
+  "/business/ads/tu-van-bang-lai/": "/guides/nguoi-viet-da-co-bang-lai-muon-hoi-thu-tuc-o-philippines-bat-dau-tu-dau/",
 };
 function closedGuideDescription(g: typeof guides[number]) {
  return g.service.startsWith("green-gsm-") ? (g.lang === "fil-PH" ? "Sarado ang pampublikong intake ng DT Car. " : "DT Car public intake is closed. ") + g.description : g.description;
@@ -88,7 +92,7 @@ export default async function GuidePage({params}: Props) {
  ).flatMap(reference => {
    const href = reference.href;
    const localHref = href.startsWith(origin + "/") ? href.slice(origin.length) : href;
-   const canonical = canonicalGuideReferences[localHref];
+   const canonical = canonicalGuideReferences[localHref.endsWith('/') ? localHref : localHref + '/'];
    if (!canonical) return [reference];
    if (canonical === guidePath(g.slug)) return [];
    return [{ ...reference, href: href.startsWith(origin + "/") ? origin + canonical : canonical }];
