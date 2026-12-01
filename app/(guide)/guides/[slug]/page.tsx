@@ -1,3 +1,4 @@
+import guideServiceCards from "@/app/data/guide-service-cards.json";
 import { SalesEnquiry } from "@/app/components/SalesEnquiry";
 import { guideAlternates } from "@/app/data/guide-alternates";
 import { guideLabels, guideLocale } from "@/app/data/guide-labels";
@@ -23,6 +24,31 @@ export async function generateMetadata({params}: Props) {
  const g = getGuide((await params).slug);
  return pageMetadata({path: guidePath(g.slug), title: guideSearchTitles[g.slug] ?? g.title + " | DT Car", description:closedGuideDescription(g), languages:guideAlternates(g.slug), image:g.photo, published:g.date, locale:guideLocale(g.lang)});
 }
+type GuideServiceCard = {label:string;href:string;src:string;alt:string;kind:string};
+const guideServiceBySlug = guideServiceCards as Record<string, GuideServiceCard>;
+const viCardText: Record<string,string> = {
+  driving:"DT Car có dịch vụ dạy lái xe và hỗ trợ thủ tục bằng lái tại Philippines.",
+  tour:"Xem các lịch trình và lựa chọn tour từ DT Tour.",
+  transfer:"Tra giá xe theo tuyến, điểm đón và nhu cầu hành lý của đoàn.",
+  "used-buy":"Xem danh sách xe cũ DT Car đã công bố và hỏi lịch xem xe.",
+  "used-sell":"Gửi thông tin xe để DT Car trao đổi về việc định giá.",
+  workshop:"Hỏi DT Car về lịch kiểm tra hay bảo dưỡng VinFast.",
+  contact:"Xem các kênh liên hệ chính thức của DT Car.",
+  vinfast:"Xem các lựa chọn VinFast và hỏi báo giá hoặc lịch lái thử."
+};
+const enCardCopy: Record<string,[string,string]> = {
+  tour:["Explore itineraries and tour options from DT Tour.","See tour options"],
+  transfer:["Check a chauffeured ride estimate for your route and luggage needs.","Check ride estimates"],
+  "used-buy":["Browse DT Car’s published used-car selection and ask about availability.","Browse used cars"],
+  "used-sell":["Share your vehicle details with DT Car to ask about an appraisal.","Request an appraisal"],
+  workshop:["Ask DT Car about a VinFast inspection or service appointment.","Ask about servicing"],
+  contact:["Find DT Car’s official channels and contact the appropriate team.","See contact options"],
+  vinfast:["Explore VinFast options and ask DT Car about a quote or a test drive.","Explore VinFast"]
+};
+const cardTranslations: Record<string,Record<string,[string,string]>> = {
+  "zh-Hans":{"used-buy":["查看 DT Car 已发布的二手车信息，咨询库存。","查看二手车"],"used-sell":["向 DT Car 提供车辆信息并咨询估价。","咨询二手车估价"],vinfast:["了解 VinFast 车型，并向 DT Car 咨询。","查看 VinFast"]},
+  ko:{"used-buy":["DT Car의 중고차 목록을 보고 차량 상태와 재고를 문의하세요.","중고차 보기"],"used-sell":["DT Car에 차량 정보를 보내고 매입 견적을 문의하세요.","차량 견적 문의"],vinfast:["VinFast 모델과 견적을 알아보세요.","차량 보기"],transfer:["이동 경로와 짐에 맞는 차량을 알아보세요.","차량 요금 확인"]}
+};
 export default async function GuidePage({params}: Props) {
  const g=getGuide((await params).slug), service=services.find(s=>s.slug===g.service), url=origin+guidePath(g.slug);
  const landingSlugs: Record<string,string> = {
@@ -57,6 +83,11 @@ export default async function GuidePage({params}: Props) {
    !closed || !/m\.me|platform\.greengsm|facebook\.com/.test(reference.href)
  );
  const photoAtSection = guidePhotosBySection(g);
+ const serviceCard = guideServiceBySlug[g.slug];
+ const cardCopy = serviceCard && (g.lang === "vi"
+   ? [viCardText[serviceCard.kind], serviceCard.label]
+   : cardTranslations[g.lang]?.[serviceCard.kind] ?? enCardCopy[serviceCard.kind]);
+ const cardHeading = ({vi:"Dịch vụ DT Car", "zh-Hans":"DT Car 服务", ko:"DT Car 서비스"} as Record<string,string>)[g.lang] ?? "DT Car services";
  const structuredData = {
    "@graph": [
      {
@@ -113,7 +144,11 @@ export default async function GuidePage({params}: Props) {
  ))}</section>)}
  {g.checklist.length > 0 && <section className="takeaway"><h2>{labels.checklist}</h2><ul>{g.checklist.map(c=><li key={c}>{c}</li>)}</ul></section>}
  {references.length>0&&<section className="sourceList"><h2>{labels.sources}</h2><ul>{references.map(r=><li key={r.href}><a href={r.href}>{r.label}</a></li>)}</ul><p>{labels.checked} · {formattedDate}</p></section>}
- <section><h2>{labels.next}</h2>{!closed && !g.enquiry && actionText && <p>{actionText}</p>}<a className="guideAction" href={closed ? servicePath(g.service) : g.enquiry ? enquiryLink : action.href} data-enquiry-service={g.enquiry ? g.service : undefined}>{closed ? (g.lang === "fil-PH" ? "Tingnan ang kasalukuyang status" : "Check current programme status") : g.enquiry ? salesLabel : action.label} →</a></section>
+ {serviceCard && cardCopy ? <section className="guideServiceCard" aria-label={cardHeading}>
+   <img src={serviceCard.src} alt={g.lang === "vi" ? serviceCard.alt : ""} width={320} height={200} loading="lazy" decoding="async" />
+   <div><h2>{cardHeading}</h2><p>{cardCopy[0]}</p>
+   <a className="guideAction" href={serviceCard.href} data-enquiry-service={serviceCard.kind === "driving" ? g.service : undefined}>{cardCopy[1]} →</a></div>
+ </section> : <section><h2>{labels.next}</h2>{!closed && !g.enquiry && actionText && <p>{actionText}</p>}<a className="guideAction" href={closed ? servicePath(g.service) : g.enquiry ? enquiryLink : action.href} data-enquiry-service={g.enquiry ? g.service : undefined}>{closed ? (g.lang === "fil-PH" ? "Tingnan ang kasalukuyang status" : "Check current programme status") : g.enquiry ? salesLabel : action.label} →</a></section>}
  </div><aside className="guideAside"><h2>{labels.services}</h2><ul>{landing && (!isTravel || g.lang === "vi") && <li><Link href={adPath(landing.slug)} lang={landing.lang}>{landing.label}</Link></li>}{isTravel && g.lang !== "vi" && <li><Link href="/travel/">{labels.travel}</Link></li>}{service&&<li><Link href={servicePath(service.slug)}>{service.name}</Link></li>}<li><Link href="/contact/">{labels.contact}</Link></li>{(isCalculator || g.service.includes("vinfast") || g.service.includes("charging")) && <li><Link href="/tools/ev-cost-calculator/">{labels.calculator}</Link></li>}<li><Link href="/guides/">{labels.guides}</Link></li></ul>{related.length>0&&<div><strong>{labels.related}</strong>{related.map(r=><Link key={r.slug} prefetch={false} href={guidePath(r.slug)}>{r.title}</Link>)}</div>}<div><strong>{labels.about}</strong><p>DT Car · <Link href="/editorial-policy/">{labels.policy}</Link></p></div></aside></div>
  </article></SubPage>
 }

@@ -1,17 +1,21 @@
 {
   "airport-meet-and-greet-manila": {
-    "src": "/images/editorial/airport-meet-and-greet-manila-cover.webp",
-    "alt": "Minh họa tài xế cầm bảng đón khách tại sảnh sân bay, một hành khách kéo vali tiến đến.",
-    "width": 1200,
-    "height": 800,
-    "kind": "illustration"
+    "src": "/images/editorial/guide-photos/dtc-img-00516.webp",
+    "alt": "Xe nhiều chỗ, ảnh minh họa lựa chọn phương tiện.",
+    "width": 1220,
+    "height": 915,
+    "source": "https://www.facebook.com/photo/?fbid=223672184112127",
+    "credit": "DT Car · Facebook",
+    "kind": "photo"
   },
   "manila-transfer-delayed-flight": {
-    "src": "/images/editorial/manila-transfer-delayed-flight-cover.webp",
-    "alt": "Minh họa máy bay chờ ngoài sân đỗ qua cửa kính sân bay đẫm mưa, hành khách đứng cạnh vali.",
-    "width": 1200,
-    "height": 800,
-    "kind": "illustration"
+    "src": "/images/editorial/guide-photos/dtc-img-09444.webp",
+    "alt": "Chi tiết trong ảnh thực tế, dùng để minh họa tình huống trong bài.",
+    "width": 1220,
+    "height": 915,
+    "source": "https://www.facebook.com/photo/?fbid=122183332268080883",
+    "credit": "DT Car · Facebook",
+    "kind": "photo"
   },
   "manila-van-luggage-capacity": {
     "src": "/images/editorial/guide-photos/dtc-img-07015.webp",
@@ -45,28 +49,63 @@
     "alt": "Minh họa khách công tác thu dọn máy tính và hồ sơ trên ghế xe trước tòa nhà văn phòng.",
     "width": 1200,
     "height": 800,
-    "kind": "illustration"
+    "kind": "illustration",
+    "additionalPhotos": [
+      {
+        "src": "/images/editorial/guide-photos/dtc-img-01721.webp",
+        "alt": "Xe nhiều chỗ, ảnh minh họa lựa chọn phương tiện.",
+        "width": 795,
+        "height": 1060,
+        "source": "/editorial-policy/",
+        "credit": "DT Car · Facebook",
+        "sectionHeading": "Lập danh sách từng điểm dừng"
+      }
+    ]
   },
   "private-manila-tour-with-seniors": {
     "src": "/images/editorial/private-manila-tour-with-seniors-cover.webp",
     "alt": "Minh họa khách lớn tuổi dùng gậy bước lên vỉa hè cùng người đồng hành, phía sau là xe chở khách.",
     "width": 1200,
     "height": 800,
-    "kind": "illustration"
+    "kind": "illustration",
+    "additionalPhotos": [
+      {
+        "src": "/images/editorial/guide-photos/dtc-img-09215.webp",
+        "alt": "Chi tiết trong ảnh thực tế, dùng để minh họa tình huống trong bài.",
+        "width": 1220,
+        "height": 915,
+        "source": "https://www.facebook.com/photo/?fbid=122224781954080883",
+        "credit": "DT Car · Facebook",
+        "sectionHeading": "Bắt đầu từ sức và nhịp sinh hoạt của khách"
+      }
+    ]
   },
   "manila-multiple-hotel-pickup": {
     "src": "/images/editorial/manila-multiple-hotel-pickup-cover.webp",
     "alt": "Minh họa các nhóm hành lý tại khu đón có mái che của khách sạn, tài xế hỗ trợ xếp đồ.",
     "width": 1200,
     "height": 800,
-    "kind": "illustration"
+    "kind": "illustration",
+    "additionalPhotos": [
+      {
+        "src": "/images/editorial/guide-photos/dtc-img-08345.webp",
+        "alt": "Chi tiết trong ảnh thực tế, dùng để minh họa tình huống trong bài.",
+        "width": 1220,
+        "height": 915,
+        "source": "https://www.facebook.com/photo/?fbid=122266164716080883",
+        "credit": "DT Car · Facebook",
+        "sectionHeading": "So một xe chung với nhiều chuyến riêng"
+      }
+    ]
   },
   "thue-xe-co-tai-xe-manila": {
-    "src": "/images/editorial/thue-xe-co-tai-xe-manila-cover.webp",
-    "alt": "Khách Việt lên xe riêng tại điểm đón trước khách sạn ở Manila.",
-    "width": 1200,
-    "height": 800,
-    "kind": "illustration"
+    "src": "/images/editorial/guide-photos/dtc-img-01369.webp",
+    "alt": "Xe nhiều chỗ, ảnh minh họa lựa chọn phương tiện.",
+    "width": 1040,
+    "height": 780,
+    "source": "https://www.facebook.com/photo/?fbid=411623931983617",
+    "credit": "DT Car · Facebook",
+    "kind": "photo"
   },
   "used-car-service-records-manila": {
     "src": "/images/editorial/used-car-service-records-manila-cover.webp",
@@ -328,7 +367,18 @@
     "alt": "A fleet technician and driver review dashcam and SIM equipment.",
     "width": 1200,
     "height": 800,
-    "kind": "illustration"
+    "kind": "illustration",
+    "additionalPhotos": [
+      {
+        "src": "/images/editorial/guide-photos/dtc-img-01943.webp",
+        "alt": "Blue suv in foreground with reflection on windshield in a parking lot.",
+        "width": 1220,
+        "height": 915,
+        "source": "/editorial-policy/",
+        "credit": "DT Car · Facebook",
+        "sectionHeading": "Prepare the batch before opening vehicles"
+      }
+    ]
   },
   "fleet-dashcam-night-acceptance": {
     "src": "/images/editorial/fleet-dashcam-night-acceptance-cover.webp",
@@ -483,7 +533,18 @@
     "alt": "Minh họa xếp túi gậy golf và hành lý lên xe đưa đón sân bay.",
     "width": 1200,
     "height": 800,
-    "kind": "illustration"
+    "kind": "illustration",
+    "additionalPhotos": [
+      {
+        "src": "/images/editorial/guide-photos/dtc-img-08049.webp",
+        "alt": "Chi tiết trong ảnh thực tế, dùng để minh họa tình huống trong bài.",
+        "width": 1220,
+        "height": 814,
+        "source": "https://www.facebook.com/photo/?fbid=122274768926080883",
+        "credit": "DT Car · Facebook",
+        "sectionHeading": "Thông tin cần gửi khi đặt xe"
+      }
+    ]
   },
   "lai-thu-vinfast-pasay-tieng-viet": {
     "src": "/images/editorial/lai-thu-vinfast-pasay-tieng-viet.webp",
@@ -526,11 +587,13 @@
     "kind": "photo"
   },
   "dat-xe-dua-don-doan-cong-tac-manila": {
-    "src": "/images/editorial/dat-xe-dua-don-doan-cong-tac-manila-cover.webp",
-    "alt": "Khách công tác mang hành lý ra xe đưa đón tại khách sạn.",
-    "width": 1200,
-    "height": 800,
-    "kind": "illustration"
+    "src": "/images/editorial/guide-photos/dtc-img-07509.webp",
+    "alt": "Chi tiết trong ảnh thực tế, dùng để minh họa tình huống trong bài.",
+    "width": 1220,
+    "height": 915,
+    "source": "/editorial-policy/",
+    "credit": "DT Car · Facebook",
+    "kind": "photo"
   },
   "paano-magpa-appraise-ng-kotse": {
     "src": "/images/editorial/paano-magpa-appraise-ng-kotse.webp",
@@ -619,7 +682,18 @@
     "alt": "Fleet staff checking a fitted camera at the side of a vehicle.",
     "width": 1200,
     "height": 800,
-    "kind": "illustration"
+    "kind": "illustration",
+    "additionalPhotos": [
+      {
+        "src": "/images/editorial/guide-photos/dtc-img-02198.webp",
+        "alt": "Turquoise taxi suv lineup parked near a tall monument under a philippine flag.",
+        "width": 1220,
+        "height": 915,
+        "source": "https://www.facebook.com/photo/?fbid=122098415517059737",
+        "credit": "DT Car · Facebook",
+        "sectionHeading": "Test the handover on the first vehicle"
+      }
+    ]
   },
   "electric-fleet-pilot-route": {
     "src": "/images/editorial/electric-fleet-pilot-route-cover.webp",
@@ -1180,14 +1254,27 @@
     "alt": "Hai nhóm khách mang hành lý đến điểm hẹn ở sân bay Manila.",
     "width": 1200,
     "height": 800,
-    "kind": "illustration"
+    "kind": "illustration",
+    "additionalPhotos": [
+      {
+        "src": "/images/editorial/guide-photos/dtc-img-10123.webp",
+        "alt": "Chi tiết trong ảnh thực tế, dùng để minh họa tình huống trong bài.",
+        "width": 1220,
+        "height": 915,
+        "source": "https://www.facebook.com/photo/?fbid=426597540486256",
+        "credit": "DT Car · Facebook",
+        "sectionHeading": "Tách hành khách và hành lý theo chuyến"
+      }
+    ]
   },
   "thue-xe-manila-doi-khach-san-trong-ngay": {
-    "src": "/images/editorial/thue-xe-manila-doi-khach-san-trong-ngay-cover.webp",
-    "alt": "Xe riêng và xe đẩy hành lý trước sảnh khách sạn.",
-    "width": 1200,
-    "height": 800,
-    "kind": "illustration"
+    "src": "/images/editorial/guide-photos/dtc-img-01193.webp",
+    "alt": "Chi tiết trong ảnh thực tế, dùng để minh họa tình huống trong bài.",
+    "width": 655,
+    "height": 1060,
+    "source": "/editorial-policy/",
+    "credit": "DT Car · Facebook",
+    "kind": "photo"
   },
   "used-toyota-innova-in-manila-can-everyone-fit-with-the-last-row-in-use": {
     "src": "/images/editorial/guide-photos/dtc-img-09154.webp",
@@ -1254,11 +1341,13 @@
     "kind": "illustration"
   },
   "second-hand-cars-in-manila-buying-a-vehicle-formerly-used-by-a-company": {
-    "src": "/images/editorial/second-hand-cars-in-manila-buying-a-vehicle-formerly-used-by-a-company-cover.webp",
-    "alt": "Former company vehicle returning to a parking area, two sets of unbranded keys and plain folder on the bonnet in foreground, office loading bay behind.",
-    "width": 1200,
-    "height": 800,
-    "kind": "illustration"
+    "src": "/images/editorial/guide-photos/dtc-img-02034.webp",
+    "alt": "Black audi sedan with a silver racing stripe on the hood, parked on a street.",
+    "width": 1060,
+    "height": 1060,
+    "source": "/editorial-policy/",
+    "credit": "DT Car · Facebook",
+    "kind": "photo"
   },
   "used-car-with-a-sunroof-in-manila-request-a-weather-seal-inspection": {
     "src": "/images/editorial/facebook-refresh/used-car-with-a-sunroof-in-manila-request-a-weather-seal-inspection-cover.webp",
@@ -1559,11 +1648,13 @@
     "kind": "photo"
   },
   "xe-dua-don-hoi-cho-tai-manila-cho-doan-doanh-nghiep-viet": {
-    "src": "/images/editorial/xe-dua-don-hoi-cho-tai-manila-cho-doan-doanh-nghiep-viet-cover.webp",
-    "alt": "Đoàn công tác mang thẻ hội nghị và hành lý ra xe đưa đón.",
-    "width": 1200,
-    "height": 800,
-    "kind": "illustration"
+    "src": "/images/editorial/guide-photos/dtc-img-00791.webp",
+    "alt": "Xe nhiều chỗ, ảnh minh họa lựa chọn phương tiện.",
+    "width": 795,
+    "height": 1060,
+    "source": "/editorial-policy/",
+    "credit": "DT Car · Facebook",
+    "kind": "photo"
   },
   "du-lich-cebu-cho-nguoi-viet-chon-ngay-di-thanh-pho-hay-ngay-nghi-bien": {
     "src": "/images/dt-tour/2025-26/cebu-6-b9df89b3e1.webp",
@@ -1594,18 +1685,22 @@
     "kind": "photo"
   },
   "dat-xe-rieng-o-manila-cho-khach-mang-xe-day-va-ghe-tre-em": {
-    "src": "/images/editorial/dat-xe-rieng-o-manila-cho-khach-mang-xe-day-va-ghe-tre-em-cover.webp",
-    "alt": "Xe đẩy trẻ em và ghế an toàn cạnh cửa xe đưa đón.",
-    "width": 1200,
-    "height": 800,
-    "kind": "illustration"
+    "src": "/images/editorial/guide-photos/dtc-img-00537.webp",
+    "alt": "Khoang hành khách và cách bố trí ghế.",
+    "width": 1220,
+    "height": 915,
+    "source": "https://www.facebook.com/photo/?fbid=230703193409026",
+    "credit": "DT Car · Facebook",
+    "kind": "photo"
   },
   "dat-xe-manila-cho-doan-viet-di-an-cuoi-roi-ve-hai-khach-san": {
-    "src": "/images/editorial/dat-xe-manila-cho-doan-viet-di-an-cuoi-roi-ve-hai-khach-san-cover.webp",
-    "alt": "Khách dự tiệc cưới đứng chờ xe riêng buổi tối.",
-    "width": 1200,
-    "height": 800,
-    "kind": "illustration"
+    "src": "/images/editorial/guide-photos/dtc-img-01419.webp",
+    "alt": "Xe nhiều chỗ, ảnh minh họa lựa chọn phương tiện.",
+    "width": 1220,
+    "height": 915,
+    "source": "/editorial-policy/",
+    "credit": "DT Car · Facebook",
+    "kind": "photo"
   },
   "tour-manila-cho-khach-viet-lan-dau-o-makati-hay-gan-diem-tham-quan": {
     "src": "/images/editorial/guide-photos/dtc-img-02576.webp",
@@ -1642,18 +1737,22 @@
     }
   },
   "don-khach-viet-o-manila-co-dung-cu-the-thao-qua-kho": {
-    "src": "/images/editorial/don-khach-viet-o-manila-co-dung-cu-the-thao-qua-kho-cover.webp",
-    "alt": "Du khách chuẩn bị đưa túi dụng cụ thể thao dài vào xe.",
-    "width": 1200,
-    "height": 800,
-    "kind": "illustration"
+    "src": "/images/editorial/guide-photos/dtc-img-02889.webp",
+    "alt": "Xe nhiều chỗ, ảnh minh họa lựa chọn phương tiện.",
+    "width": 795,
+    "height": 1060,
+    "source": "/editorial-policy/",
+    "credit": "DT Car · Facebook",
+    "kind": "photo"
   },
   "thue-xe-manila-di-gap-doi-tac-o-cavite-roi-ve-trong-ngay": {
-    "src": "/images/editorial/thue-xe-manila-di-gap-doi-tac-o-cavite-roi-ve-trong-ngay-cover.webp",
-    "alt": "Khách công tác xuống xe tại khu công nghiệp ở Cavite.",
-    "width": 1200,
-    "height": 800,
-    "kind": "illustration"
+    "src": "/images/editorial/guide-photos/dtc-img-01417.webp",
+    "alt": "Xe nhiều chỗ, ảnh minh họa lựa chọn phương tiện.",
+    "width": 795,
+    "height": 1060,
+    "source": "https://www.facebook.com/photo/?fbid=426597403819603",
+    "credit": "DT Car · Facebook",
+    "kind": "photo"
   },
   "hoc-lai-xe-so-tu-dong-o-manila-khi-chua-tung-cam-lai": {
     "src": "/images/editorial/facebook-refresh/hoc-lai-xe-so-tu-dong-o-manila-khi-chua-tung-cam-lai-photo.webp",
@@ -1719,23 +1818,9 @@
     "height": 800,
     "kind": "illustration"
   },
-  "doc-bao-gia-tu-van-bang-lai-o-philippines-khoan-nao-tra-cho-ai": {
-    "src": "/images/editorial/doc-bao-gia-tu-van-bang-lai-o-philippines-khoan-nao-tra-cho-ai-cover.webp",
-    "alt": "Người tư vấn giải thích các khoản trong báo giá cho khách.",
-    "width": 1200,
-    "height": 800,
-    "kind": "illustration"
-  },
   "nguoi-viet-chuyen-noi-o-tai-philippines-khi-dang-hoc-hoac-chuan-bi-ho-so-lai-xe": {
     "src": "/images/editorial/nguoi-viet-chuyen-noi-o-tai-philippines-khi-dang-hoc-hoac-chuan-bi-ho-so-lai-xe-cover.webp",
     "alt": "Học viên xem lại hồ sơ khi thay đổi địa chỉ.",
-    "width": 1200,
-    "height": 800,
-    "kind": "illustration"
-  },
-  "hoi-tu-van-bang-lai-philippines-khi-ten-tren-cac-giay-to-viet-khac-nhau": {
-    "src": "/images/editorial/hoi-tu-van-bang-lai-philippines-khi-ten-tren-cac-giay-to-viet-khac-nhau-cover.webp",
-    "alt": "Hai người đối chiếu thông tin trên các giấy tờ trong buổi tư vấn.",
     "width": 1200,
     "height": 800,
     "kind": "illustration"
@@ -1823,7 +1908,18 @@
     "alt": "Four replacement tyres at a tyre shop, technician comparing tread depth with a small gauge, black rubber lit from the side, no lettering.",
     "width": 1200,
     "height": 800,
-    "kind": "illustration"
+    "kind": "illustration",
+    "additionalPhotos": [
+      {
+        "src": "/images/editorial/guide-photos/dtc-img-12071.webp",
+        "alt": "Close-up of tyre sidewall markings; not a model-specific fitment example.",
+        "width": 720,
+        "height": 959,
+        "source": "https://www.facebook.com/photo/?fbid=122217545306008877",
+        "credit": "DT Car · Facebook",
+        "sectionHeading": "Tyre markings"
+      }
+    ]
   },
   "used-mazda-3-hatchback-or-sedan-for-a-folding-bicycle": {
     "src": "/images/editorial/guide-photos/dtc-img-14152.webp",
@@ -1956,11 +2052,13 @@
     "kind": "photo"
   },
   "selling-a-car-with-a-lost-service-booklet-in-manila": {
-    "src": "/images/editorial/selling-a-car-with-a-lost-service-booklet-in-manila-cover.webp",
-    "alt": "An empty glove compartment document sleeve beside a plain maintenance folder and a car key on a desk, angled daylight, no printed pages.",
-    "width": 1200,
-    "height": 800,
-    "kind": "illustration"
+    "src": "/images/editorial/guide-photos/dtc-img-00731.webp",
+    "alt": "White suv parked in front of a yellow building with plants on balcony.",
+    "width": 1220,
+    "height": 915,
+    "source": "/editorial-policy/",
+    "credit": "DT Car · Facebook",
+    "kind": "photo"
   },
   "selling-a-car-fitted-with-a-removable-roof-box": {
     "src": "/images/editorial/guide-photos/dtc-img-02162.webp",
@@ -2043,11 +2141,13 @@
     }
   },
   "selling-your-car-after-the-windscreen-was-replaced": {
-    "src": "/images/editorial/selling-your-car-after-the-windscreen-was-replaced-cover.webp",
-    "alt": "A vehicle owner and adviser inspect a replacement windscreen.",
-    "width": 1200,
-    "height": 800,
-    "kind": "illustration"
+    "src": "/images/editorial/guide-photos/dtc-img-00529.webp",
+    "alt": "White compact suv parked on street, side view.",
+    "width": 1220,
+    "height": 915,
+    "source": "https://www.facebook.com/photo/?fbid=230401383439207",
+    "credit": "DT Car · Facebook",
+    "kind": "photo"
   },
   "appraising-a-car-with-a-recently-repaired-air-conditioner": {
     "src": "/images/editorial/guide-photos/dtc-img-14818.webp",
@@ -2079,11 +2179,13 @@
     ]
   },
   "selling-an-inherited-vehicle-requesting-a-preliminary-appraisal": {
-    "src": "/images/editorial/selling-an-inherited-vehicle-requesting-a-preliminary-appraisal-cover.webp",
-    "alt": "A small stack of closed manila folders and two older car keys on a quiet dining table, a family member considering the papers in warm window light.",
-    "width": 1200,
-    "height": 800,
-    "kind": "illustration"
+    "src": "/images/editorial/guide-photos/dtc-img-00542.webp",
+    "alt": "White suv parked in an indoor garage, side view.",
+    "width": 1220,
+    "height": 915,
+    "source": "https://www.facebook.com/photo/?fbid=231581003321245",
+    "credit": "DT Car · Facebook",
+    "kind": "photo"
   },
   "selling-a-car-with-different-paint-shades-on-two-doors": {
     "src": "/images/editorial/selling-a-car-with-different-paint-shades-on-two-doors-cover.webp",
@@ -2121,11 +2223,13 @@
     "kind": "photo"
   },
   "selling-a-car-with-an-approaching-major-service": {
-    "src": "/images/editorial/selling-a-car-with-an-approaching-major-service-cover.webp",
-    "alt": "An oil filter and service parts wait on a mechanic's workbench.",
-    "width": 1200,
-    "height": 800,
-    "kind": "illustration"
+    "src": "/images/editorial/guide-photos/dtc-img-00684.webp",
+    "alt": "White toyota sedan parked on a city street.",
+    "width": 1220,
+    "height": 915,
+    "source": "https://www.facebook.com/photo/?fbid=260921310387214",
+    "credit": "DT Car · Facebook",
+    "kind": "photo"
   },
   "selling-an-suv-while-keeping-your-personalised-accessories": {
     "src": "/images/editorial/selling-an-suv-while-keeping-your-personalised-accessories-cover.webp",
@@ -2259,14 +2363,36 @@
     "alt": "Khách kéo vali từ điểm đón vào sảnh khách sạn sau nửa đêm.",
     "width": 1200,
     "height": 800,
-    "kind": "illustration"
+    "kind": "illustration",
+    "additionalPhotos": [
+      {
+        "src": "/images/editorial/guide-photos/dtc-img-10342.webp",
+        "alt": "Chi tiết trong ảnh thực tế, dùng để minh họa tình huống trong bài.",
+        "width": 1220,
+        "height": 549,
+        "source": "https://www.facebook.com/photo/?fbid=386817531130924",
+        "credit": "DT Car · Facebook",
+        "sectionHeading": "Tình huống khi đặt lịch"
+      }
+    ]
   },
   "xe-rieng-tu-manila-den-clark-cho-nhom-viet-co-chuyen-bay": {
     "src": "/images/editorial/xe-rieng-tu-manila-den-clark-cho-nhom-viet-co-chuyen-bay-cover.webp",
     "alt": "Góc nhìn từ xe riêng trên đường cao tốc đi về phía Clark.",
     "width": 1200,
     "height": 800,
-    "kind": "illustration"
+    "kind": "illustration",
+    "additionalPhotos": [
+      {
+        "src": "/images/editorial/guide-photos/dtc-img-08726.webp",
+        "alt": "Chi tiết trong ảnh thực tế, dùng để minh họa tình huống trong bài.",
+        "width": 1220,
+        "height": 915,
+        "source": "https://www.facebook.com/photo/?fbid=122247965450080883",
+        "credit": "DT Car · Facebook",
+        "sectionHeading": "Giờ phải tới"
+      }
+    ]
   },
   "dat-xe-don-nguoi-nha-o-clark-roi-ve-metro-manila": {
     "src": "/images/editorial/dat-xe-don-nguoi-nha-o-clark-roi-ve-metro-manila-cover.webp",
@@ -2340,11 +2466,13 @@
     "kind": "photo"
   },
   "di-bao-tang-o-manila-voi-tre-em-dat-lich-xe-rieng-the-nao": {
-    "src": "/images/editorial/di-bao-tang-o-manila-voi-tre-em-dat-lich-xe-rieng-the-nao-cover.webp",
-    "alt": "Phụ huynh và trẻ em xem tác phẩm trong phòng trưng bày.",
-    "width": 1200,
-    "height": 800,
-    "kind": "illustration"
+    "src": "/images/editorial/guide-photos/dtc-img-06872.webp",
+    "alt": "Chi tiết trong ảnh thực tế, dùng để minh họa tình huống trong bài.",
+    "width": 795,
+    "height": 1060,
+    "source": "/editorial-policy/",
+    "credit": "DT Car · Facebook",
+    "kind": "photo"
   },
   "tour-manila-cho-khach-viet-can-an-chay": {
     "src": "/images/editorial/tour-manila-cho-khach-viet-can-an-chay-cover.webp",
@@ -2361,32 +2489,49 @@
     "kind": "illustration"
   },
   "thue-xe-rieng-cho-nhom-viet-di-khao-sat-nha-o-metro-manila": {
-    "src": "/images/editorial/thue-xe-rieng-cho-nhom-viet-di-khao-sat-nha-o-metro-manila-cover.webp",
-    "alt": "Khách đi xe riêng đến xem một khu nhà ở Metro Manila.",
-    "width": 1200,
-    "height": 800,
-    "kind": "illustration"
+    "src": "/images/editorial/guide-photos/dtc-img-01089.webp",
+    "alt": "Xe nhiều chỗ, ảnh minh họa lựa chọn phương tiện.",
+    "width": 795,
+    "height": 1060,
+    "source": "/editorial-policy/",
+    "credit": "DT Car · Facebook",
+    "kind": "photo"
   },
   "xe-rieng-cho-phu-huynh-viet-di-tham-truong-tai-manila": {
-    "src": "/images/editorial/xe-rieng-cho-phu-huynh-viet-di-tham-truong-tai-manila-cover.webp",
-    "alt": "Phụ huynh mang hồ sơ đến cổng trường trong chuyến đi thăm trường.",
-    "width": 1200,
-    "height": 800,
-    "kind": "illustration"
+    "src": "/images/editorial/guide-photos/dtc-img-06877.webp",
+    "alt": "Chi tiết trong ảnh thực tế, dùng để minh họa tình huống trong bài.",
+    "width": 1220,
+    "height": 915,
+    "source": "https://www.facebook.com/photo/?fbid=122212936988080883",
+    "credit": "DT Car · Facebook",
+    "kind": "photo"
   },
   "don-doan-viet-o-ben-cang-manila-cho-chuyen-tham-quan-ngan": {
-    "src": "/images/editorial/don-doan-viet-o-ben-cang-manila-cho-chuyen-tham-quan-ngan-cover.webp",
-    "alt": "Du khách mang vali từ bến tàu đến khu xe đón của cảng.",
-    "width": 1200,
-    "height": 800,
-    "kind": "illustration"
+    "src": "/images/editorial/guide-photos/dtc-img-00790.webp",
+    "alt": "Xe nhiều chỗ, ảnh minh họa lựa chọn phương tiện.",
+    "width": 1220,
+    "height": 915,
+    "source": "https://www.facebook.com/photo/?fbid=290956290717049",
+    "credit": "DT Car · Facebook",
+    "kind": "photo"
   },
   "di-cebu-roi-noi-chuyen-sang-bohol-nen-dat-xe-tung-chang-the-nao": {
     "src": "/images/editorial/di-cebu-roi-noi-chuyen-sang-bohol-nen-dat-xe-tung-chang-the-nao-cover.webp",
     "alt": "Hành khách đợi tại cầu lên phà trong hành trình giữa các đảo.",
     "width": 1200,
     "height": 800,
-    "kind": "illustration"
+    "kind": "illustration",
+    "additionalPhotos": [
+      {
+        "src": "/images/editorial/guide-photos/dtc-img-02458.webp",
+        "alt": "Chi tiết trong ảnh thực tế, dùng để minh họa tình huống trong bài.",
+        "width": 1220,
+        "height": 915,
+        "source": "https://www.facebook.com/photo/?fbid=122141709614780615",
+        "credit": "DT Car · Facebook",
+        "sectionHeading": "Cảng khởi hành"
+      }
+    ]
   },
   "tour-bohol-cho-cap-doi-viet-chi-co-mot-ngay-ranh": {
     "src": "/images/editorial/guide-photos/dtc-img-02540.webp",
@@ -2406,11 +2551,13 @@
     }
   },
   "dat-xe-o-philippines-cho-doan-viet-can-hai-xe-di-cung": {
-    "src": "/images/editorial/dat-xe-o-philippines-cho-doan-viet-can-hai-xe-di-cung-cover.webp",
-    "alt": "Hai xe đưa đón chờ đoàn tại sảnh có mái che.",
-    "width": 1200,
-    "height": 800,
-    "kind": "illustration"
+    "src": "/images/editorial/guide-photos/dtc-img-01218.webp",
+    "alt": "Xe nhiều chỗ, ảnh minh họa lựa chọn phương tiện.",
+    "width": 854,
+    "height": 641,
+    "source": "https://www.facebook.com/photo/?fbid=380721631740514",
+    "credit": "DT Car · Facebook",
+    "kind": "photo"
   },
   "thue-xe-nguyen-ngay-o-manila-hay-tinh-theo-tung-luot-cho-lich-mua-sam": {
     "src": "/images/editorial/thue-xe-nguyen-ngay-o-manila-hay-tinh-theo-tung-luot-cho-lich-mua-sam-cover.webp",
@@ -2443,11 +2590,13 @@
     "kind": "photo"
   },
   "thue-xe-cho-nhom-viet-mang-dung-cu-quay-phim-o-manila": {
-    "src": "/images/editorial/thue-xe-cho-nhom-viet-mang-dung-cu-quay-phim-o-manila-cover.webp",
-    "alt": "Đoàn quay phim xếp chân máy và thùng thiết bị lên xe.",
-    "width": 1200,
-    "height": 800,
-    "kind": "illustration"
+    "src": "/images/editorial/guide-photos/dtc-img-00512.webp",
+    "alt": "Xe nhiều chỗ, ảnh minh họa lựa chọn phương tiện.",
+    "width": 1220,
+    "height": 915,
+    "source": "https://www.facebook.com/photo/?fbid=223672167445462",
+    "credit": "DT Car · Facebook",
+    "kind": "photo"
   },
   "tour-philippines-cho-nhom-ban-viet-muon-tach-mot-ngay-tu-do": {
     "src": "/images/editorial/tour-philippines-cho-nhom-ban-viet-muon-tach-mot-ngay-tu-do-cover.webp",
@@ -2462,7 +2611,18 @@
     "alt": "Du khách kéo vali từ phố nhỏ đến điểm xe có thể dừng.",
     "width": 1200,
     "height": 800,
-    "kind": "illustration"
+    "kind": "illustration",
+    "additionalPhotos": [
+      {
+        "src": "/images/editorial/guide-photos/dtc-img-08323.webp",
+        "alt": "Chi tiết trong ảnh thực tế, dùng để minh họa tình huống trong bài.",
+        "width": 795,
+        "height": 1060,
+        "source": "/editorial-policy/",
+        "credit": "DT Car · Facebook",
+        "sectionHeading": "Chỗ dừng hợp lệ"
+      }
+    ]
   },
   "hoc-lai-so-san-o-manila-khi-da-quen-xe-tu-dong": {
     "src": "/images/editorial/hoc-lai-so-san-o-manila-khi-da-quen-xe-tu-dong-cover.webp",
@@ -2483,7 +2643,18 @@
     "alt": "Học viên so sánh các buổi học cuối tuần với người hướng dẫn.",
     "width": 1200,
     "height": 800,
-    "kind": "illustration"
+    "kind": "illustration",
+    "additionalPhotos": [
+      {
+        "src": "/images/editorial/guide-photos/dtc-img-09292.webp",
+        "alt": "Chi tiết trong ảnh thực tế, dùng để minh họa tình huống trong bài.",
+        "width": 662,
+        "height": 717,
+        "source": "/editorial-policy/",
+        "credit": "DT Car · Facebook",
+        "sectionHeading": "Phút thực hành"
+      }
+    ]
   },
   "dat-buoi-hoc-lai-thu-truoc-khi-mua-goi-o-philippines": {
     "src": "/images/editorial/facebook-refresh/dat-buoi-hoc-lai-thu-truoc-khi-mua-goi-o-philippines-photo.webp",
@@ -2513,11 +2684,13 @@
     "kind": "photo"
   },
   "tim-lop-lai-xe-thuc-hanh-gan-cho-lam-thay-vi-gan-nha-o-manila": {
-    "src": "/images/editorial/tim-lop-lai-xe-thuc-hanh-gan-cho-lam-thay-vi-gan-nha-o-manila-cover.webp",
-    "alt": "Học viên xem vị trí tập lái trên điện thoại sau giờ làm.",
-    "width": 1200,
-    "height": 800,
-    "kind": "illustration"
+    "src": "/images/editorial/guide-photos/dtc-img-01629.webp",
+    "alt": "Góc nhìn trong khoang lái, dùng để minh họa phần thực hành.",
+    "width": 825,
+    "height": 640,
+    "source": "/editorial-policy/",
+    "credit": "DT Car · Facebook",
+    "kind": "photo"
   },
   "hoc-lai-o-philippines-de-tu-dua-con-di-hoc-len-muc-tieu-cho-giao-vien": {
     "src": "/images/editorial/guide-photos/dtc-img-01917.webp",
@@ -2533,18 +2706,22 @@
     "alt": "Học viên trao đổi với giáo viên về cách theo dõi tiến độ.",
     "width": 1200,
     "height": 800,
-    "kind": "illustration"
+    "kind": "illustration",
+    "additionalPhotos": [
+      {
+        "src": "/images/editorial/guide-photos/dtc-img-02021.webp",
+        "alt": "Góc nhìn trong khoang lái, dùng để minh họa phần thực hành.",
+        "width": 1060,
+        "height": 1060,
+        "source": "https://www.facebook.com/photo/?fbid=850210321458307",
+        "credit": "DT Car · Facebook",
+        "sectionHeading": "Nhật ký buổi học"
+      }
+    ]
   },
   "hoc-lai-xe-tai-philippines-khi-chi-ranh-trong-mot-dot-nghi-ngan": {
     "src": "/images/editorial/hoc-lai-xe-tai-philippines-khi-chi-ranh-trong-mot-dot-nghi-ngan-cover.webp",
     "alt": "Học viên ghi lại thời gian có thể sắp xếp các buổi học lái.",
-    "width": 1200,
-    "height": 800,
-    "kind": "illustration"
-  },
-  "nguoi-viet-hoi-bang-lai-philippines-lan-dau-phan-biet-truong-tu-van-va-lto": {
-    "src": "/images/editorial/nguoi-viet-hoi-bang-lai-philippines-lan-dau-phan-biet-truong-tu-van-va-lto-cover.webp",
-    "alt": "Người tư vấn giải thích quy trình cho khách hỏi bằng lái lần đầu.",
     "width": 1200,
     "height": 800,
     "kind": "illustration"
@@ -2559,27 +2736,6 @@
   "muon-tu-van-bang-lai-tai-philippines-nhung-ho-chieu-sap-doi": {
     "src": "/images/editorial/muon-tu-van-bang-lai-tai-philippines-nhung-ho-chieu-sap-doi-cover.webp",
     "alt": "Người đi tư vấn kiểm tra lại lịch và giấy tờ trước khi đổi hộ chiếu.",
-    "width": 1200,
-    "height": 800,
-    "kind": "illustration"
-  },
-  "nguoi-viet-co-bang-lai-het-han-muon-hoi-huong-xu-ly-tai-philippines": {
-    "src": "/images/editorial/nguoi-viet-co-bang-lai-het-han-muon-hoi-huong-xu-ly-tai-philippines-cover.webp",
-    "alt": "Người lái mang giấy tờ đến trao đổi về bằng đã hết hạn.",
-    "width": 1200,
-    "height": 800,
-    "kind": "illustration"
-  },
-  "hoi-ho-so-lai-xe-o-philippines-khi-da-doi-ho-sau-ket-hon": {
-    "src": "/images/editorial/hoi-ho-so-lai-xe-o-philippines-khi-da-doi-ho-sau-ket-hon-cover.webp",
-    "alt": "Khách đối chiếu giấy tờ với người tư vấn sau khi đổi họ.",
-    "width": 1200,
-    "height": 800,
-    "kind": "illustration"
-  },
-  "nguoi-viet-muon-hoi-hang-bang-phu-hop-voi-loai-xe-tai-philippines": {
-    "src": "/images/editorial/nguoi-viet-muon-hoi-hang-bang-phu-hop-voi-loai-xe-tai-philippines-cover.webp",
-    "alt": "Người tư vấn và khách xem hình các loại phương tiện.",
     "width": 1200,
     "height": 800,
     "kind": "illustration"
@@ -2601,13 +2757,6 @@
   "da-hoc-ly-thuyet-o-mot-truong-tai-philippines-hoi-buoc-thuc-hanh-o-dau": {
     "src": "/images/editorial/da-hoc-ly-thuyet-o-mot-truong-tai-philippines-hoi-buoc-thuc-hanh-o-dau-cover.webp",
     "alt": "Học viên trao đổi về việc chuyển từ học lý thuyết sang thực hành.",
-    "width": 1200,
-    "height": 800,
-    "kind": "illustration"
-  },
-  "hoi-tu-van-bang-lai-khi-sap-ve-viet-nam-mot-thoi-gian": {
-    "src": "/images/editorial/hoi-tu-van-bang-lai-khi-sap-ve-viet-nam-mot-thoi-gian-cover.webp",
-    "alt": "Người đi tư vấn xem lịch và chuẩn bị giấy tờ trước chuyến về Việt Nam.",
     "width": 1200,
     "height": 800,
     "kind": "illustration"
@@ -2792,20 +2941,22 @@
     "credit": "DT Car · vehicle archive"
   },
   "a-monthly-limo-green-budget-for-irregular-mileage": {
-    "src": "/images/ads/vinfast/limo-green-dash.webp",
-    "alt": "Limo Green dashboard and driver display used to monitor a route.",
-    "width": 960,
-    "height": 576,
-    "kind": "photo",
-    "credit": "VinFast Philippines · product imagery"
+    "src": "/images/editorial/guide-photos/dtc-img-01975.webp",
+    "alt": "Limo Green photographed from the front at a display.",
+    "width": 806,
+    "height": 1060,
+    "source": "https://www.facebook.com/photo/?fbid=767199226426084",
+    "credit": "DT Car · Facebook",
+    "kind": "photo"
   },
   "vf-mpv-7-quote-with-a-bank-loan": {
-    "src": "/images/ads/vinfast/mpv-7-front.webp",
-    "alt": "Front three-quarter view of the VinFast VF MPV 7.",
-    "width": 1200,
-    "height": 720,
-    "kind": "photo",
-    "credit": "VinFast Philippines · product imagery"
+    "src": "/images/editorial/guide-photos/dtc-img-08047.webp",
+    "alt": "VinFast VF MPV 7 exterior.",
+    "width": 1220,
+    "height": 915,
+    "source": "https://www.facebook.com/photo/?fbid=122274769256080883",
+    "credit": "DT Car · Facebook",
+    "kind": "photo"
   },
   "booking-a-limo-green-demonstration-in-metro-manila": {
     "src": "/images/ads/vinfast/limo-green-lisa-coast.webp",
@@ -2852,12 +3003,13 @@
     "credit": "VinFast Philippines · product imagery"
   },
   "vf-7-eco-versus-plus-for-an-intercity-routine": {
-    "src": "/images/ads/vinfast/vf7-front.webp",
-    "alt": "Red VinFast VF 7 in a rear three-quarter view.",
-    "width": 1200,
-    "height": 720,
-    "kind": "photo",
-    "credit": "VinFast Philippines · product imagery"
+    "src": "/images/editorial/guide-photos/dtc-img-06638.webp",
+    "alt": "VinFast VF 7 shown from the rear; trim is not confirmed by the photo.",
+    "width": 1220,
+    "height": 813,
+    "source": "https://www.facebook.com/photo/?fbid=122132236977059737",
+    "credit": "DT Car · Facebook",
+    "kind": "photo"
   },
   "vf-8-buyers-comparing-launch-and-current-prices": {
     "src": "/images/ads/vinfast/vf8-road.webp",
@@ -2904,12 +3056,13 @@
     ]
   },
   "limo-green-range-figures-for-a-loaded-passenger-route": {
-    "src": "/images/ads/vinfast/limo-green-road.webp",
-    "alt": "White Limo Green in motion, shown in VinFast product imagery.",
-    "width": 1200,
-    "height": 720,
-    "kind": "photo",
-    "credit": "VinFast Philippines · product imagery"
+    "src": "/images/editorial/guide-photos/dtc-img-06599.webp",
+    "alt": "VinFast Limo Green exterior; no range or load data is implied.",
+    "width": 1220,
+    "height": 813,
+    "source": "/editorial-policy/",
+    "credit": "DT Car · Facebook",
+    "kind": "photo"
   },
   "vinfast-vf-mpv-7-for-two-households-sharing-one-car": {
     "src": "/images/ads/vinfast/mpv-7-family.webp",
@@ -3715,15 +3868,7 @@
     "alt": "Ảnh minh họa bàn chuẩn bị câu hỏi tư vấn và sắp xếp hồ sơ.",
     "width": 764,
     "height": 508,
-    "kind": "illustration",
-    "inlinePhoto": {
-      "src": "/images/editorial/market-expansion/hen-tu-van-bang-lai-philippines-khi-chi-ranh-ngay-nghi-detail.webp",
-      "alt": "Ảnh minh họa người nộp hồ sơ trao đổi về lịch hẹn với tư vấn viên.",
-      "width": 764,
-      "height": 508,
-      "source": "/editorial-policy/",
-      "credit": "Ảnh minh họa tạo bằng AI · DT Car"
-    }
+    "kind": "illustration"
   },
   "limo-green-demo-pickup-bay-passenger-turnaround": {
     "src": "/images/editorial/market-expansion/limo-green-demo-pickup-bay-passenger-turnaround-cover.webp",
@@ -4304,11 +4449,13 @@
     }
   },
   "sell-car-manila-document-service-invoices-before-appraisal": {
-    "src": "/images/editorial/market-expansion/sell-car-manila-document-service-invoices-before-appraisal-cover.webp",
-    "alt": "Illustration of keys beside a workshop-record folder prepared for a vehicle appraisal.",
-    "width": 764,
-    "height": 508,
-    "kind": "illustration",
+    "src": "/images/editorial/guide-photos/dtc-img-01321.webp",
+    "alt": "Black four door sedan parked on a wet road with greenery behind.",
+    "width": 1220,
+    "height": 915,
+    "source": "https://www.facebook.com/photo/?fbid=393794893766521",
+    "credit": "DT Car · Facebook",
+    "kind": "photo",
     "inlinePhoto": {
       "src": "/images/editorial/market-expansion/sell-car-manila-document-service-invoices-before-appraisal-detail.webp",
       "alt": "Illustration of an appraisal discussion about a vehicle’s written records.",
@@ -7491,6 +7638,1725 @@
         "source": "https://www.facebook.com/photo/?fbid=122220180308008877",
         "credit": "DT Car · Facebook",
         "sectionHeading": "Thông tin cần gửi khi hỏi"
+      }
+    ]
+  },
+  "a-toyota-vios-previously-used-for-ride-hailing": {
+    "src": "/images/editorial/guide-photos/dtc-img-00430.webp",
+    "alt": "Exterior of a Toyota Vios; this photograph does not document its previous use.",
+    "width": 1220,
+    "height": 915,
+    "source": "/editorial-policy/",
+    "credit": "DT Car · Facebook",
+    "kind": "photo"
+  },
+  "a-used-toyota-rush-for-a-family-with-a-stroller": {
+    "kind": "graphic",
+    "src": "/images/gallery/guide-covers/a-used-toyota-rush-for-a-family-with-a-stroller.webp",
+    "alt": "Bring the folded stroller and load it with the third row in use. The showroom test with every seat folded answers a different question.",
+    "width": 1200,
+    "height": 800,
+    "additionalPhotos": [
+      {
+        "src": "/images/editorial/guide-photos/dtc-img-11887.webp",
+        "alt": "Cargo space with rear seats stowed, not a Toyota Rush specification.",
+        "width": 1220,
+        "height": 915,
+        "source": "https://www.facebook.com/photo/?fbid=122225103332008877",
+        "credit": "DT Car · Facebook",
+        "sectionHeading": "Applying this to your decision"
+      }
+    ]
+  },
+  "buying-a-manila-car-from-davao": {
+    "kind": "graphic",
+    "src": "/images/gallery/guide-covers/buying-a-manila-car-from-davao.webp",
+    "alt": "Before booking a flight, request a dated walk-around showing the exact car starting, the odometer and the registration details with personal data covered.",
+    "width": 1200,
+    "height": 800,
+    "additionalPhotos": [
+      {
+        "src": "/images/editorial/guide-photos/dtc-img-02139.webp",
+        "alt": "Silver suv parked on a paved road with trees and buildings in the background.",
+        "width": 1220,
+        "height": 915,
+        "source": "https://www.facebook.com/photo/?fbid=122281605950080883",
+        "credit": "DT Car · Facebook",
+        "sectionHeading": "How can I check a Manila used car before travelling to inspect it?"
+      }
+    ]
+  },
+  "buying-a-second-hand-car-with-a-repaired-windscreen": {
+    "src": "/images/editorial/guide-photos/dtc-img-01819.webp",
+    "alt": "White and black range rover suv parked on street with colorful mural background.",
+    "width": 1220,
+    "height": 814,
+    "source": "/editorial-policy/",
+    "credit": "DT Car · Facebook",
+    "kind": "photo"
+  },
+  "buying-a-used-car-in-manila-when-a-sibling-will-inspect-it-for-you": {
+    "src": "/images/editorial/guide-photos/dtc-img-00905.webp",
+    "alt": "Black suv parked on a road beside a grassy park.",
+    "width": 1220,
+    "height": 915,
+    "source": "https://www.facebook.com/photo/?fbid=319697587842919",
+    "credit": "DT Car · Facebook",
+    "kind": "photo"
+  },
+  "buying-a-used-vehicle-from-a-company-in-manila": {
+    "src": "/images/editorial/guide-photos/dtc-img-02055.webp",
+    "alt": "White peugeot suv parked on a city street beside trees.",
+    "width": 795,
+    "height": 1060,
+    "source": "/editorial-policy/",
+    "credit": "DT Car · Facebook",
+    "kind": "photo"
+  },
+  "trade-in-when-replacement-car-is-delayed": {
+    "kind": "graphic",
+    "src": "/images/gallery/guide-covers/trade-in-when-replacement-car-is-delayed.webp",
+    "alt": "Ask for three dates in writing: when the offer expires, when you release the old car and when the replacement is available for collection. A reservation date alone does not tell you when you can stop using your current car.",
+    "width": 1200,
+    "height": 800,
+    "additionalPhotos": [
+      {
+        "src": "/images/editorial/guide-photos/dtc-img-00858.webp",
+        "alt": "Red compact suv parked on dirt lot with construction behind.",
+        "width": 1220,
+        "height": 915,
+        "source": "https://www.facebook.com/photo/?fbid=301742072971804",
+        "credit": "DT Car · Facebook",
+        "sectionHeading": "Keep the offer valid for the car you will deliver"
+      }
+    ]
+  },
+  "car-valuation-when-online-listings-are-months-old": {
+    "src": "/images/editorial/guide-photos/dtc-img-02316.webp",
+    "alt": "White lexus suv parked on a city street near a blue building.",
+    "width": 1060,
+    "height": 1060,
+    "source": "/editorial-policy/",
+    "credit": "DT Car · Facebook",
+    "kind": "photo"
+  },
+  "comparing-cash-offers-for-a-car-in-manila": {
+    "src": "/images/editorial/guide-photos/dtc-img-00507.webp",
+    "alt": "White cars parked in a nighttime parking lot with a city skyline in the background.",
+    "width": 795,
+    "height": 1060,
+    "source": "/editorial-policy/",
+    "credit": "DT Car · Facebook",
+    "kind": "photo"
+  },
+  "comparing-two-used-diesel-suvs-with-different-tyre-sizes": {
+    "kind": "graphic",
+    "src": "/images/gallery/guide-covers/comparing-two-used-diesel-suvs-with-different-tyre-sizes.webp",
+    "alt": "Read the tyre markings on all four wheels and compare them with the model's specified sizes. Photograph any mismatched pair.",
+    "width": 1200,
+    "height": 800,
+    "additionalPhotos": [
+      {
+        "src": "/images/editorial/guide-photos/dtc-img-08192.webp",
+        "alt": "Close view of a wheel and tyre, shown for illustration.",
+        "width": 720,
+        "height": 960,
+        "source": "https://www.facebook.com/photo/?fbid=122254054868080883",
+        "credit": "DT Car · Facebook",
+        "sectionHeading": "Applying this to your decision"
+      }
+    ]
+  },
+  "deed-of-sale-and-transfer-of-ownership-for-a-philippine-used-car": {
+    "src": "/images/editorial/guide-photos/dtc-img-02315.webp",
+    "alt": "Silver lexus suv parked on a street near a gated building.",
+    "width": 1060,
+    "height": 1060,
+    "source": "/editorial-policy/",
+    "credit": "DT Car · Facebook",
+    "kind": "photo"
+  },
+  "how-to-compare-a-dealer-offer-with-an-online-asking-price": {
+    "src": "/images/editorial/guide-photos/dtc-img-00817.webp",
+    "alt": "Modern blue suv parked in an indoor garage with bright rear lights.",
+    "width": 1220,
+    "height": 915,
+    "source": "/editorial-policy/",
+    "credit": "DT Car · Facebook",
+    "kind": "photo"
+  },
+  "protecting-personal-details-in-a-car-appraisal-enquiry": {
+    "src": "/images/editorial/guide-photos/dtc-img-02312.webp",
+    "alt": "White suv with black tinted windows on a road, side view.",
+    "width": 1060,
+    "height": 1060,
+    "source": "https://www.facebook.com/photo/?fbid=122132593161059737",
+    "credit": "DT Car · Facebook",
+    "kind": "photo"
+  },
+  "quezon-city-used-car-viewings-on-the-same-day": {
+    "src": "/images/editorial/guide-photos/dtc-img-01387.webp",
+    "alt": "Black hyundai suv parked on a street near a park.",
+    "width": 795,
+    "height": 1060,
+    "source": "/editorial-policy/",
+    "credit": "DT Car · Facebook",
+    "kind": "photo"
+  },
+  "selling-a-car-previously-used-near-the-coast": {
+    "src": "/images/editorial/guide-photos/dtc-img-02022.webp",
+    "alt": "Silver lexus suv parked on a philippine street with dt car watermark.",
+    "width": 1060,
+    "height": 1060,
+    "source": "/editorial-policy/",
+    "credit": "DT Car · Facebook",
+    "kind": "photo"
+  },
+  "selling-a-car-while-its-replacement-is-being-repaired": {
+    "src": "/images/editorial/guide-photos/dtc-img-00695.webp",
+    "alt": "White suv parked on a street with trees and clear blue sky.",
+    "width": 1220,
+    "height": 915,
+    "source": "https://www.facebook.com/photo/?fbid=263798350099510",
+    "credit": "DT Car · Facebook",
+    "kind": "photo"
+  },
+  "selling-a-car-while-keeping-the-dashcam-recordings": {
+    "src": "/images/editorial/guide-photos/dtc-img-02240.webp",
+    "alt": "Modern white car displayed in a showroom, front view.",
+    "width": 1060,
+    "height": 1060,
+    "source": "https://www.facebook.com/photo/?fbid=122133416019059737",
+    "credit": "DT Car · Facebook",
+    "kind": "photo"
+  },
+  "selling-a-car-whose-finance-was-settled-recently": {
+    "src": "/images/editorial/guide-photos/dtc-img-02234.webp",
+    "alt": "Front view of a dark gray suv with doors open at a car showroom.",
+    "width": 1060,
+    "height": 1060,
+    "source": "https://www.facebook.com/photo/?fbid=122132447523059737",
+    "credit": "DT Car · Facebook",
+    "kind": "photo"
+  },
+  "selling-a-car-with-a-company-gps-device": {
+    "src": "/images/editorial/guide-photos/dtc-img-02222.webp",
+    "alt": "Black suv with sleek front grille parked on a street.",
+    "width": 1060,
+    "height": 1060,
+    "source": "https://www.facebook.com/photo/?fbid=122131663299059737",
+    "credit": "DT Car · Facebook",
+    "kind": "photo"
+  },
+  "sell-financed-car-appraisal-manila": {
+    "src": "/images/editorial/guide-photos/dtc-img-02221.webp",
+    "alt": "Black suv with futuristic rear design parked on street.",
+    "width": 1060,
+    "height": 1060,
+    "source": "https://www.facebook.com/photo/?fbid=122131663293059737",
+    "credit": "DT Car · Facebook",
+    "kind": "photo"
+  },
+  "compact-car-service-budget-appraisal-field-guide": {
+    "src": "/images/editorial/guide-photos/dtc-img-01281.webp",
+    "alt": "Orange compact suv parked on a paved area with greenery and buildings in background.",
+    "width": 1220,
+    "height": 915,
+    "source": "https://www.facebook.com/photo/?fbid=389101584235852",
+    "credit": "DT Car · Facebook",
+    "kind": "photo"
+  },
+  "compact-car-inspection-at-workbook-field-guide": {
+    "src": "/images/editorial/guide-photos/dtc-img-00947.webp",
+    "alt": "White suv parked on a residential street in front of a row of houses.",
+    "width": 1220,
+    "height": 915,
+    "source": "https://www.facebook.com/photo/?fbid=336084966204181",
+    "credit": "DT Car · Facebook",
+    "kind": "photo"
+  },
+  "compact-car-seller-authority-check-field-guide": {
+    "src": "/images/editorial/guide-photos/dtc-img-01316.webp",
+    "alt": "Black audi sedan parked on a wet street near tall buildings.",
+    "width": 795,
+    "height": 1060,
+    "source": "/editorial-policy/",
+    "credit": "DT Car · Facebook",
+    "kind": "photo"
+  },
+  "compact-car-factory-configuration-field-guide": {
+    "src": "/images/editorial/guide-photos/dtc-img-02174.webp",
+    "alt": "Black bmw sedan parked on street in front of colorful gate.",
+    "width": 1060,
+    "height": 1060,
+    "source": "https://www.facebook.com/photo/?fbid=122282342972080883",
+    "credit": "DT Car · Facebook",
+    "kind": "photo"
+  },
+  "fleet-car-service-budget-appraisal-field-guide": {
+    "src": "/images/editorial/guide-photos/dtc-img-02169.webp",
+    "alt": "Silver lexus suv parked on a city street with subtitle text at bottom.",
+    "width": 1060,
+    "height": 1060,
+    "source": "/editorial-policy/",
+    "credit": "DT Car · Facebook",
+    "kind": "photo"
+  },
+  "fleet-car-dealer-offer-validity-field-guide": {
+    "src": "/images/editorial/guide-photos/dtc-img-02164.webp",
+    "alt": "White luxury sedan parked outdoors at night with modern lighting.",
+    "width": 1060,
+    "height": 1060,
+    "source": "https://www.facebook.com/photo/?fbid=122280144500080883",
+    "credit": "DT Car · Facebook",
+    "kind": "photo"
+  },
+  "fleet-car-inspection-at-workbook-field-guide": {
+    "src": "/images/editorial/guide-photos/dtc-img-00917.webp",
+    "alt": "Black suv parked on a city street with modern buildings in the background.",
+    "width": 1220,
+    "height": 915,
+    "source": "https://www.facebook.com/photo/?fbid=321689680977043",
+    "credit": "DT Car · Facebook",
+    "kind": "photo"
+  },
+  "fleet-car-cleared-finance-records-field-guide": {
+    "src": "/images/editorial/guide-photos/dtc-img-02150.webp",
+    "alt": "Red compact suv parked on street with chrome front emblem.",
+    "width": 1060,
+    "height": 1060,
+    "source": "https://www.facebook.com/photo/?fbid=122282631872080883",
+    "credit": "DT Car · Facebook",
+    "kind": "photo"
+  },
+  "fleet-car-seller-authority-check-field-guide": {
+    "src": "/images/editorial/guide-photos/dtc-img-02149.webp",
+    "alt": "Red compact suv parked along a street with green park behind.",
+    "width": 1060,
+    "height": 1060,
+    "source": "https://www.facebook.com/photo/?fbid=122282631842080883",
+    "credit": "DT Car · Facebook",
+    "kind": "photo"
+  },
+  "fleet-car-damaged-trim-field-guide": {
+    "kind": "graphic",
+    "src": "/images/gallery/guide-covers/fleet-car-damaged-trim-field-guide.webp",
+    "alt": "Send a wide photo showing the location and a closer daylight photo showing the condition.",
+    "width": 1200,
+    "height": 800,
+    "additionalPhotos": [
+      {
+        "src": "/images/editorial/guide-photos/dtc-img-06935.webp",
+        "alt": "Exterior view showing an area of scuffed trim.",
+        "width": 1220,
+        "height": 915,
+        "source": "/editorial-policy/",
+        "credit": "DT Car · Facebook",
+        "sectionHeading": "What to check in this situation"
+      }
+    ]
+  },
+  "fleet-car-owner-photos-prep-field-guide": {
+    "src": "/images/editorial/guide-photos/dtc-img-02143.webp",
+    "alt": "Black suv on showroom floor with glossy finish.",
+    "width": 1060,
+    "height": 1060,
+    "source": "https://www.facebook.com/photo/?fbid=122282026046080883",
+    "credit": "DT Car · Facebook",
+    "kind": "photo"
+  },
+  "family-sedan-service-budget-appraisal-field-guide": {
+    "kind": "graphic",
+    "src": "/images/gallery/guide-covers/family-sedan-service-budget-appraisal-field-guide.webp",
+    "alt": "Tell the appraiser what maintenance is due and include a dated estimate if you already have one.",
+    "width": 1200,
+    "height": 800,
+    "additionalPhotos": [
+      {
+        "src": "/images/editorial/guide-photos/dtc-img-07925.webp",
+        "alt": "Vehicle in a workshop bay.",
+        "width": 795,
+        "height": 1060,
+        "source": "/editorial-policy/",
+        "credit": "DT Car · Facebook",
+        "sectionHeading": "What to check in this situation"
+      }
+    ]
+  },
+  "selling-a-philippine-car-with-a-pending-duplicate-key": {
+    "src": "/images/editorial/guide-photos/dtc-img-01267.webp",
+    "alt": "White toyota suv parked in the middle of a street facing the camera.",
+    "width": 795,
+    "height": 1060,
+    "source": "/editorial-policy/",
+    "credit": "DT Car · Facebook",
+    "kind": "photo"
+  },
+  "seven-seater-pickup-payment-sequence-field-guide": {
+    "src": "/images/editorial/guide-photos/dtc-img-00805.webp",
+    "alt": "Back seat of a dark car interior with fabric seats.",
+    "width": 795,
+    "height": 1060,
+    "source": "https://www.facebook.com/photo/?fbid=294029590409719",
+    "credit": "DT Car · Facebook",
+    "kind": "photo"
+  },
+  "seven-seater-service-budget-appraisal-field-guide": {
+    "src": "/images/editorial/guide-photos/dtc-img-01707.webp",
+    "alt": "Back seat of a car with black leather upholstery and visible seat belts.",
+    "width": 795,
+    "height": 1060,
+    "source": "https://www.facebook.com/photo/?fbid=558943763918299",
+    "credit": "DT Car · Facebook",
+    "kind": "photo"
+  },
+  "seven-seater-dealer-offer-validity-field-guide": {
+    "src": "/images/editorial/guide-photos/dtc-img-00702.webp",
+    "alt": "Interior rear seating of a car with black leather seats.",
+    "width": 795,
+    "height": 1060,
+    "source": "https://www.facebook.com/photo/?fbid=263798373432841",
+    "credit": "DT Car · Facebook",
+    "kind": "photo"
+  },
+  "seven-seater-cleared-finance-records-field-guide": {
+    "src": "/images/editorial/guide-photos/dtc-img-01371.webp",
+    "alt": "Beige leather car interior with two captain seats and center console.",
+    "width": 1040,
+    "height": 780,
+    "source": "https://www.facebook.com/photo/?fbid=411623938650283",
+    "credit": "DT Car · Facebook",
+    "kind": "photo"
+  },
+  "seven-seater-removed-accessories-field-guide": {
+    "src": "/images/editorial/guide-photos/dtc-img-00568.webp",
+    "alt": "Interior of a black leather car rear seat area.",
+    "width": 795,
+    "height": 1060,
+    "source": "https://www.facebook.com/photo/?fbid=234629436349735",
+    "credit": "DT Car · Facebook",
+    "kind": "photo"
+  },
+  "seven-seater-seller-authority-check-field-guide": {
+    "src": "/images/editorial/guide-photos/dtc-img-01724.webp",
+    "alt": "White minivan parked on a city street in front of a gated building.",
+    "width": 1220,
+    "height": 915,
+    "source": "https://www.facebook.com/photo/?fbid=562727733539902",
+    "credit": "DT Car · Facebook",
+    "kind": "photo"
+  },
+  "seven-seater-actual-mileage-evidence-field-guide": {
+    "src": "/images/editorial/guide-photos/dtc-img-00705.webp",
+    "alt": "Clean black leather car interior with rear seats folded and headrests.",
+    "width": 795,
+    "height": 1060,
+    "source": "https://www.facebook.com/photo/?fbid=264981666647845",
+    "credit": "DT Car · Facebook",
+    "kind": "photo"
+  },
+  "selling-a-used-car-after-settling-the-last-instalment": {
+    "src": "/images/editorial/guide-photos/dtc-img-01282.webp",
+    "alt": "Orange compact suv parked on a street in front of a residential building.",
+    "width": 1220,
+    "height": 915,
+    "source": "https://www.facebook.com/photo/?fbid=389101587569185",
+    "credit": "DT Car · Facebook",
+    "kind": "photo"
+  },
+  "hybrid-inspection-at-workbook-field-guide": {
+    "kind": "graphic",
+    "src": "/images/gallery/guide-covers/hybrid-inspection-at-workbook-field-guide.webp",
+    "alt": "Agree a spot with safe access and enough light for a walk-around, and check whether the inspector can access the vehicle at the scheduled time.",
+    "width": 1200,
+    "height": 800,
+    "additionalPhotos": [
+      {
+        "src": "/images/editorial/guide-photos/dtc-img-00638.webp",
+        "alt": "Red car in a workshop standing between two blue lifts.",
+        "width": 795,
+        "height": 1060,
+        "source": "/editorial-policy/",
+        "credit": "DT Car · Facebook",
+        "sectionHeading": "What to check in this situation"
+      }
+    ]
+  },
+  "hybrid-sidewall-condition-field-guide": {
+    "kind": "graphic",
+    "src": "/images/gallery/guide-covers/hybrid-sidewall-condition-field-guide.webp",
+    "alt": "Photograph what you can reach safely and disclose any known damage or repeated pressure loss.",
+    "width": 1200,
+    "height": 800,
+    "additionalPhotos": [
+      {
+        "src": "/images/editorial/guide-photos/dtc-img-01757.webp",
+        "alt": "Ford wheel hub with blue logo at center.",
+        "width": 1220,
+        "height": 813,
+        "source": "https://www.facebook.com/photo/?fbid=570054419473900",
+        "credit": "DT Car · Facebook",
+        "sectionHeading": "What to check in this situation"
+      }
+    ]
+  },
+  "pickup-sidewall-condition-field-guide": {
+    "kind": "graphic",
+    "src": "/images/gallery/guide-covers/pickup-sidewall-condition-field-guide.webp",
+    "alt": "Photograph what you can reach safely and disclose any known damage or repeated pressure loss.",
+    "width": 1200,
+    "height": 800,
+    "additionalPhotos": [
+      {
+        "src": "/images/editorial/guide-photos/dtc-img-08365.webp",
+        "alt": "Close view of a wheel and tyre, illustrating an inspection angle.",
+        "width": 795,
+        "height": 1060,
+        "source": "https://www.facebook.com/photo/?fbid=122263794380080883",
+        "credit": "DT Car · Facebook",
+        "sectionHeading": "What to check in this situation"
+      }
+    ]
+  },
+  "selling-a-vehicle-with-a-recent-insurance-claim": {
+    "src": "/images/editorial/guide-photos/dtc-img-02048.webp",
+    "alt": "Black toyota suv parked on street with philippines license plate.",
+    "width": 1060,
+    "height": 1060,
+    "source": "/editorial-policy/",
+    "credit": "DT Car · Facebook",
+    "kind": "photo"
+  },
+  "selling-your-car-in-pasay-around-a-departure-flight": {
+    "src": "/images/editorial/guide-photos/dtc-img-01376.webp",
+    "alt": "Exterior view of a car, shown for illustration.",
+    "width": 795,
+    "height": 1060,
+    "source": "/editorial-policy/",
+    "credit": "DT Car · Facebook",
+    "kind": "photo"
+  },
+  "setting-an-expiry-date-on-a-used-car-offer": {
+    "src": "/images/editorial/guide-photos/dtc-img-01075.webp",
+    "alt": "White mazda suv rear in a parking showroom.",
+    "width": 795,
+    "height": 1060,
+    "source": "/editorial-policy/",
+    "credit": "DT Car · Facebook",
+    "kind": "photo"
+  },
+  "shortlisting-a-used-car-in-makati-from-an-office": {
+    "kind": "graphic",
+    "src": "/images/gallery/guide-covers/shortlisting-a-used-car-in-makati-from-an-office.webp",
+    "alt": "Request the exact viewing location and confirmation the vehicle can leave its parking slot for inspection. Building access can consume a short lunch break.",
+    "width": 1200,
+    "height": 800,
+    "additionalPhotos": [
+      {
+        "src": "/images/editorial/guide-photos/dtc-img-01063.webp",
+        "alt": "Red suv parked on a road beside a green park.",
+        "width": 1220,
+        "height": 915,
+        "source": "https://www.facebook.com/photo/?fbid=352898151189529",
+        "credit": "DT Car · Facebook",
+        "sectionHeading": "What should I ask before viewing a used car in Manila?"
+      }
+    ]
+  },
+  "trade-in-or-sell-first-when-your-replacement-is-delayed": {
+    "src": "/images/editorial/guide-photos/dtc-img-01031.webp",
+    "alt": "White suv parked on a street in front of a covered structure.",
+    "width": 1220,
+    "height": 915,
+    "source": "https://www.facebook.com/photo/?fbid=346189665193711",
+    "credit": "DT Car · Facebook",
+    "kind": "photo"
+  },
+  "two-owners-comparing-direct-sale-and-a-replacement-purchase": {
+    "kind": "graphic",
+    "src": "/images/gallery/guide-covers/two-owners-comparing-direct-sale-and-a-replacement-purchase.webp",
+    "alt": "Give the old vehicle and replacement their own price lines. A discount on the replacement can mask a lower valuation of the trade-in.",
+    "width": 1200,
+    "height": 800,
+    "additionalPhotos": [
+      {
+        "src": "/images/editorial/guide-photos/dtc-img-00678.webp",
+        "alt": "Red sedan parked on a gravel lot with urban buildings in the background.",
+        "width": 1220,
+        "height": 915,
+        "source": "/editorial-policy/",
+        "credit": "DT Car · Facebook",
+        "sectionHeading": "How do I compare the total cash difference in two trade-in offers?"
+      }
+    ]
+  },
+  "used-car-in-pasay-viewed-after-work": {
+    "kind": "graphic",
+    "src": "/images/gallery/guide-covers/used-car-in-pasay-viewed-after-work.webp",
+    "alt": "Ask whether the viewing area is well lit and whether the owner can leave the car cold for the inspection.",
+    "width": 1200,
+    "height": 800,
+    "additionalPhotos": [
+      {
+        "src": "/images/editorial/guide-photos/dtc-img-02113.webp",
+        "alt": "Blue compact suv parked near a tunnel with rear view.",
+        "width": 1220,
+        "height": 915,
+        "source": "https://www.facebook.com/photo/?fbid=122274769490080883",
+        "credit": "DT Car · Facebook",
+        "sectionHeading": "How do I arrange a vehicle viewing in Pasay?"
+      }
+    ]
+  },
+  "used-cars-with-a-private-seller-and-no-second-key": {
+    "kind": "graphic",
+    "src": "/images/gallery/guide-covers/used-cars-with-a-private-seller-and-no-second-key.webp",
+    "alt": "Ask the inspector to identify the type of key, confirm the one supplied starts the car and price a replacement from the correct provider.",
+    "width": 1200,
+    "height": 800,
+    "additionalPhotos": [
+      {
+        "src": "/images/editorial/guide-photos/dtc-img-09274.webp",
+        "alt": "A car key in hand, shown for illustration.",
+        "width": 1220,
+        "height": 813,
+        "source": "https://www.facebook.com/photo/?fbid=122226450518080883",
+        "credit": "DT Car · Facebook",
+        "sectionHeading": "Applying this to your decision"
+      }
+    ]
+  },
+  "small-suv-parking-aid-display-field-guide": {
+    "kind": "graphic",
+    "src": "/images/gallery/guide-covers/small-suv-parking-aid-display-field-guide.webp",
+    "alt": "Ask the seller to demonstrate which cameras or sensors work on the exact used car, and test visibility directly.",
+    "width": 1200,
+    "height": 800,
+    "additionalPhotos": [
+      {
+        "src": "/images/editorial/guide-photos/dtc-img-00540.webp",
+        "alt": "White geely car seen from the rear in an underground parking garage.",
+        "width": 795,
+        "height": 1060,
+        "source": "https://www.facebook.com/photo/?fbid=231580996654579",
+        "credit": "DT Car · Facebook",
+        "sectionHeading": "A worked example for your shortlist"
+      }
+    ]
+  },
+  "compact-hatch-estimate-first-year-running-field-guide": {
+    "kind": "graphic",
+    "src": "/images/gallery/guide-covers/compact-hatch-estimate-first-year-running-field-guide.webp",
+    "alt": "Compare acquisition and immediate ownership costs for the actual cars. Use written prices or clearly mark unknowns.",
+    "width": 1200,
+    "height": 800,
+    "additionalPhotos": [
+      {
+        "src": "/images/editorial/guide-photos/dtc-img-01197.webp",
+        "alt": "Silver mitsubishi xpander parked in a dim automotive workshop bay.",
+        "width": 795,
+        "height": 1060,
+        "source": "/editorial-policy/",
+        "credit": "DT Car · Facebook",
+        "sectionHeading": "What to check in this situation"
+      }
+    ]
+  },
+  "hybrid-driving-seat-fit-field-guide": {
+    "kind": "graphic",
+    "src": "/images/gallery/guide-covers/hybrid-driving-seat-fit-field-guide.webp",
+    "alt": "Compare the actual seat travel, steering reach and visibility from your regular driving position before judging comfort.",
+    "width": 1200,
+    "height": 800,
+    "additionalPhotos": [
+      {
+        "src": "/images/editorial/guide-photos/dtc-img-00908.webp",
+        "alt": "Interior view of a car dashboard from the driver's seat.",
+        "width": 1220,
+        "height": 915,
+        "source": "https://www.facebook.com/photo/?fbid=319697601176251",
+        "credit": "DT Car · Facebook",
+        "sectionHeading": "A worked example for your shortlist"
+      }
+    ]
+  },
+  "hybrid-parking-aid-display-field-guide": {
+    "kind": "graphic",
+    "src": "/images/gallery/guide-covers/hybrid-parking-aid-display-field-guide.webp",
+    "alt": "Ask the seller to demonstrate which cameras or sensors work on the exact used car, and test visibility directly.",
+    "width": 1200,
+    "height": 800,
+    "additionalPhotos": [
+      {
+        "src": "/images/editorial/guide-photos/dtc-img-12216.webp",
+        "alt": "Screen showing a parking camera view; no vehicle type is implied.",
+        "width": 1220,
+        "height": 915,
+        "source": "https://www.facebook.com/photo/?fbid=122149029644008877",
+        "credit": "DT Car · Facebook",
+        "sectionHeading": "What to check in this situation"
+      }
+    ]
+  },
+  "pickup-parking-aid-display-field-guide": {
+    "kind": "graphic",
+    "src": "/images/gallery/guide-covers/pickup-parking-aid-display-field-guide.webp",
+    "alt": "Ask the seller to demonstrate which cameras or sensors work on the exact used car, and test visibility directly.",
+    "width": 1200,
+    "height": 800,
+    "additionalPhotos": [
+      {
+        "src": "/images/editorial/guide-photos/dtc-img-12093.webp",
+        "alt": "Reverse-camera view and guidance lines, shown for illustration.",
+        "width": 795,
+        "height": 1060,
+        "source": "https://www.facebook.com/photo/?fbid=122217734048008877",
+        "credit": "DT Car · Facebook",
+        "sectionHeading": "What to check in this situation"
+      }
+    ]
+  },
+  "family-sedan-parking-aid-display-field-guide": {
+    "kind": "graphic",
+    "src": "/images/gallery/guide-covers/family-sedan-parking-aid-display-field-guide.webp",
+    "alt": "Ask the seller to demonstrate which cameras or sensors work on the exact used car, and test visibility directly.",
+    "width": 1200,
+    "height": 800,
+    "additionalPhotos": [
+      {
+        "src": "/images/editorial/guide-photos/dtc-img-11852.webp",
+        "alt": "Instrument display showing the Parking Assist menu.",
+        "width": 1220,
+        "height": 918,
+        "source": "https://www.facebook.com/photo/?fbid=122225614040008877",
+        "credit": "DT Car · Facebook",
+        "sectionHeading": "What to check in this situation"
+      }
+    ]
+  },
+  "seven-seater-ownership-document-review-field-guide": {
+    "src": "/images/editorial/guide-photos/dtc-img-00538.webp",
+    "alt": "Tan leather car interior with rear seat entertainment screens.",
+    "width": 795,
+    "height": 1060,
+    "source": "https://www.facebook.com/photo/?fbid=230703246742354",
+    "credit": "DT Car · Facebook",
+    "kind": "photo"
+  },
+  "seven-seater-insurance-and-key-inventory-field-guide": {
+    "src": "/images/editorial/guide-photos/dtc-img-00535.webp",
+    "alt": "Interior of a tan leather suv with captain seats and rear entertainment screen.",
+    "width": 795,
+    "height": 1060,
+    "source": "https://www.facebook.com/photo/?fbid=230702913409054",
+    "credit": "DT Car · Facebook",
+    "kind": "photo"
+  },
+  "seven-seater-parking-aid-display-field-guide": {
+    "kind": "graphic",
+    "src": "/images/gallery/guide-covers/seven-seater-parking-aid-display-field-guide.webp",
+    "alt": "Ask the seller to demonstrate which cameras or sensors work on the exact used car, and test visibility directly.",
+    "width": 1200,
+    "height": 800,
+    "additionalPhotos": [
+      {
+        "src": "/images/editorial/guide-photos/dtc-img-00586.webp",
+        "alt": "Inside a car with a sunroof, view from rear seats toward dashboard.",
+        "width": 1220,
+        "height": 915,
+        "source": "https://www.facebook.com/photo/?fbid=243231438822868",
+        "credit": "DT Car · Facebook",
+        "sectionHeading": "A worked example for your shortlist"
+      }
+    ]
+  },
+  "seven-seater-estimate-first-year-running-field-guide": {
+    "src": "/images/editorial/guide-photos/dtc-img-00459.webp",
+    "alt": "Interior of a luxury suv with quilted leather seats and rear seat entertainment screens.",
+    "width": 795,
+    "height": 1060,
+    "source": "https://www.facebook.com/photo/?fbid=216255874853758",
+    "credit": "DT Car · Facebook",
+    "kind": "photo"
+  },
+  "used-vehicle-finance-adverts-and-the-cash-comparison": {
+    "src": "/images/editorial/guide-photos/dtc-img-01068.webp",
+    "alt": "Exterior view of a car, shown for illustration.",
+    "width": 795,
+    "height": 1060,
+    "source": "/editorial-policy/",
+    "credit": "DT Car · Facebook",
+    "kind": "photo"
+  },
+  "used-car-listings-that-describe-a-vehicle-as-fresh": {
+    "src": "/images/editorial/guide-photos/dtc-img-02038.webp",
+    "alt": "White peugeot suv parked on a street with trees in background.",
+    "width": 1060,
+    "height": 1060,
+    "source": "/editorial-policy/",
+    "credit": "DT Car · Facebook",
+    "kind": "photo"
+  },
+  "viewing-a-used-car-after-a-price-reduction": {
+    "src": "/images/editorial/guide-photos/dtc-img-02036.webp",
+    "alt": "White peugeot suv parked on a city street.",
+    "width": 1060,
+    "height": 1060,
+    "source": "/editorial-policy/",
+    "credit": "DT Car · Facebook",
+    "kind": "photo"
+  },
+  "what-php700-000-buys-in-a-used-car-comparison": {
+    "src": "/images/editorial/guide-photos/dtc-img-02035.webp",
+    "alt": "Black audi sedan parked on street with reflection on hood.",
+    "width": 1060,
+    "height": 1060,
+    "source": "/editorial-policy/",
+    "credit": "DT Car · Facebook",
+    "kind": "photo"
+  },
+  "dat-lich-tap-lai-trong-bai-do-condo-tai-manila": {
+    "kind": "graphic",
+    "src": "/images/gallery/guide-covers/dat-lich-tap-lai-trong-bai-do-condo-tai-manila.webp",
+    "alt": "Xin quy định của ban quản lý về xe tập và người hướng dẫn trước khi hẹn. Gửi sơ đồ lối vào và mô tả vấn đề bạn thường gặp.",
+    "width": 1200,
+    "height": 800,
+    "additionalPhotos": [
+      {
+        "src": "/images/editorial/guide-photos/dtc-img-00818.webp",
+        "alt": "Chi tiết trong ảnh thực tế, dùng để minh họa tình huống trong bài.",
+        "width": 1220,
+        "height": 915,
+        "source": "/editorial-policy/",
+        "credit": "DT Car · Facebook",
+        "sectionHeading": "Tình huống thực tế"
+      }
+    ]
+  },
+  "doi-gio-hoc-lai-vi-lich-lam-viec-thay-doi": {
+    "src": "/images/editorial/guide-photos/dtc-img-00725.webp",
+    "alt": "Góc nhìn trong khoang lái, dùng để minh họa phần thực hành.",
+    "width": 1220,
+    "height": 915,
+    "source": "https://www.facebook.com/photo/?fbid=268674039611941",
+    "credit": "DT Car · Facebook",
+    "kind": "photo"
+  },
+  "hoc-cuoi-tuan-low-speed-lesson-field-guide": {
+    "kind": "graphic",
+    "src": "/images/gallery/guide-covers/hoc-cuoi-tuan-low-speed-lesson-field-guide.webp",
+    "alt": "Nói với giáo viên việc gì đang khó nhất ở tốc độ thấp và chọn địa điểm tập được phép.",
+    "width": 1200,
+    "height": 800,
+    "additionalPhotos": [
+      {
+        "src": "/images/editorial/guide-photos/dtc-img-09008.webp",
+        "alt": "Chi tiết trong ảnh thực tế, dùng để minh họa tình huống trong bài.",
+        "width": 707,
+        "height": 1060,
+        "source": "https://www.facebook.com/photo/?fbid=122228036642080883",
+        "credit": "DT Car · Facebook",
+        "sectionHeading": "Tình huống thực tế cần chuẩn bị"
+      }
+    ]
+  },
+  "hoc-cuoi-tuan-wet-weather-readiness-field-guide": {
+    "kind": "graphic",
+    "src": "/images/gallery/guide-covers/hoc-cuoi-tuan-wet-weather-readiness-field-guide.webp",
+    "alt": "Hỏi trường buổi học sẽ đổi thế nào nếu mưa hoặc địa điểm dự kiến không còn phù hợp.",
+    "width": 1200,
+    "height": 800,
+    "additionalPhotos": [
+      {
+        "src": "/images/editorial/guide-photos/dtc-img-06874.webp",
+        "alt": "Chi tiết trong ảnh thực tế, dùng để minh họa tình huống trong bài.",
+        "width": 795,
+        "height": 1060,
+        "source": "/editorial-policy/",
+        "credit": "DT Car · Facebook",
+        "sectionHeading": "Tình huống thực tế cần chuẩn bị"
+      }
+    ]
+  },
+  "hoc-cuoi-tuan-lesson-progress-field-guide": {
+    "kind": "graphic",
+    "src": "/images/gallery/guide-covers/hoc-cuoi-tuan-lesson-progress-field-guide.webp",
+    "alt": "Chọn một việc có thể lặp lại và đề nghị giáo viên nói rõ khi nào việc đó được xem là ổn.",
+    "width": 1200,
+    "height": 800,
+    "additionalPhotos": [
+      {
+        "src": "/images/editorial/guide-photos/dtc-img-09373.webp",
+        "alt": "Chi tiết trong ảnh thực tế, dùng để minh họa tình huống trong bài.",
+        "width": 666,
+        "height": 775,
+        "source": "https://www.facebook.com/photo/?fbid=122218238750080883",
+        "credit": "DT Car · Facebook",
+        "sectionHeading": "Tình huống thực tế cần chuẩn bị"
+      }
+    ]
+  },
+  "sau-gio-lam-low-speed-lesson-field-guide": {
+    "src": "/images/editorial/guide-photos/dtc-img-00528.webp",
+    "alt": "Góc nhìn trong khoang lái, dùng để minh họa phần thực hành.",
+    "width": 1220,
+    "height": 915,
+    "source": "https://www.facebook.com/photo/?fbid=230401380105874",
+    "credit": "DT Car · Facebook",
+    "kind": "photo"
+  },
+  "sau-gio-lam-lesson-progress-field-guide": {
+    "kind": "graphic",
+    "src": "/images/gallery/guide-covers/sau-gio-lam-lesson-progress-field-guide.webp",
+    "alt": "Chọn một việc có thể lặp lại và đề nghị giáo viên nói rõ khi nào việc đó được xem là ổn.",
+    "width": 1200,
+    "height": 800,
+    "additionalPhotos": [
+      {
+        "src": "/images/editorial/guide-photos/dtc-img-09278.webp",
+        "alt": "Chi tiết trong ảnh thực tế, dùng để minh họa tình huống trong bài.",
+        "width": 795,
+        "height": 1060,
+        "source": "/editorial-policy/",
+        "credit": "DT Car · Facebook",
+        "sectionHeading": "Tình huống thực tế cần chuẩn bị"
+      }
+    ]
+  },
+  "sau-gio-lam-instructor-feedback-field-guide": {
+    "src": "/images/editorial/guide-photos/dtc-img-02301.webp",
+    "alt": "Góc nhìn trong khoang lái, dùng để minh họa phần thực hành.",
+    "width": 1220,
+    "height": 915,
+    "source": "https://www.facebook.com/photo/?fbid=122127603261059737",
+    "credit": "DT Car · Facebook",
+    "kind": "photo"
+  },
+  "sau-gio-lam-travel-time-training-field-guide": {
+    "src": "/images/editorial/guide-photos/dtc-img-02285.webp",
+    "alt": "Góc nhìn trong khoang lái, dùng để minh họa phần thực hành.",
+    "width": 1220,
+    "height": 915,
+    "source": "https://www.facebook.com/photo/?fbid=122104472283059737",
+    "credit": "DT Car · Facebook",
+    "kind": "photo"
+  },
+  "sau-gio-lam-booking-fallback-field-guide": {
+    "src": "/images/editorial/guide-photos/dtc-img-01727.webp",
+    "alt": "Góc nhìn trong khoang lái, dùng để minh họa phần thực hành.",
+    "width": 1220,
+    "height": 915,
+    "source": "https://www.facebook.com/photo/?fbid=562727826873226",
+    "credit": "DT Car · Facebook",
+    "kind": "photo"
+  },
+  "hoc-lai-lai-low-speed-lesson-field-guide": {
+    "src": "/images/editorial/guide-photos/dtc-img-01684.webp",
+    "alt": "Góc nhìn trong khoang lái, dùng để minh họa phần thực hành.",
+    "width": 1220,
+    "height": 915,
+    "source": "https://www.facebook.com/photo/?fbid=542377555574920",
+    "credit": "DT Car · Facebook",
+    "kind": "photo"
+  },
+  "hoc-lai-lai-wet-weather-readiness-field-guide": {
+    "kind": "graphic",
+    "src": "/images/gallery/guide-covers/hoc-lai-lai-wet-weather-readiness-field-guide.webp",
+    "alt": "Hỏi trường buổi học sẽ đổi thế nào nếu mưa hoặc địa điểm dự kiến không còn phù hợp.",
+    "width": 1200,
+    "height": 800,
+    "additionalPhotos": [
+      {
+        "src": "/images/editorial/guide-photos/dtc-img-10565.webp",
+        "alt": "Chi tiết trong ảnh thực tế, dùng để minh họa tình huống trong bài.",
+        "width": 1220,
+        "height": 915,
+        "source": "/editorial-policy/",
+        "credit": "DT Car · Facebook",
+        "sectionHeading": "Tình huống thực tế cần chuẩn bị"
+      }
+    ]
+  },
+  "hoc-lai-lai-instructor-feedback-field-guide": {
+    "src": "/images/editorial/guide-photos/dtc-img-01499.webp",
+    "alt": "Góc nhìn trong khoang lái, dùng để minh họa phần thực hành.",
+    "width": 1220,
+    "height": 915,
+    "source": "https://www.facebook.com/photo/?fbid=492104913935518",
+    "credit": "DT Car · Facebook",
+    "kind": "photo"
+  },
+  "hoc-lai-lai-mirror-routine-field-guide": {
+    "kind": "graphic",
+    "src": "/images/gallery/guide-covers/hoc-lai-lai-mirror-routine-field-guide.webp",
+    "alt": "Ở buổi học, nhờ giáo viên đánh giá cách đặt gương và các thời điểm cần quan sát đúng với bài tập.",
+    "width": 1200,
+    "height": 800,
+    "additionalPhotos": [
+      {
+        "src": "/images/editorial/guide-photos/dtc-img-01175.webp",
+        "alt": "Gương chiếu hậu và góc nhìn từ trong xe.",
+        "width": 795,
+        "height": 1060,
+        "source": "/editorial-policy/",
+        "credit": "DT Car · Facebook",
+        "sectionHeading": "Tình huống thực tế cần chuẩn bị"
+      }
+    ]
+  },
+  "hoc-lai-lai-travel-time-training-field-guide": {
+    "src": "/images/editorial/guide-photos/dtc-img-01445.webp",
+    "alt": "Góc nhìn trong khoang lái, dùng để minh họa phần thực hành.",
+    "width": 1220,
+    "height": 915,
+    "source": "/editorial-policy/",
+    "credit": "DT Car · Facebook",
+    "kind": "photo"
+  },
+  "hoc-lai-lai-booking-fallback-field-guide": {
+    "src": "/images/editorial/guide-photos/dtc-img-01086.webp",
+    "alt": "Góc nhìn trong khoang lái, dùng để minh họa phần thực hành.",
+    "width": 1220,
+    "height": 915,
+    "source": "https://www.facebook.com/photo/?fbid=359258927220118",
+    "credit": "DT Car · Facebook",
+    "kind": "photo"
+  },
+  "hoc-lai-sau-nhieu-nam-chua-lai-o-philippines": {
+    "kind": "graphic",
+    "src": "/images/gallery/guide-covers/hoc-lai-sau-nhieu-nam-chua-lai-o-philippines.webp",
+    "alt": "Kể cho giáo viên lần gần nhất tự lái, loại hộp số và tình huống khiến bạn ngại nhất. Buổi đầu nên dành cho đánh giá kỹ năng hiện tại.",
+    "width": 1200,
+    "height": 800,
+    "additionalPhotos": [
+      {
+        "src": "/images/editorial/guide-photos/dtc-img-02264.webp",
+        "alt": "Góc nhìn trong khoang lái, dùng để minh họa phần thực hành.",
+        "width": 1060,
+        "height": 1060,
+        "source": "https://www.facebook.com/photo/?fbid=122138276205059737",
+        "credit": "DT Car · Facebook",
+        "sectionHeading": "Tôi đã biết lái nhưng chưa quen đường Manila, nên đặt buổi thực hành nào?"
+      }
+    ]
+  },
+  "xe-so-san-wet-weather-readiness-field-guide": {
+    "kind": "graphic",
+    "src": "/images/gallery/guide-covers/xe-so-san-wet-weather-readiness-field-guide.webp",
+    "alt": "Hỏi trường buổi học sẽ đổi thế nào nếu mưa hoặc địa điểm dự kiến không còn phù hợp.",
+    "width": 1200,
+    "height": 800,
+    "additionalPhotos": [
+      {
+        "src": "/images/editorial/guide-photos/dtc-img-07129.webp",
+        "alt": "Chi tiết trong ảnh thực tế, dùng để minh họa tình huống trong bài.",
+        "width": 1220,
+        "height": 915,
+        "source": "https://www.facebook.com/photo/?fbid=122171671220080883",
+        "credit": "DT Car · Facebook",
+        "sectionHeading": "Tình huống thực tế cần chuẩn bị"
+      }
+    ]
+  },
+  "xe-so-san-familiar-car-seating-field-guide": {
+    "kind": "graphic",
+    "src": "/images/gallery/guide-covers/xe-so-san-familiar-car-seating-field-guide.webp",
+    "alt": "Cho trường biết hộp số và loại xe bạn dự kiến lái sau khóa. Hỏi chọn xe nào phù hợp với kỹ năng cần học.",
+    "width": 1200,
+    "height": 800,
+    "additionalPhotos": [
+      {
+        "src": "/images/editorial/guide-photos/dtc-img-01486.webp",
+        "alt": "Ghế lái, vô lăng và cần số trong khoang xe.",
+        "width": 795,
+        "height": 1060,
+        "source": "https://www.facebook.com/photo/?fbid=464675696678440",
+        "credit": "DT Car · Facebook",
+        "sectionHeading": "Tình huống thực tế cần chuẩn bị"
+      }
+    ]
+  },
+  "xe-so-san-mirror-routine-field-guide": {
+    "kind": "graphic",
+    "src": "/images/gallery/guide-covers/xe-so-san-mirror-routine-field-guide.webp",
+    "alt": "Ở buổi học, nhờ giáo viên đánh giá cách đặt gương và các thời điểm cần quan sát đúng với bài tập.",
+    "width": 1200,
+    "height": 800,
+    "additionalPhotos": [
+      {
+        "src": "/images/editorial/guide-photos/dtc-img-07154.webp",
+        "alt": "Chi tiết trong ảnh thực tế, dùng để minh họa tình huống trong bài.",
+        "width": 795,
+        "height": 1060,
+        "source": "https://www.facebook.com/photo/?fbid=122162030864080883",
+        "credit": "DT Car · Facebook",
+        "sectionHeading": "Tình huống thực tế cần chuẩn bị"
+      }
+    ]
+  },
+  "xe-tu-dong-low-speed-lesson-field-guide": {
+    "src": "/images/editorial/guide-photos/dtc-img-00986.webp",
+    "alt": "Góc nhìn trong khoang lái, dùng để minh họa phần thực hành.",
+    "width": 1220,
+    "height": 915,
+    "source": "https://www.facebook.com/photo/?fbid=341393055673372",
+    "credit": "DT Car · Facebook",
+    "kind": "photo"
+  },
+  "xe-tu-dong-wet-weather-readiness-field-guide": {
+    "kind": "graphic",
+    "src": "/images/gallery/guide-covers/xe-tu-dong-wet-weather-readiness-field-guide.webp",
+    "alt": "Hỏi trường buổi học sẽ đổi thế nào nếu mưa hoặc địa điểm dự kiến không còn phù hợp.",
+    "width": 1200,
+    "height": 800,
+    "additionalPhotos": [
+      {
+        "src": "/images/editorial/guide-photos/dtc-img-07970.webp",
+        "alt": "Chi tiết trong ảnh thực tế, dùng để minh họa tình huống trong bài.",
+        "width": 1220,
+        "height": 915,
+        "source": "https://www.facebook.com/photo/?fbid=122173793330080883",
+        "credit": "DT Car · Facebook",
+        "sectionHeading": "Tình huống thực tế cần chuẩn bị"
+      }
+    ]
+  },
+  "xe-tu-dong-lesson-progress-field-guide": {
+    "kind": "graphic",
+    "src": "/images/gallery/guide-covers/xe-tu-dong-lesson-progress-field-guide.webp",
+    "alt": "Chọn một việc có thể lặp lại và đề nghị giáo viên nói rõ khi nào việc đó được xem là ổn.",
+    "width": 1200,
+    "height": 800,
+    "additionalPhotos": [
+      {
+        "src": "/images/editorial/guide-photos/dtc-img-06482.webp",
+        "alt": "Chi tiết trong ảnh thực tế, dùng để minh họa tình huống trong bài.",
+        "width": 1152,
+        "height": 1060,
+        "source": "https://www.facebook.com/photo/?fbid=122119786701059737",
+        "credit": "DT Car · Facebook",
+        "sectionHeading": "Cách áp dụng cho tình huống này"
+      }
+    ]
+  },
+  "xe-tu-dong-instructor-feedback-field-guide": {
+    "src": "/images/editorial/guide-photos/dtc-img-00756.webp",
+    "alt": "Góc nhìn trong khoang lái, dùng để minh họa phần thực hành.",
+    "width": 1220,
+    "height": 915,
+    "source": "https://www.facebook.com/photo/?fbid=279127725233239",
+    "credit": "DT Car · Facebook",
+    "kind": "photo"
+  },
+  "xe-tu-dong-mirror-routine-field-guide": {
+    "kind": "graphic",
+    "src": "/images/gallery/guide-covers/xe-tu-dong-mirror-routine-field-guide.webp",
+    "alt": "Ở buổi học, nhờ giáo viên đánh giá cách đặt gương và các thời điểm cần quan sát đúng với bài tập.",
+    "width": 1200,
+    "height": 800,
+    "additionalPhotos": [
+      {
+        "src": "/images/editorial/guide-photos/dtc-img-07009.webp",
+        "alt": "Chi tiết trong ảnh thực tế, dùng để minh họa tình huống trong bài.",
+        "width": 1220,
+        "height": 915,
+        "source": "https://www.facebook.com/photo/?fbid=122161349654080883",
+        "credit": "DT Car · Facebook",
+        "sectionHeading": "Tình huống thực tế cần chuẩn bị"
+      }
+    ]
+  },
+  "xe-tu-dong-travel-time-training-field-guide": {
+    "src": "/images/editorial/guide-photos/dtc-img-00608.webp",
+    "alt": "Góc nhìn trong khoang lái, dùng để minh họa phần thực hành.",
+    "width": 1220,
+    "height": 915,
+    "source": "https://www.facebook.com/photo/?fbid=250700154742663",
+    "credit": "DT Car · Facebook",
+    "kind": "photo"
+  },
+  "xe-tu-dong-lesson-language-field-guide": {
+    "kind": "graphic",
+    "src": "/images/gallery/guide-covers/xe-tu-dong-lesson-language-field-guide.webp",
+    "alt": "Hỏi trước giáo viên dùng ngôn ngữ nào khi giao bài, nhắc lỗi và yêu cầu dừng.",
+    "width": 1200,
+    "height": 800,
+    "additionalPhotos": [
+      {
+        "src": "/images/editorial/guide-photos/dtc-img-00727.webp",
+        "alt": "Cụm chọn số ở bảng điều khiển trung tâm.",
+        "width": 1220,
+        "height": 915,
+        "source": "https://www.facebook.com/photo/?fbid=269445156201496",
+        "credit": "DT Car · Facebook",
+        "sectionHeading": "Tình huống thực tế cần chuẩn bị"
+      }
+    ]
+  },
+  "xe-tu-dong-booking-fallback-field-guide": {
+    "src": "/images/editorial/guide-photos/dtc-img-00469.webp",
+    "alt": "Góc nhìn trong khoang lái, dùng để minh họa phần thực hành.",
+    "width": 1220,
+    "height": 915,
+    "source": "https://www.facebook.com/photo/?fbid=217311574748188",
+    "credit": "DT Car · Facebook",
+    "kind": "photo"
+  },
+  "hoi-giao-vien-ho-tro-tieng-viet-truoc-buoi-thuc-hanh": {
+    "src": "/images/editorial/guide-photos/dtc-img-00871.webp",
+    "alt": "Góc nhìn trong khoang lái, dùng để minh họa phần thực hành.",
+    "width": 1220,
+    "height": 915,
+    "source": "https://www.facebook.com/photo/?fbid=308213768991301",
+    "credit": "DT Car · Facebook",
+    "kind": "photo"
+  },
+  "nguoi-moi-wet-weather-readiness-field-guide": {
+    "kind": "graphic",
+    "src": "/images/gallery/guide-covers/nguoi-moi-wet-weather-readiness-field-guide.webp",
+    "alt": "Hỏi trường buổi học sẽ đổi thế nào nếu mưa hoặc địa điểm dự kiến không còn phù hợp.",
+    "width": 1200,
+    "height": 800,
+    "additionalPhotos": [
+      {
+        "src": "/images/editorial/guide-photos/dtc-img-00510.webp",
+        "alt": "Góc nhìn trong khoang lái, dùng để minh họa phần thực hành.",
+        "width": 795,
+        "height": 1060,
+        "source": "/editorial-policy/",
+        "credit": "DT Car · Facebook",
+        "sectionHeading": "Tình huống thực tế cần chuẩn bị"
+      }
+    ]
+  },
+  "nguoi-moi-lesson-cancellation-field-guide": {
+    "kind": "graphic",
+    "src": "/images/gallery/guide-covers/nguoi-moi-lesson-cancellation-field-guide.webp",
+    "alt": "Hỏi trường bao nhiêu giờ báo trước thì đổi được ca và có phải trả thêm phí khi đổi.",
+    "width": 1200,
+    "height": 800,
+    "additionalPhotos": [
+      {
+        "src": "/images/editorial/guide-photos/dtc-img-00432.webp",
+        "alt": "Góc nhìn trong khoang lái, dùng để minh họa phần thực hành.",
+        "width": 795,
+        "height": 1060,
+        "source": "https://www.facebook.com/photo/?fbid=210717138740965",
+        "credit": "DT Car · Facebook",
+        "sectionHeading": "Tình huống thực tế cần chuẩn bị"
+      }
+    ]
+  },
+  "phan-biet-hoc-thuc-hanh-de-tu-tin-va-hoc-pdc-de-lam-ho-so": {
+    "src": "/images/editorial/guide-photos/dtc-img-00533.webp",
+    "alt": "Góc nhìn trong khoang lái, dùng để minh họa phần thực hành.",
+    "width": 795,
+    "height": 1060,
+    "source": "https://www.facebook.com/photo/?fbid=230702770075735",
+    "credit": "DT Car · Facebook",
+    "kind": "photo"
+  },
+  "tim-lop-lai-cuoi-tuan-cho-nguoi-viet-lam-ca-dem": {
+    "src": "/images/editorial/guide-photos/dtc-img-01464.webp",
+    "alt": "Góc nhìn trong khoang lái, dùng để minh họa phần thực hành.",
+    "width": 795,
+    "height": 1060,
+    "source": "https://www.facebook.com/photo/?fbid=460419530437390",
+    "credit": "DT Car · Facebook",
+    "kind": "photo"
+  },
+  "bohol-accessibility-field-guide": {
+    "kind": "graphic",
+    "src": "/images/gallery/guide-covers/bohol-accessibility-field-guide.webp",
+    "alt": "Kiểm tra độ dài từng đoạn đi bộ, lối lên xuống và điểm nghỉ trước khi đặt.",
+    "width": 1200,
+    "height": 800,
+    "additionalPhotos": [
+      {
+        "src": "/images/editorial/guide-photos/dtc-img-07796.webp",
+        "alt": "Chi tiết trong ảnh thực tế, dùng để minh họa tình huống trong bài.",
+        "width": 1220,
+        "height": 915,
+        "source": "https://www.facebook.com/photo/?fbid=122186163242080883",
+        "credit": "DT Car · Facebook",
+        "sectionHeading": "Cách áp dụng cho tình huống này"
+      }
+    ]
+  },
+  "bohol-separate-transport-field-guide": {
+    "src": "/images/editorial/guide-photos/dtc-img-00517.webp",
+    "alt": "Xe nhiều chỗ, ảnh minh họa lựa chọn phương tiện.",
+    "width": 795,
+    "height": 1060,
+    "source": "https://www.facebook.com/photo/?fbid=223672187445460",
+    "credit": "DT Car · Facebook",
+    "kind": "photo"
+  },
+  "cebu-travel-bag-plan-field-guide": {
+    "kind": "graphic",
+    "src": "/images/gallery/guide-covers/cebu-travel-bag-plan-field-guide.webp",
+    "alt": "Hỏi số kiện, kích thước và phương án giữ đồ áp dụng cho từng chặng xe hoặc tàu.",
+    "width": 1200,
+    "height": 800,
+    "additionalPhotos": [
+      {
+        "src": "/images/editorial/guide-photos/dtc-img-02269.webp",
+        "alt": "Khoang hành lý của xe, ảnh minh họa.",
+        "width": 1220,
+        "height": 813,
+        "source": "https://www.facebook.com/photo/?fbid=122154131847059737",
+        "credit": "DT Car · Facebook",
+        "sectionHeading": "Tình huống thực tế cần chuẩn bị"
+      }
+    ]
+  },
+  "cebu-separate-transport-field-guide": {
+    "src": "/images/editorial/guide-photos/dtc-img-01372.webp",
+    "alt": "Xe nhiều chỗ, ảnh minh họa lựa chọn phương tiện.",
+    "width": 780,
+    "height": 1040,
+    "source": "https://www.facebook.com/photo/?fbid=411623941983616",
+    "credit": "DT Car · Facebook",
+    "kind": "photo"
+  },
+  "el-nido-separate-transport-field-guide": {
+    "src": "/images/editorial/guide-photos/dtc-img-01370.webp",
+    "alt": "Xe nhiều chỗ, ảnh minh họa lựa chọn phương tiện.",
+    "width": 780,
+    "height": 1040,
+    "source": "/editorial-policy/",
+    "credit": "DT Car · Facebook",
+    "kind": "photo"
+  },
+  "manila-separate-transport-field-guide": {
+    "src": "/images/editorial/guide-photos/dtc-img-00674.webp",
+    "alt": "Xe nhiều chỗ, ảnh minh họa lựa chọn phương tiện.",
+    "width": 596,
+    "height": 1060,
+    "source": "/editorial-policy/",
+    "credit": "DT Car · Facebook",
+    "kind": "photo"
+  },
+  "dat-xe-cho-khach-viet-tu-khach-san-ra-naia-luc-sang-som": {
+    "src": "/images/editorial/guide-photos/dtc-img-00673.webp",
+    "alt": "Xe nhiều chỗ, ảnh minh họa lựa chọn phương tiện.",
+    "width": 596,
+    "height": 1060,
+    "source": "https://www.facebook.com/photo/?fbid=259252190554126",
+    "credit": "DT Car · Facebook",
+    "kind": "photo"
+  },
+  "dat-xe-tu-san-bay-cebu-ve-moalboal-sau-chuyen-bay-toi": {
+    "src": "/images/editorial/guide-photos/dtc-img-01256.webp",
+    "alt": "Xe nhiều chỗ, ảnh minh họa lựa chọn phương tiện.",
+    "width": 477,
+    "height": 1060,
+    "source": "https://www.facebook.com/photo/?fbid=386817541130923",
+    "credit": "DT Car · Facebook",
+    "kind": "photo"
+  },
+  "dat-xe-tu-san-bay-manila-ve-makati-cho-gia-dinh-viet": {
+    "kind": "graphic",
+    "src": "/images/gallery/guide-covers/dat-xe-tu-san-bay-manila-ve-makati-cho-gia-dinh-viet.webp",
+    "alt": "Gửi mã chuyến bay, ngày hạ cánh theo giờ Manila, tên khách sạn và ảnh hoặc kích thước các kiện lớn. Hai gia đình cùng bốn người có thể cần hai loại xe khác nhau vì hành lý.",
+    "width": 1200,
+    "height": 800,
+    "additionalPhotos": [
+      {
+        "src": "/images/editorial/guide-photos/dtc-img-01365.webp",
+        "alt": "Xe nhiều chỗ, ảnh minh họa lựa chọn phương tiện.",
+        "width": 780,
+        "height": 1040,
+        "source": "/editorial-policy/",
+        "credit": "DT Car · Facebook",
+        "sectionHeading": "Từ sân bay Manila về Makati, đặt xe riêng cần báo trước số vali và nhà ga thế nào?"
+      }
+    ]
+  },
+  "hai-khach-san-o-manila-co-nen-di-chung-xe-ra-san-bay": {
+    "kind": "graphic",
+    "src": "/images/gallery/guide-covers/hai-khach-san-o-manila-co-nen-di-chung-xe-ra-san-bay.webp",
+    "alt": "Lấy giờ phải có mặt ở sân bay của chuyến sớm nhất làm mốc. So sánh tuyến ghé khách sạn thứ hai với hai chuyến xe riêng.",
+    "width": 1200,
+    "height": 800,
+    "additionalPhotos": [
+      {
+        "src": "/images/editorial/guide-photos/dtc-img-06799.webp",
+        "alt": "Chi tiết trong ảnh thực tế, dùng để minh họa tình huống trong bài.",
+        "width": 1220,
+        "height": 915,
+        "source": "/editorial-policy/",
+        "credit": "DT Car · Facebook",
+        "sectionHeading": "Tình huống thực tế"
+      }
+    ]
+  },
+  "thue-xe-co-tai-xe-o-manila-tinh-theo-gio-hay-theo-ngay": {
+    "kind": "graphic",
+    "src": "/images/gallery/guide-covers/thue-xe-co-tai-xe-o-manila-tinh-theo-gio-hay-theo-ngay.webp",
+    "alt": "Xin hai báo giá cho cùng điểm đầu, điểm cuối và khung giờ. Ghi rõ giờ bắt đầu tính tiền, giờ kết thúc, phí vượt giờ, phí đường và bãi đỗ.",
+    "width": 1200,
+    "height": 800,
+    "additionalPhotos": [
+      {
+        "src": "/images/editorial/guide-photos/dtc-img-01424.webp",
+        "alt": "Xe nhiều chỗ, ảnh minh họa lựa chọn phương tiện.",
+        "width": 1220,
+        "height": 915,
+        "source": "/editorial-policy/",
+        "credit": "DT Car · Facebook",
+        "sectionHeading": "Đoàn Việt đi Manila cần gửi những gì để hỏi giá thuê xe có tài xế?"
+      }
+    ]
+  },
+  "thue-xe-hop-nhieu-diem-tai-bgc-va-makati": {
+    "kind": "graphic",
+    "src": "/images/gallery/guide-covers/thue-xe-hop-nhieu-diem-tai-bgc-va-makati.webp",
+    "alt": "Ghi giờ phải có mặt tại quầy lễ tân của từng tòa nhà và cổng xe được phép dừng. Giờ cuộc họp bắt đầu thường muộn hơn giờ cần xuống xe.",
+    "width": 1200,
+    "height": 800,
+    "additionalPhotos": [
+      {
+        "src": "/images/editorial/guide-photos/dtc-img-01366.webp",
+        "alt": "Xe nhiều chỗ, ảnh minh họa lựa chọn phương tiện.",
+        "width": 1040,
+        "height": 780,
+        "source": "https://www.facebook.com/photo/?fbid=411623918650285",
+        "credit": "DT Car · Facebook",
+        "sectionHeading": "Đặt xe cho nhiều cuộc họp ở Manila với giờ kết thúc cố định thế nào?"
+      }
+    ]
+  },
+  "thue-xe-rieng-manila-khi-doan-can-hoa-don-cong-ty": {
+    "kind": "graphic",
+    "src": "/images/gallery/guide-covers/thue-xe-rieng-manila-khi-doan-can-hoa-don-cong-ty.webp",
+    "alt": "Gửi tên đơn vị cần xuất chứng từ và lịch trình dự kiến ngay khi hỏi giá. Yêu cầu mô tả các khoản tách riêng như phí đỗ hay chờ thêm.",
+    "width": 1200,
+    "height": 800,
+    "additionalPhotos": [
+      {
+        "src": "/images/editorial/guide-photos/dtc-img-07623.webp",
+        "alt": "Chi tiết trong ảnh thực tế, dùng để minh họa tình huống trong bài.",
+        "width": 1220,
+        "height": 915,
+        "source": "https://www.facebook.com/photo/?fbid=122196955802080883",
+        "credit": "DT Car · Facebook",
+        "sectionHeading": "Tình huống thực tế"
+      }
+    ]
+  },
+  "tour-cho-khach-viet-da-o-philippines-va-khach-bay-tu-viet-nam": {
+    "kind": "graphic",
+    "src": "/images/gallery/guide-covers/tour-cho-khach-viet-da-o-philippines-va-khach-bay-tu-viet-nam.webp",
+    "alt": "Ghi điểm bắt đầu của từng người và giờ cả đoàn có thể gặp nhau. Phần tour nội địa và vé quốc tế nên hiện thành hai khoản riêng.",
+    "width": 1200,
+    "height": 800,
+    "additionalPhotos": [
+      {
+        "src": "/images/editorial/guide-photos/dtc-img-00599.webp",
+        "alt": "Xe nhiều chỗ, ảnh minh họa lựa chọn phương tiện.",
+        "width": 795,
+        "height": 1060,
+        "source": "/editorial-policy/",
+        "credit": "DT Car · Facebook",
+        "sectionHeading": "Tình huống thực tế"
+      }
+    ]
+  },
+  "a-fleet-dashcam-installation-request-with-mixed-vehicle-models": {
+    "kind": "graphic",
+    "src": "/images/gallery/guide-covers/a-fleet-dashcam-installation-request-with-mixed-vehicle-models.webp",
+    "alt": "Separate the vehicle list by model and existing equipment. Identify what should be retained and what must be supplied for each group.",
+    "width": 1200,
+    "height": 800,
+    "additionalPhotos": [
+      {
+        "src": "/images/editorial/guide-photos/dtc-img-02099.webp",
+        "alt": "A parking lot with two rows of compact cars facing each other.",
+        "width": 795,
+        "height": 1060,
+        "source": "/editorial-policy/",
+        "credit": "DT Car · Facebook",
+        "sectionHeading": "How should a fleet prepare vehicles for meter and camera installation?"
+      }
+    ]
+  },
+  "finding-the-right-dt-car-team-for-a-fleet-or-property-proposal": {
+    "kind": "graphic",
+    "src": "/images/gallery/guide-covers/finding-the-right-dt-car-team-for-a-fleet-or-property-proposal.webp",
+    "alt": "A vehicle installation enquiry starts with a unit count, equipment and depot schedule. A charging-site proposal starts with a property location, parking layout and an authorised site contact.",
+    "width": 1200,
+    "height": 800,
+    "additionalPhotos": [
+      {
+        "src": "/images/editorial/guide-photos/dtc-img-01957.webp",
+        "alt": "Black suv parked at a fueling station with a line of vehicles ahead.",
+        "width": 795,
+        "height": 1060,
+        "source": "/editorial-policy/",
+        "credit": "DT Car · Facebook",
+        "sectionHeading": "Applying this to your decision"
+      }
+    ]
+  },
+  "fleet-dashcam-night-footage-handover": {
+    "src": "/images/editorial/guide-photos/dtc-img-00642.webp",
+    "alt": "Row of parked cars along a gravel lot beside a weathered wall.",
+    "width": 1220,
+    "height": 915,
+    "source": "/editorial-policy/",
+    "credit": "DT Car · Facebook",
+    "kind": "photo"
+  },
+  "matching-dashcam-sims-to-the-right-fleet-vehicle": {
+    "kind": "graphic",
+    "src": "/images/gallery/guide-covers/matching-dashcam-sims-to-the-right-fleet-vehicle.webp",
+    "alt": "Use a register with the vehicle ID, device ID, SIM identifier and installation date. Restrict access to the full register to the responsible team.",
+    "width": 1200,
+    "height": 800,
+    "additionalPhotos": [
+      {
+        "src": "/images/editorial/guide-photos/dtc-img-01959.webp",
+        "alt": "Modern gray suv parked in a row of colorful cars outside a building.",
+        "width": 795,
+        "height": 1060,
+        "source": "/editorial-policy/",
+        "credit": "DT Car · Facebook",
+        "sectionHeading": "How should fleet staff match a dashcam to its vehicle?"
+      }
+    ]
+  },
+  "a-vinfast-quotation-for-a-company-registered-outside-manila": {
+    "src": "/images/editorial/guide-photos/dtc-img-02129.webp",
+    "alt": "Black electric suv front view on a road with \"villhomes\" sign in background.",
+    "width": 1220,
+    "height": 813,
+    "source": "https://www.facebook.com/photo/?fbid=122280058034080883",
+    "credit": "DT Car · Facebook",
+    "kind": "photo"
+  },
+  "vinfast-reservation-delivery-questions": {
+    "kind": "graphic",
+    "src": "/images/gallery/guide-covers/vinfast-reservation-delivery-questions.webp",
+    "alt": "Before paying, identify who receives the reservation, what unit it covers, and which event triggers the next payment. A configured online quote and a confirmed allocation are different stages.",
+    "width": 1200,
+    "height": 800,
+    "additionalPhotos": [
+      {
+        "src": "/images/editorial/guide-photos/dtc-img-02261.webp",
+        "alt": "Photograph illustrating the vehicle detail discussed here.",
+        "width": 1060,
+        "height": 1060,
+        "source": "https://www.facebook.com/photo/?fbid=122137524471059737",
+        "credit": "DT Car · Facebook",
+        "sectionHeading": "Keep the configuration with the receipt"
+      }
+    ]
+  },
+  "vinfast-family-ev-for-a-household-with-two-parking-locations": {
+    "kind": "graphic",
+    "src": "/images/gallery/guide-covers/vinfast-family-ev-for-a-household-with-two-parking-locations.webp",
+    "alt": "If the car spends weekdays in Manila and weekends elsewhere, check access to charging in both places.",
+    "width": 1200,
+    "height": 800,
+    "additionalPhotos": [
+      {
+        "src": "/images/editorial/guide-photos/dtc-img-01427.webp",
+        "alt": "White suv parked in an indoor parking garage with a large front grille.",
+        "width": 1220,
+        "height": 915,
+        "source": "/editorial-policy/",
+        "credit": "DT Car · Facebook",
+        "sectionHeading": "Weekday parking"
+      }
+    ]
+  },
+  "vinfast-for-sales-representatives-visiting-several-branches": {
+    "kind": "graphic",
+    "src": "/images/gallery/guide-covers/vinfast-for-sales-representatives-visiting-several-branches.webp",
+    "alt": "Use actual branch visits from one busy week.",
+    "width": 1200,
+    "height": 800,
+    "additionalPhotos": [
+      {
+        "src": "/images/editorial/guide-photos/dtc-img-02902.webp",
+        "alt": "Row of teal cars parked in an open lot under cloudy sky.",
+        "width": 1220,
+        "height": 915,
+        "source": "https://www.facebook.com/photo/?fbid=662400513572623",
+        "credit": "DT Car · Facebook",
+        "sectionHeading": "Depot dwell"
+      }
+    ]
+  },
+  "limo-green-charger-install-quote-field-guide": {
+    "src": "/images/editorial/guide-photos/dtc-img-01849.webp",
+    "alt": "Silver limo green suv on display in a showroom.",
+    "width": 796,
+    "height": 1060,
+    "source": "https://www.facebook.com/photo/?fbid=767199073092766",
+    "credit": "DT Car · Facebook",
+    "kind": "photo"
+  },
+  "vf-5-plus-charging-access-field-guide": {
+    "kind": "graphic",
+    "src": "/images/gallery/guide-covers/vf-5-plus-charging-access-field-guide.webp",
+    "alt": "Compare a regular charging stop with a fallback and confirm connector, access and payment for the exact unit.",
+    "width": 1200,
+    "height": 800,
+    "additionalPhotos": [
+      {
+        "src": "/images/editorial/guide-photos/dtc-img-01928.webp",
+        "alt": "Blue vinfast electric vehicle charger station with cables in a garden area.",
+        "width": 795,
+        "height": 1060,
+        "source": "https://www.facebook.com/photo/?fbid=596834006795941",
+        "credit": "DT Car · Facebook",
+        "sectionHeading": "What to check in this situation"
+      }
+    ]
+  },
+  "vf-6-eco-parking-slope-field-guide": {
+    "kind": "graphic",
+    "src": "/images/gallery/guide-covers/vf-6-eco-parking-slope-field-guide.webp",
+    "alt": "Ask for an approved stationary test area and have the adviser show how the vehicle holds and releases on a representative grade.",
+    "width": 1200,
+    "height": 800,
+    "additionalPhotos": [
+      {
+        "src": "/images/editorial/guide-photos/dtc-img-01379.webp",
+        "alt": "Silver mercedes benz c180 in an underground parking garage.",
+        "width": 1220,
+        "height": 915,
+        "source": "/editorial-policy/",
+        "credit": "DT Car · Facebook",
+        "sectionHeading": "What to check in this situation"
+      }
+    ]
+  },
+  "vf-7-two-driver-settings-field-guide": {
+    "kind": "graphic",
+    "src": "/images/gallery/guide-covers/vf-7-two-driver-settings-field-guide.webp",
+    "alt": "Run the same setup twice so both regular drivers can use the primary controls from their preferred seating positions.",
+    "width": 1200,
+    "height": 800,
+    "additionalPhotos": [
+      {
+        "src": "/images/editorial/guide-photos/dtc-img-12762.webp",
+        "alt": "VinFast cabin, showing the position of the steering wheel and display.",
+        "width": 1060,
+        "height": 1060,
+        "source": "https://www.facebook.com/photo/?fbid=122350017368008877&set=pb.61550266324189.-2207520000",
+        "credit": "DT Car · Facebook",
+        "sectionHeading": "What to check in this situation"
+      }
+    ]
+  },
+  "vf-7-service-distance-field-guide": {
+    "kind": "graphic",
+    "src": "/images/gallery/guide-covers/vf-7-service-distance-field-guide.webp",
+    "alt": "Ask where routine service and any model-specific repairs can be handled, and how far each location is from where the car is used.",
+    "width": 1200,
+    "height": 800,
+    "additionalPhotos": [
+      {
+        "src": "/images/editorial/guide-photos/dtc-img-08508.webp",
+        "alt": "VF 7 on a lift in a workshop, shown for illustration.",
+        "width": 915,
+        "height": 700,
+        "source": "/editorial-policy/",
+        "credit": "DT Car · Facebook",
+        "sectionHeading": "What to check in this situation"
+      }
+    ]
+  },
+  "hoc-cuoi-tuan-instructor-feedback-field-guide": {
+    "kind": "graphic",
+    "src": "/images/gallery/guide-covers/hoc-cuoi-tuan-instructor-feedback-field-guide.webp",
+    "alt": "Thống nhất cách giáo viên báo lỗi khi xe đang chạy và cách tổng kết sau khi đã đỗ.",
+    "width": 1200,
+    "height": 800,
+    "additionalPhotos": [
+      {
+        "src": "/images/editorial/guide-photos/dtc-img-12525.webp",
+        "alt": "Bàn tay chỉ thao tác trong khoang lái, minh họa việc nhận phản hồi cụ thể.",
+        "width": 722,
+        "height": 983,
+        "source": "/editorial-policy/",
+        "credit": "DT Car · Facebook",
+        "sectionHeading": "Cách áp dụng cho tình huống này"
+      }
+    ]
+  },
+  "sau-gio-lam-wet-weather-readiness-field-guide": {
+    "kind": "graphic",
+    "src": "/images/gallery/guide-covers/sau-gio-lam-wet-weather-readiness-field-guide.webp",
+    "alt": "Hỏi trường buổi học sẽ đổi thế nào nếu mưa hoặc địa điểm dự kiến không còn phù hợp.",
+    "width": 1200,
+    "height": 800,
+    "additionalPhotos": [
+      {
+        "src": "/images/editorial/guide-photos/dtc-img-01318.webp",
+        "alt": "Nước mưa trên kính trước, nhìn từ khoang lái.",
+        "width": 1220,
+        "height": 915,
+        "source": "https://www.facebook.com/photo/?fbid=393794883766522",
+        "credit": "DT Car · Facebook",
+        "sectionHeading": "Cách áp dụng cho tình huống này"
+      }
+    ]
+  },
+  "xe-tu-dong-practice-lesson-gap-field-guide": {
+    "kind": "graphic",
+    "src": "/images/gallery/guide-covers/xe-tu-dong-practice-lesson-gap-field-guide.webp",
+    "alt": "Mô tả buổi gần nhất và điều bạn còn nhớ để giáo viên đánh giá cần lặp lại phần nào.",
+    "width": 1200,
+    "height": 800,
+    "additionalPhotos": [
+      {
+        "src": "/images/editorial/guide-photos/dtc-img-00636.webp",
+        "alt": "Góc nhìn từ khoang xe tự động về cụm chọn số và tầm nhìn phía trước.",
+        "width": 1220,
+        "height": 915,
+        "source": "https://www.facebook.com/photo/?fbid=252554874557191",
+        "credit": "DT Car · Facebook",
+        "sectionHeading": "Tình huống thực tế cần chuẩn bị"
+      }
+    ]
+  },
+  "nguoi-moi-lesson-progress-field-guide": {
+    "kind": "graphic",
+    "src": "/images/gallery/guide-covers/nguoi-moi-lesson-progress-field-guide.webp",
+    "alt": "Chọn một việc có thể lặp lại và đề nghị giáo viên nói rõ khi nào việc đó được xem là ổn.",
+    "width": 1200,
+    "height": 800,
+    "additionalPhotos": [
+      {
+        "src": "/images/editorial/guide-photos/dtc-img-07705.webp",
+        "alt": "Vị trí ghế, vô-lăng và gương bên trong xe đang đỗ.",
+        "width": 720,
+        "height": 960,
+        "source": "https://www.facebook.com/photo/?fbid=122186338310080883",
+        "credit": "DT Car · Facebook",
+        "sectionHeading": "Tình huống thực tế cần chuẩn bị"
+      }
+    ]
+  },
+  "nguoi-moi-mirror-routine-field-guide": {
+    "kind": "graphic",
+    "src": "/images/gallery/guide-covers/nguoi-moi-mirror-routine-field-guide.webp",
+    "alt": "Ở buổi học, nhờ giáo viên đánh giá cách đặt gương và các thời điểm cần quan sát đúng với bài tập.",
+    "width": 1200,
+    "height": 800,
+    "additionalPhotos": [
+      {
+        "src": "/images/editorial/guide-photos/dtc-img-07749.webp",
+        "alt": "Gương chiếu hậu dạng màn hình, nhìn từ khoang lái.",
+        "width": 1024,
+        "height": 605,
+        "source": "/editorial-policy/",
+        "credit": "DT Car · Facebook",
+        "sectionHeading": "Tình huống thực tế cần chuẩn bị"
       }
     ]
   }
