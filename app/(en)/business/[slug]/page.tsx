@@ -60,7 +60,7 @@ export default async function ServicePage({ params }: Props) {
           <p>{service.summary}</p>
           <a className="guideAction" href={service.action.href}>{service.action.label}<span aria-hidden="true"> ↗</span></a>
         </div>
-        <img src={service.image} alt="" fetchPriority="high" />
+        <img src={service.image} alt={service.imageAlt ?? ""} fetchPriority="high" />
       </header>
       {servicePhotoGroups[service.slug] && <PhotoCollection ids={photoGroups[servicePhotoGroups[service.slug]].filter(id=>![13147,358,2091,5147].includes(id))} title="A closer look" intro={servicePhotoGroups[service.slug] === "used" ? "Vehicle photographs from our public channels. Ask the team for current stock, condition and availability." : "Photographs from DT Car and our public business channels."}/> }
       <div className="guideLayout">

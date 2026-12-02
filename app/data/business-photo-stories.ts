@@ -61,11 +61,11 @@ export const businessPhotoStories: Partial<Record<string, PhotoStory>> = {
         "source": "https://www.facebook.com/photo.php?fbid=122105618289380235"
       },
       {
-        "src": "/images/editorial/green-gsm-driver-job-or-ev-rental-cover.webp",
-        "caption": "Parked vehicles along a tree-lined road.",
-        "width": 960,
-        "height": 588,
-        "source": "https://www.facebook.com/photo.php?fbid=122374729148008877"
+        "src": "/images/editorial/green-gsm-driver-application-guide-cover.webp",
+        "caption": "Rows of Green GSM taxis parked at a fleet yard.",
+        "width": 720,
+        "height": 960,
+        "source": "https://www.facebook.com/photo.php?fbid=122105618295380235"
       }
     ]
   },

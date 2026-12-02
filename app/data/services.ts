@@ -8,6 +8,7 @@ export type Service = {
   title: string;
   summary: string;
   image: string;
+  imageAlt?: string;
   action: Link;
   checklistTitle: string;
   checklist: string[];
@@ -219,7 +220,8 @@ export const services: Service[] = [
     name: "Green GSM EV rental for drivers",
     title: "Green GSM Rental Pasada | DT Car Philippines",
     summary: "DT Car is accepting new Green GSM rental registrations. Message the rental team with your city and preferred start date to ask which vehicles are available and get the current rental terms.",
-    image: "/images/web/limo-green.webp",
+    image: "/images/editorial/guide-photos/dtc-img-02198.webp",
+    imageAlt: "Turquoise Green GSM taxis parked beside the Philippine flag.",
     action: { label: "Message the GSM rental team", href: "https://m.me/61595874147900" },
     filipino: "Bukas na ulit ang pagpaparehistro para sa Green GSM rental. I-message ang rental team ng DT Car. Sabihin ang iyong lungsod at kung kailan mo gustong magsimula para malaman ang mga sasakyang available at ang kasalukuyang kondisyon ng pag-upa.",
     checklistTitle: "Before reserving a vehicle",
