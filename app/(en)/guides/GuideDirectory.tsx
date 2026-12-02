@@ -14,6 +14,8 @@ const services: Record<string, string> = {
   "vinfast-workshop-service": "VinFast maintenance",
   "vgreen-charging-site-proposal": "EV charging sites",
   "fleet-installation": "Fleet installation",
+  "green-gsm-driver-application": "Apply to drive for Green GSM",
+  "green-gsm-rental-pasada": "Rent or lease an EV for TNVS",
   "brand": "Contact DT Car"
 };
 const topicId = (name: string) => searchable(name).replace(/[^\p{L}\p{N}]+/gu, "-").replace(/^-|-$/g, "");

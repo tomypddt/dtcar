@@ -15,6 +15,7 @@ import salesGuides from "./sales-guides.json";
 import media from "./guide-media.json";
 import practicalGuides from "./practical-guides.json";
 import fieldGuides from "./field-guides.json";
+import gsmGuides from "./gsm-guides.json";
 
 type InlinePhoto = { sectionHeading?: string; src: string; alt: string; source: string; credit?: string; width?: number; height?: number };
 type GuidePriceComparison = {
@@ -37,6 +38,7 @@ const content: Guide[] = [
   ...salesGuides,
   ...practicalGuides,
   ...fieldGuides,
+  ...gsmGuides,
   {
     "slug": "vinfast-vf3-price-philippines",
     "title": "VinFast VF 3 Price in the Philippines: What to Compare",

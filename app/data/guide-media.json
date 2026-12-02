@@ -9359,5 +9359,142 @@
         "sectionHeading": "Tình huống thực tế cần chuẩn bị"
       }
     ]
+  },
+  "green-gsm-driver-non-pro-license": {
+    "src": "/images/collection/13119.webp",
+    "width": 1500,
+    "height": 1181,
+    "kind": "photo",
+    "alt": "Si Lisa Dong sa tabi ng berdeng electric taxi na may roof sign.",
+    "credit": "Larawan mula sa DT Car · Green GSM taxi",
+    "source": "https://www.facebook.com/photo/?fbid=122170406510747133&set=pb.61572413993211.-2207520000"
+  },
+  "green-gsm-driver-depot-metro-manila": {
+    "src": "/images/editorial/green-gsm-driver-recruitment-archive.webp",
+    "width": 825,
+    "height": 1100,
+    "kind": "photo",
+    "alt": "Nag-uusap ang dalawang tao sa loob ng covered fleet depot.",
+    "credit": "DT Car · larawan sa fleet depot",
+    "source": "/news/green-gsm-driver-recruitment/"
+  },
+  "green-gsm-driver-relocation-from-province": {
+    "src": "/images/story-gsm-overview.jpeg",
+    "width": 1536,
+    "height": 1152,
+    "kind": "photo",
+    "alt": "A view across rows of electric taxis from an upper floor.",
+    "credit": "DT Car fleet archive",
+    "source": "/news/gsm-10000-vehicle-technology-rollout/"
+  },
+  "green-gsm-onboarding-medical-drug-test-support": {
+    "src": "/images/collection/01912.webp",
+    "width": 960,
+    "height": 1440,
+    "kind": "photo",
+    "alt": "Lisa Dong at the Green GSM Philippines launch display.",
+    "credit": "DT Car · Green GSM launch archive",
+    "source": "https://www.facebook.com/photo/?fbid=574870732325602"
+  },
+  "green-gsm-application-experienced-tnvs-driver": {
+    "src": "/images/story-showroom.jpeg",
+    "width": 1536,
+    "height": 999,
+    "kind": "photo",
+    "alt": "Dalawang turquoise electric taxi sa harap ng VinFast showroom.",
+    "credit": "DT Car · larawan sa showroom",
+    "source": "/news/vinfast-car-owners-event/"
+  },
+  "green-gsm-boundary-hulog-rent-to-own": {
+    "src": "/images/collection/01911.webp",
+    "width": 960,
+    "height": 1440,
+    "kind": "photo",
+    "alt": "Si Lisa Dong sa pagitan ng mga nakaparadang electric taxi.",
+    "credit": "DT Car · larawan ng mga sasakyan",
+    "source": "https://www.facebook.com/photo/?fbid=574870708992271"
+  },
+  "green-gsm-rental-deposit-wallet-deductions": {
+    "src": "/images/3DD3712B-4470-467B-9924-8B588C36DFBE.jpeg",
+    "width": 1536,
+    "height": 1024,
+    "kind": "photo",
+    "alt": "Dalawang kinatawan sa mesa na may dokumento at karatulang DT Car.",
+    "credit": "DT Car · larawan sa pagpirma ng kasunduan",
+    "source": "/editorial-policy/"
+  },
+  "green-gsm-rental-early-return-settlement": {
+    "src": "/images/editorial/vinfast-for-a-business-with-seasonal-mileage-peaks-cover.webp",
+    "alt": "Driver's seat and front passenger area in an electric vehicle",
+    "width": 1200,
+    "height": 900,
+    "source": "https://www.facebook.com/photo.php?fbid=122371527344008877",
+    "kind": "photo",
+    "credit": "DT Car · electric vehicle cabin"
+  },
+  "green-gsm-rental-for-grab-tnvs-eligibility": {
+    "src": "/images/gsm-launch.jpeg",
+    "width": 1536,
+    "height": 1067,
+    "kind": "photo",
+    "alt": "Representatives at a Philippine electric-mobility event attended by DT Car.",
+    "credit": "DT Car event archive",
+    "source": "/news/gsm-10000-vehicle-technology-rollout/"
+  },
+  "green-gsm-rental-repair-downtime": {
+    "src": "/images/refresh/workshop.webp",
+    "width": 1000,
+    "height": 669,
+    "kind": "photo",
+    "alt": "Isang sasakyang nakataas sa lift sa workshop.",
+    "credit": "DT Car · larawan sa workshop",
+    "source": "/news/vinfast-authorized-workshop-network/"
+  },
+  "green-gsm-tnvs-charging-between-shifts": {
+    "src": "/images/editorial/vgreen-land-space-charging-battery-swapping-philippines-archive.webp",
+    "width": 825,
+    "height": 1100,
+    "kind": "photo",
+    "alt": "An outdoor charging post and parking bay photographed by DT Car.",
+    "credit": "DT Car charging-site archive",
+    "source": "/news/vgreen-land-space-charging-battery-swapping-philippines/",
+    "inlinePhoto": {
+      "src": "/images/editorial/ev-charging-site-restaurant-hotel-cover.webp",
+      "alt": "Covered outdoor seating beside a vehicle site in the Philippines.",
+      "width": 900,
+      "height": 1200,
+      "source": "https://www.facebook.com/photo.php?fbid=122384488478008877",
+      "kind": "photo",
+      "credit": "DT Car · covered seating at a site visit",
+      "sectionHeading": "Try the route at your working hours"
+    }
+  },
+  "herio-green-vf5-limo-green-tnvs-rental": {
+    "src": "/images/ads/vinfast/vf5-front.webp",
+    "width": 1200,
+    "height": 720,
+    "kind": "photo",
+    "alt": "A white VinFast VF 5 parked inside a showroom.",
+    "credit": "DT Car · showroom photo",
+    "source": "/editorial-policy/",
+    "inlinePhoto": {
+      "src": "/images/story-limogreen.jpeg",
+      "width": 1152,
+      "height": 1536,
+      "kind": "photo",
+      "alt": "A Limo Green displayed at a vehicle event.",
+      "credit": "DT Car · vehicle display",
+      "source": "/news/gsm-10000-vehicle-technology-rollout/",
+      "sectionHeading": "Match the cabin to your trips"
+    }
+  },
+  "green-gsm-tnvs-rental-handover-checklist": {
+    "src": "/images/story-handover.jpeg",
+    "width": 1536,
+    "height": 1056,
+    "kind": "photo",
+    "alt": "Dalawang tao sa isang vehicle handover na may hawak na malaking simbolikong susi.",
+    "credit": "DT Car · larawan sa isang vehicle handover",
+    "source": "/news/vinfast-sales-and-customer-handover/"
   }
 }
