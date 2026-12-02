@@ -1,4 +1,3 @@
-const folder='1QgDilDVN_v_2THGiJIru3ODDLL70MmPT';
 const source='78446f17-ed05-464d-bd73-6ceb724ebb00';
 const json=(status,message)=>Response.json({message},{status,headers:{'Cache-Control':'no-store'}});
 async function api(url,options){
@@ -6,9 +5,23 @@ async function api(url,options){
   if(!r.ok)throw Error('upstream '+r.status);
   return r.json();
 }
+async function driveRequest(env,payload){
+  const endpoint=new URL(env.DRIVE_UPLOAD_URL);
+  if(endpoint.origin!=='https://script.google.com'||!/^\/macros\/s\/[\w-]+\/exec$/.test(endpoint.pathname))throw Error('drive endpoint');
+  let result=await fetch(endpoint,{method:'POST',redirect:'manual',headers:{'Content-Type':'application/json'},body:JSON.stringify({...payload,key:env.DRIVE_UPLOAD_KEY}),signal:AbortSignal.timeout(30000)});
+  if(result.status===302||result.status===303){
+    const next=new URL(result.headers.get('Location'),endpoint);
+    if(next.origin!=='https://script.googleusercontent.com')throw Error('drive redirect');
+    result=await fetch(next,{redirect:'error',signal:AbortSignal.timeout(15000)});
+  }
+  if(!result.ok)throw Error('drive response');
+  const data=await result.json();
+  if(typeof data.id!=='string'||!/^[A-Za-z0-9_-]{10,200}$/.test(data.id))throw Error('drive file id');
+  return data.id;
+}
 export async function onRequestPost({request,env}){
   if(request.headers.get('Origin')!==new URL(request.url).origin)return json(403,'Nguồn gửi không hợp lệ.');
-  if(!env.NOTION_TOKEN||!env.GOOGLE_DRIVE_OAUTH||!env.SALES_SAVE_KEY||!env.QUOTES)return json(503,'DT Car đang thiết lập quyền lưu Drive và Notion.');
+  if(!env.NOTION_TOKEN||!env.DRIVE_UPLOAD_URL||!env.DRIVE_UPLOAD_KEY||!env.SALES_SAVE_KEY||!env.QUOTES)return json(503,'DT Car đang thiết lập quyền lưu Drive và Notion.');
   if(request.headers.get('Authorization')!=='Bearer '+env.SALES_SAVE_KEY)return json(401,'Mã lưu nội bộ chưa đúng.');
   if(Number(request.headers.get('Content-Length'))>2500000)return json(413,'PDF quá lớn.');
   const f=await request.formData().catch(()=>null);
@@ -25,21 +38,18 @@ export async function onRequestPost({request,env}){
   const lock=await db.prepare('UPDATE quotes SET lease=? WHERE id=? AND lease<? AND notion IS NULL').bind(now+120000,id,now).run();
   if(!lock.meta.changes)return json(409,'Báo giá đang được lưu. Vui lòng thử lại sau.');
   try{
-    const cfg=JSON.parse(env.GOOGLE_DRIVE_OAUTH);
-    const token=await api('https://oauth2.googleapis.com/token',{method:'POST',body:new URLSearchParams({client_id:cfg.client_id,client_secret:cfg.client_secret,refresh_token:cfg.refresh_token,grant_type:'refresh_token'})});
-    const google={Authorization:'Bearer '+token.access_token};
     let fileId=row.drive;
     if(!fileId){
-      fileId=(await api('https://www.googleapis.com/drive/v3/files/generateIds?count=1',{headers:google})).ids[0];
+      fileId=await driveRequest(env,{action:'allocate'});
       await db.prepare('UPDATE quotes SET drive=? WHERE id=?').bind(fileId,id).run();
     }
-    const meta=await fetch('https://www.googleapis.com/drive/v3/files/'+fileId+'?fields=id&supportsAllDrives=true',{headers:google,signal:AbortSignal.timeout(12000)});
-    if(meta.status===404){
-      const boundary='dtcar'+id;
-      const metadata={id:fileId,name:'DT Car - '+customer+' - '+id+'.pdf',parents:[folder],mimeType:'application/pdf'};
-      const body=new Blob(['--'+boundary+'\r\nContent-Type: application/json\r\n\r\n'+JSON.stringify(metadata)+'\r\n--'+boundary+'\r\nContent-Type: application/pdf\r\n\r\n',pdf,'\r\n--'+boundary+'--']);
-      await api('https://www.googleapis.com/upload/drive/v3/files?uploadType=multipart&supportsAllDrives=true',{method:'POST',headers:{...google,'Content-Type':'multipart/related; boundary='+boundary},body});
-    }else if(!meta.ok)throw Error('drive read');
+    const bytes=new Uint8Array(await pdf.arrayBuffer());
+    const parts=[];
+    for(let offset=0;offset<bytes.length;offset+=16384){
+      parts.push(String.fromCharCode(...bytes.subarray(offset,offset+16384)));
+    }
+    const uploaded=await driveRequest(env,{action:'upload',fileId,quoteId:id,name:customer,pdf:btoa(parts.join(''))});
+    if(uploaded!==fileId)throw Error('drive id mismatch');
     const url='https://drive.google.com/file/d/'+fileId+'/view';
     const notion=(path,body)=>api('https://api.notion.com/v1/'+path,{method:'POST',headers:{Authorization:'Bearer '+env.NOTION_TOKEN,'Notion-Version':'2025-09-03','Content-Type':'application/json'},body:JSON.stringify(body)});
     const existing=await notion('data_sources/'+source+'/query',{filter:{property:'Google Drive Link',url:{equals:url}},page_size:1});
