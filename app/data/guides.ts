@@ -17,7 +17,12 @@ import practicalGuides from "./practical-guides.json";
 import fieldGuides from "./field-guides.json";
 
 type InlinePhoto = { sectionHeading?: string; src: string; alt: string; source: string; credit?: string; width?: number; height?: number };
-export type Guide = { photoCredit?: string; updated?: string; photoWidth?: number; photoHeight?: number; photoKind?: string; inlinePhoto?: InlinePhoto; additionalPhotos?: InlinePhoto[]; enquiry?: string; photoAlt?: string; photoSource?: string; photo?: string; slug: string; title: string; description: string; category: string; service: string; summary: string; sections: { heading: string; paragraphs: string[] }[]; checklist: string[]; references: { label: string; href: string }[]; lang: string; related: string[]; date: string };
+type GuidePriceComparison = {
+  caption: string;
+  checked: string;
+  models: { name: string; href: string; withSubscription: string; batteryIncluded: string }[];
+};
+export type Guide = { priceComparison?: GuidePriceComparison; photoCredit?: string; updated?: string; photoWidth?: number; photoHeight?: number; photoKind?: string; inlinePhoto?: InlinePhoto; additionalPhotos?: InlinePhoto[]; enquiry?: string; photoAlt?: string; photoSource?: string; photo?: string; slug: string; title: string; description: string; category: string; service: string; summary: string; sections: { heading: string; paragraphs: string[] }[]; checklist: string[]; references: { label: string; href: string }[]; lang: string; related: string[]; date: string };
 const content: Guide[] = [
   ...marketGuides,
   ...vExpansion,

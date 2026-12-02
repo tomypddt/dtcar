@@ -72,7 +72,9 @@ export default async function GuidePage({params}: Props) {
  const displayCategory=isTravel?"DU LỊCH PHILIPPINES":g.category;
  const isCalculator = g.service === "ev-cost-calculator";
  const labels = guideLabels(g.lang);
- const formattedDate = new Intl.DateTimeFormat(g.lang, {day:"numeric",month:"long",year:"numeric",timeZone:"UTC"}).format(new Date(g.date));
+ const dateFormat = new Intl.DateTimeFormat(g.lang, {day:"numeric",month:"long",year:"numeric",timeZone:"UTC"});
+ const formattedDate = dateFormat.format(new Date(g.date));
+ const checkedDate = g.priceComparison ? dateFormat.format(new Date(g.priceComparison.checked)) : formattedDate;
  const languageContacts: Record<string,string> = {vi:"https://m.me/dtcarphil","zh-Hans":"https://m.me/61552426496371",ko:"https://m.me/61581792126050"};
  const languageContact = languageContacts[g.lang];
  const action = isTravel ? {href:g.lang === "vi" ? "/products-services/tour-philippines/" : "/travel/",label:labels.travel}
@@ -139,6 +141,25 @@ export default async function GuidePage({params}: Props) {
  <header className="knowledgeHead"><p className="eyebrow">{displayCategory}</p><h1>{g.title}</h1><p>{g.description}</p><small>DT Car · <time dateTime={g.date}>{formattedDate}</time></small></header>
  <div className="guideLayout"><div className="guideContent">
  <aside id="quick-answer" className="answerBox"><strong>{labels.quick}</strong><p>{closed ? status : g.summary}</p></aside>
+ {g.priceComparison && (
+   <div className="guideTableWrap">
+     <table className="guideTable" style={{ minWidth: 0 }}>
+       <caption>{g.priceComparison.caption} · {checkedDate}</caption>
+       <thead>
+         <tr><th scope="col">Model</th><th scope="col">With battery subscription</th><th scope="col">Battery included</th></tr>
+       </thead>
+       <tbody>
+         {g.priceComparison.models.map(model => (
+           <tr key={model.href}>
+             <th scope="row"><Link href={model.href}>{model.name}</Link></th>
+             <td>{model.withSubscription}</td>
+             <td>{model.batteryIncluded}</td>
+           </tr>
+         ))}
+       </tbody>
+     </table>
+   </div>
+ )}
  <figure className="checklistGraphic leadVisual">
    <img src={g.photo} fetchPriority="high"
      srcSet={g.photoWidth > 480 ? [480, 800].filter(width => width < g.photoWidth).map(width => `/images/gallery/guide-cards/${g.slug}-${width}.webp ${width}w`).concat(`${g.photo} ${g.photoWidth}w`).join(", ") : undefined}
@@ -158,7 +179,7 @@ export default async function GuidePage({params}: Props) {
    </figure>
  ))}</section>)}
  {g.checklist.length > 0 && <section className="takeaway"><h2>{labels.checklist}</h2><ul>{g.checklist.map(c=><li key={c}>{c}</li>)}</ul></section>}
- {references.length>0&&<section className="sourceList"><h2>{labels.sources}</h2><ul>{references.map(r=><li key={r.href}><a href={r.href}>{r.label}</a></li>)}</ul><p>{labels.checked} · {formattedDate}</p></section>}
+ {references.length>0&&<section className="sourceList"><h2>{labels.sources}</h2><ul>{references.map(r=><li key={r.href}><a href={r.href}>{r.label}</a></li>)}</ul><p>{labels.checked} · {checkedDate}</p></section>}
  {serviceCard && cardCopy ? <section className="guideServiceCard" aria-label={cardHeading}>
    <img src={serviceCard.src} alt={g.lang === "vi" ? serviceCard.alt : ""} width={320} height={200} loading="lazy" decoding="async" />
    <div><h2>{cardHeading}</h2><p>{cardCopy[0]}</p>

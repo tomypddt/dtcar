@@ -1952,26 +1952,29 @@
   },
   {
     "slug": "vinfast-vf-mpv-7-versus-limo-green-for-a-seven-seat-shortlist",
-    "title": "VinFast VF MPV 7 versus Limo Green for a seven-seat shortlist",
-    "description": "MPV comparison · Occupied rows / Price difference",
-    "summary": "The official price list implies a ₱140,000 starting-price difference with subscription and ₱119,000 without.",
+    "title": "VF MPV 7 vs Limo Green – 7-Seat EV Comparison",
+    "description": "Compare Philippine prices for the VinFast VF MPV 7 and Limo Green with or without a battery subscription, then check third-row access and luggage space.",
+    "summary": "The Limo Green costs less upfront. The VF MPV 7 starts ₱140,000 higher with a battery subscription or ₱119,000 higher with the battery included. If you regularly fill all seven seats, compare how your passengers reach the back row and which bags fit behind it.",
     "sections": [
       {
-        "heading": "Occupied rows",
+        "heading": "How does the battery choice affect the price?",
         "paragraphs": [
-          "The right cabin for a family trip depends on who occupies each row and where the bags go."
+          "A subscription lowers the purchase price and adds a recurring battery fee. Ask for the monthly fee at your usual mileage for each model. For an airport shuttle, count the return drive even when the car travels empty.",
+          "Buying the battery adds ₱279,000 to the VF MPV 7 starting price and ₱300,000 to the Limo Green starting price. To compare what you would spend over three years, add 36 months of quoted battery fees to each subscription offer and compare that total with the battery-included quote for the same car."
         ]
       },
       {
-        "heading": "Price difference",
+        "heading": "What fits behind the third row?",
         "paragraphs": [
-          "Ask to see the actual seating and air-conditioning arrangements for each Philippine variant. Take a luggage list and request two written offers that specify battery terms, availability and included equipment."
+          "VinFast lists 126 litres of boot space in the VF MPV 7 with all seven seats in use. Folding the third row increases that to 607 litres. If seven people are travelling, 126 litres is the figure that matters.",
+          "Bring your usual stroller or suitcases to a viewing of both cars. Leave the third row upright, load the bags and check that the tailgate closes. In the Limo Green, try the same bags in the same seating layout so you can compare the space directly."
         ]
       },
       {
-        "heading": "A case to consider",
+        "heading": "Which model should you test first?",
         "paragraphs": [
-          "If the last row is occupied on school runs, measure remaining boot space in that layout before deciding a listed passenger count meets your needs."
+          "If you run passenger transfers and want the lower upfront price, start with the Limo Green. Try a typical pickup with passengers and luggage, and ask for a written battery quote based on the distance you drive each month.",
+          "For a family that switches between carrying people and bulky items, try the VF MPV 7’s split-folding second row. Have the person who usually sits in the back try getting in and out, then check the third-row air vents from their seat. Repeat the same test in the Limo Green to decide whether the price difference is worth it for your family."
         ]
       }
     ],
@@ -1980,24 +1983,48 @@
     "lang": "en-PH",
     "enquiry": "We carry __ passengers and __ bags. Can we compare Limo Green and VF MPV 7 with __ battery terms?",
     "checklist": [
-      "Occupied rows",
-      "Price difference"
+      "Request quotes for both cars on the same battery terms and mileage.",
+      "Test third-row access and luggage space with all seven seats in use.",
+      "Check which equipment, fees and delivery date each quote includes."
     ],
     "date": "2026-11-25",
     "references": [
       {
-        "label": "Arrange a VinFast demonstration",
-        "href": "/business/vinfast-test-drive/"
-      },
-      {
         "label": "VinFast Philippines · Official price list",
         "href": "https://vinfastauto.ph/en/price-list"
+      },
+      {
+        "label": "VinFast Philippines · VF MPV 7 seating and luggage capacity",
+        "href": "https://vinfastauto.ph/en/what-makes-a-great-family-car-get-to-know-the-vinfast-mpv7"
+      },
+      {
+        "label": "Arrange a VinFast demonstration",
+        "href": "/business/vinfast-test-drive/"
       }
     ],
     "related": [
       "vinfast-mpv7-price-seven-seats-philippines",
       "limo-green-herio-green-purchase-price"
-    ]
+    ],
+    "updated": "2026-12-02",
+    "priceComparison": {
+      "caption": "Philippine starting prices for the VF MPV 7 and Limo Green",
+      "checked": "2026-12-02",
+      "models": [
+        {
+          "name": "VF MPV 7",
+          "href": "/products-services/vinfast/mpv-7/",
+          "withSubscription": "₱1,239,000",
+          "batteryIncluded": "₱1,518,000"
+        },
+        {
+          "name": "Limo Green",
+          "href": "/products-services/vinfast/limo-green/",
+          "withSubscription": "₱1,099,000",
+          "batteryIncluded": "₱1,399,000"
+        }
+      ]
+    }
   },
   {
     "slug": "herio-green-or-vf-5-plus-for-a-predictable-daily-route",
