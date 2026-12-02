@@ -12,7 +12,7 @@ async function driveRequest(env,payload){
   if(result.status===302||result.status===303){
     const next=new URL(result.headers.get('Location'),endpoint);
     if(next.origin!=='https://script.googleusercontent.com')throw Error('drive redirect');
-    result=await fetch(next,{redirect:'error',signal:AbortSignal.timeout(15000)});
+    result=await fetch(next,{redirect:'manual',signal:AbortSignal.timeout(15000)});
   }
   if(!result.ok)throw Error('drive HTTP '+result.status);
   const data=await result.json().catch(()=>{throw Error('drive response format')});
