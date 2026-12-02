@@ -412,16 +412,17 @@ const content: Guide[] = [
   },
   {
     "slug": "green-gsm-rental-guide-filipino",
-    "title": "Green GSM EV rental: pansamantalang nakahinto",
-    "description": "Alamin ang status ng Green GSM rental at kung saan magtatanong tungkol sa dati nang booking.",
+    "updated": "2026-12-02",
+    "title": "Paano magparehistro sa Green GSM EV rental",
+    "description": "Alamin kung paano magsimula ng bagong rental application sa DT Car at kung saan mag-follow up ng dati nang booking.",
     "category": "GABAY SA RENTAL",
     "service": "green-gsm-rental-pasada",
-    "summary": "Simula sa update ng 25 Nobyembre 2026, pansamantalang nakahinto ang Green GSM rental hanggang sa susunod na abiso. Walang bagong registration o deposito. Wala pang kumpirmadong petsa ng muling pagbubukas.",
+    "summary": "Bukas na ulit ang pagpaparehistro sa Green GSM rental sa DT Car. Ibigay sa rental team ang iyong lungsod at gustong petsa ng pagsisimula para makuha ang kasalukuyang listahan ng sasakyan at kondisyon ng pag-upa.",
     "sections": [
       {
         "heading": "Kung balak mo pa lang mag-apply",
         "paragraphs": [
-          "Hintayin ang opisyal na anunsyo bago magparehistro o magbayad. Magkaibang programa ang EV rental at ang pag-aaplay bilang taxi driver."
+          "I-message ang rental team ng DT Car gamit ang link sa ibaba. Itanong ang mga dokumento, presyo at lokasyon ng pagkuha ng sasakyan. Para magmaneho ng Green GSM taxi, gamitin ang hiwalay na driver application."
         ]
       },
       {
@@ -434,11 +435,11 @@ const content: Guide[] = [
     "checklist": [
       "Itago ang confirmation at resibo.",
       "Ihanda ang reference ng dati mong booking.",
-      "Hintayin ang opisyal na abiso."
+      "Humingi ng nakasulat na kondisyon bago magbayad."
     ],
     "references": [
       {
-        "label": "Status ng Green GSM rental sa DT Car",
+        "label": "Magparehistro sa Green GSM rental sa DT Car",
         "href": "/business/green-gsm-rental-pasada/"
       }
     ],

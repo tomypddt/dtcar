@@ -31,7 +31,7 @@ export const businessPhotoStories: Partial<Record<string, PhotoStory>> = {
   },
   "green-gsm-driver-application": {
     "title": "Green GSM fleet archive",
-    "intro": "These photographs show earlier fleet activity. For an existing application, use the contact on your appointment confirmation.",
+    "intro": "These photographs show earlier fleet activity. Contact driver recruitment to check the intake for your area.",
     "photos": [
       {
         "src": "/images/editorial/green-gsm-driver-interview-preparation.webp",
@@ -51,7 +51,7 @@ export const businessPhotoStories: Partial<Record<string, PhotoStory>> = {
   },
   "green-gsm-rental-pasada": {
     "title": "Vehicles from the fleet archive",
-    "intro": "Past fleet photographs are shown for reference. Check the programme status above before making arrangements.",
+    "intro": "These photographs show earlier fleet activity. Contact the rental team for current vehicle availability.",
     "photos": [
       {
         "src": "/images/editorial/guide-photos/dtcar-8590123be562aa75ca.webp",

@@ -25,12 +25,9 @@ const canonicalGuideReferences: Readonly<Record<string, string>> = {
   "/vi/tu-van-bang-lai-philippines/": "/guides/nguoi-viet-da-co-bang-lai-muon-hoi-thu-tuc-o-philippines-bat-dau-tu-dau/",
   "/business/ads/tu-van-bang-lai/": "/guides/nguoi-viet-da-co-bang-lai-muon-hoi-thu-tuc-o-philippines-bat-dau-tu-dau/",
 };
-function closedGuideDescription(g: typeof guides[number]) {
- return g.service.startsWith("green-gsm-") ? (g.lang === "fil-PH" ? "Sarado ang pampublikong intake ng DT Car. " : "DT Car public intake is closed. ") + g.description : g.description;
-}
 export async function generateMetadata({params}: Props) {
  const g = getGuide((await params).slug);
- return pageMetadata({path: guidePath(g.slug), title: guideSearchTitles[g.slug] ?? g.title + " | DT Car", description:closedGuideDescription(g), languages:guideAlternates(g.slug), image:g.photo, published:g.date, locale:guideLocale(g.lang)});
+ return pageMetadata({path: guidePath(g.slug), title: guideSearchTitles[g.slug] ?? g.title + " | DT Car", description:g.description, languages:guideAlternates(g.slug), image:g.photo, published:g.date, locale:guideLocale(g.lang)});
 }
 type GuideServiceCard = {label:string;href:string;src:string;alt:string;kind:string};
 const guideServiceBySlug = guideServiceCards as Record<string, GuideServiceCard>;
@@ -65,8 +62,11 @@ export default async function GuidePage({params}: Props) {
    travel:"tour-philippines", "driving-lessons":"hoc-lai-xe", licence:"tu-van-bang-lai"
  };
  const landing = adLandings.find(page => page.slug === landingSlugs[g.service]);
- const closed = g.service === "green-gsm-driver-application" || g.service === "green-gsm-rental-pasada";
- const status = g.lang === "fil-PH" ? "Sarado ang pampublikong recruitment at pagpaparehistro sa rental sa DT Car. Para sa naunang aplikasyon, gamitin ang contact sa iyong kumpirmasyon." : "DT Car has closed public driver recruitment and rental registrations. For an existing case, use the contact on your original confirmation.";
+ const isGsmProgramme = g.service === "green-gsm-driver-application" || g.service === "green-gsm-rental-pasada";
+ const gsmActionLabels = g.lang === "fil-PH"
+   ? { rental: "Magparehistro sa GSM rental", driver: "Mag-apply bilang Green GSM driver" }
+   : { rental: "Start a GSM rental enquiry", driver: "Apply to drive a Green GSM taxi" };
+ const gsmActionLabel = g.service === "green-gsm-rental-pasada" ? gsmActionLabels.rental : gsmActionLabels.driver;
  const filipinoDriverApplication = g.lang === "fil-PH" && g.service === "green-gsm-driver-application";
  const isTravel = g.service === "travel";
  const displayCategory=isTravel?"DU LỊCH PHILIPPINES":g.category;
@@ -89,9 +89,7 @@ export default async function GuidePage({params}: Props) {
  const direct = g.related.map(slug => guides.find(other => other.slug === slug)).filter(other => other !== undefined);
  const related = [...direct, ...guides.filter(other => other.related.includes(g.slug) && !g.related.includes(other.slug))].slice(0, 6);
  const illustrationCredit = ({vi:"Ảnh minh họa do AI tạo · DT Car", "fil-PH":"Larawang likha ng AI · DT Car", "zh-Hans":"AI 插图 · DT Car", ko:"AI 제작 일러스트 · DT Car"} as Record<string, string>)[g.lang] ?? "AI-generated illustration · DT Car";
- const references = g.references.filter(reference =>
-   !closed || !/m\.me|platform\.greengsm|facebook\.com/.test(reference.href)
- ).flatMap(reference => {
+ const references = g.references.flatMap(reference => {
    const href = reference.href;
    const localHref = href.startsWith(origin + "/") ? href.slice(origin.length) : href;
    const canonical = canonicalGuideReferences[localHref.endsWith('/') ? localHref : localHref + '/'];
@@ -111,8 +109,8 @@ export default async function GuidePage({params}: Props) {
        "@type": "Article",
        "@id": url + "#article",
        headline: g.title,
-       description: closedGuideDescription(g),
-       abstract: closed ? status : g.summary,
+       description: g.description,
+       abstract: g.summary,
        articleSection: displayCategory,
        mainEntityOfPage: { "@type": "WebPage", "@id": url },
        url,
@@ -140,7 +138,7 @@ export default async function GuidePage({params}: Props) {
  <nav className="guideCrumbs" aria-label={isTravel?"Đường dẫn":"Breadcrumb"}><Link href="/">{labels.home}</Link><span>/</span><Link href="/guides/">{labels.guides}</Link><span>/</span><span>{displayCategory}</span></nav>
  <header className="knowledgeHead"><p className="eyebrow">{displayCategory}</p><h1>{g.title}</h1><p>{g.description}</p><small>DT Car · <time dateTime={g.date}>{formattedDate}</time></small></header>
  <div className="guideLayout"><div className="guideContent">
- <aside id="quick-answer" className="answerBox"><strong>{labels.quick}</strong><p>{closed ? status : g.summary}</p></aside>
+ <aside id="quick-answer" className="answerBox"><strong>{labels.quick}</strong><p>{g.summary}</p></aside>
  {g.priceComparison && (
    <div className="guideTableWrap">
      <table className="guideTable" style={{ minWidth: 0 }}>
@@ -168,8 +166,7 @@ export default async function GuidePage({params}: Props) {
    {!g.photoSource && g.photoCredit && <figcaption>{g.photoCredit}</figcaption>}
    {g.photoKind === "illustration" && <figcaption>{illustrationCredit}</figcaption>}
  </figure>
- {!closed && g.enquiry && <SalesEnquiry initialMessage={g.enquiry} topic={g.title} vietnamese={g.lang === "vi"} team={isTravel ? "DT Tour" : "DT Car"} messenger={enquiryLink} buttonLabel={salesLabel} service={g.service} />}
- {closed && <p><strong>{g.lang === "fil-PH" ? "Makasaysayang gabay · Dating proseso bago isinara ang intake" : "Archive · The sections below describe the previous programme"}</strong></p>}
+ {!isGsmProgramme && g.enquiry && <SalesEnquiry initialMessage={g.enquiry} topic={g.title} vietnamese={g.lang === "vi"} team={isTravel ? "DT Tour" : "DT Car"} messenger={enquiryLink} buttonLabel={salesLabel} service={g.service} />}
  <nav className="articleContents" aria-label={labels.contents}><strong>{labels.contents}</strong><ol>{g.sections.map((s,i)=><li key={s.heading}><a href={'#section-'+i}>{s.heading}</a></li>)}</ol></nav>
 
  {g.sections.map((s,i)=><section id={'section-'+i} key={s.heading}><h2>{s.heading}</h2>{s.paragraphs.map(p=><p key={p}>{p}</p>)}{photoAtSection.filter(item => item.section === i).map(({ photo }) => (
@@ -184,7 +181,7 @@ export default async function GuidePage({params}: Props) {
    <img src={serviceCard.src} alt={g.lang === "vi" ? serviceCard.alt : ""} width={320} height={200} loading="lazy" decoding="async" />
    <div><h2>{cardHeading}</h2><p>{cardCopy[0]}</p>
    <a className="guideAction" href={serviceCard.href} data-enquiry-service={serviceCard.kind === "driving" ? g.service : undefined}>{cardCopy[1]} →</a></div>
- </section> : <section><h2>{labels.next}</h2>{!closed && !g.enquiry && actionText && <p>{actionText}</p>}<a className="guideAction" href={closed ? servicePath(g.service) : g.enquiry ? enquiryLink : action.href} data-enquiry-service={g.enquiry ? g.service : undefined}>{closed ? (g.lang === "fil-PH" ? "Tingnan ang kasalukuyang status" : "Check current programme status") : g.enquiry ? salesLabel : action.label} →</a></section>}
+ </section> : <section><h2>{labels.next}</h2>{!isGsmProgramme && !g.enquiry && actionText && <p>{actionText}</p>}<a className="guideAction" href={isGsmProgramme ? servicePath(g.service) : g.enquiry ? enquiryLink : action.href} data-enquiry-service={g.enquiry ? g.service : undefined}>{isGsmProgramme ? gsmActionLabel : g.enquiry ? salesLabel : action.label} →</a></section>}
  </div><aside className="guideAside"><h2>{labels.services}</h2><ul>{landing && (!isTravel || g.lang === "vi") && <li><Link href={adPath(landing.slug)} lang={landing.lang}>{landing.label}</Link></li>}{isTravel && g.lang !== "vi" && <li><Link href="/travel/">{labels.travel}</Link></li>}{service&&<li><Link href={servicePath(service.slug)}>{service.name}</Link></li>}<li><Link href="/contact/">{labels.contact}</Link></li>{(isCalculator || g.service.includes("vinfast") || g.service.includes("charging")) && <li><Link href="/tools/ev-cost-calculator/">{labels.calculator}</Link></li>}<li><Link href="/guides/">{labels.guides}</Link></li></ul>{related.length>0&&<div><strong>{labels.related}</strong>{related.map(r=><Link key={r.slug} prefetch={false} href={guidePath(r.slug)}>{r.title}</Link>)}</div>}<div><strong>{labels.about}</strong><p>DT Car · <Link href="/editorial-policy/">{labels.policy}</Link></p></div></aside></div>
  </article></SubPage>
 }
