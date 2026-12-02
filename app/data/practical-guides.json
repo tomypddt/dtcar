@@ -1487,7 +1487,7 @@
     "category": "DRIVER GUIDE",
     "service": "green-gsm-driver-application",
     "photo": "/images/web/gsm-fleet.webp",
-    "summary": "Prepare a concise driving history and ask recruitment to confirm the current interview location, time and document list. Green GSM’s published process includes an in-person interview and driving assessment.",
+    "summary": "The DT Car recruitment guide starts with a confirmed interview, then a drug test and drive test, classroom training and on-the-job training. Ask Driver Recruitment Network which appointment you have before travelling with your documents.",
     "sections": [
       {
         "heading": "Practise describing one actual shift",
@@ -1498,7 +1498,8 @@
       {
         "heading": "Before leaving home",
         "paragraphs": [
-          "Check the latest official visit instructions, your licence validity and the contact for a schedule change. Ask whether the driving assessment will take place on the same day. Save the confirmation so you can show the details at the correct entrance. If you miss the appointment, request a new slot through the same channel."
+          "Check the latest official visit instructions, your licence validity and the contact for a schedule change. Ask whether the driving assessment will take place on the same day. Save the confirmation so you can show the details at the correct entrance. If you miss the appointment, request a new slot through the same channel.",
+          "The June checklist asks for two back-to-back copies of your licence with three signatures. It also lists NBI clearance, or police clearance while the NBI is pending. Request the full document list for your appointment and confirm whether originals will be checked that day."
         ]
       }
     ],
@@ -1509,6 +1510,10 @@
     ],
     "references": [
       {
+        "label": "Driver Recruitment Network · driver opportunity, 16 Nov 2026",
+        "href": "https://www.facebook.com/61591407076129/posts/122138803941380235/"
+      },
+      {
         "label": "Green GSM Philippines · driver recruitment",
         "href": "https://www.greengsm.ph/en/driver-car"
       }
@@ -1518,7 +1523,8 @@
       "green-gsm-driver-application-guide",
       "green-gsm-income-offer-questions"
     ],
-    "date": "2026-11-25"
+    "date": "2026-11-25",
+    "updated": "2026-12-03"
   },
   {
     "slug": "green-gsm-income-offer-questions",
@@ -1527,12 +1533,13 @@
     "category": "DRIVER GUIDE",
     "service": "green-gsm-driver-application",
     "photo": "/images/web/gsm-fleet.webp",
-    "summary": "Green GSM advertises potential income on its recruitment page. Ask the recruiter for the breakdown that applies to your particular arrangement, depot and shift before treating any advertised maximum as a personal budget.",
+    "summary": "The 10 June 2026 recruitment guide describes daily base pay, performance incentives and twice-monthly payouts. A 16 November Driver Recruitment Network post advertised earning potential. Ask for the current base, qualifying targets and payout dates for your assigned depot.",
     "sections": [
       {
-        "heading": "Separate each component",
+        "heading": "How to read a monthly income figure",
         "paragraphs": [
-          "Request the guaranteed amount, if any, the variable components, eligibility conditions and payment frequency in writing. Ask for one illustrative ordinary week and what changes if a shift is missed. If an incentive is mentioned, check whether it is a one-off or recurring payment and who verifies qualification."
+          "The November recruitment programme described ₱50,000 as a conditional gross amount for new drivers. Its stated conditions included more than 16 trips per day, acceptance and completion rates both above 90%, and at least 26 active days in the month. Check which scheme applies to your intake and ask when the conditional part reaches the wallet.",
+          "Driver Recruitment Network’s 16 November post described up to ₱70,000 per month as an estimate. The post and the incentive schedule describe different figures. Do not add the amounts or use an advertising maximum as your expected take-home pay."
         ]
       },
       {
@@ -1549,6 +1556,10 @@
     ],
     "references": [
       {
+        "label": "Driver Recruitment Network · driver opportunity, 16 Nov 2026",
+        "href": "https://www.facebook.com/61591407076129/posts/122138803941380235/"
+      },
+      {
         "label": "Green GSM Philippines · driver recruitment",
         "href": "https://www.greengsm.ph/en/driver-car"
       }
@@ -1558,7 +1569,8 @@
       "green-gsm-driver-application-guide",
       "green-gsm-rental-parking-photo"
     ],
-    "date": "2026-11-25"
+    "date": "2026-11-25",
+    "updated": "2026-12-03"
   },
   {
     "slug": "green-gsm-rental-parking-photo",
@@ -1567,7 +1579,7 @@
     "category": "DRIVER GUIDE",
     "service": "green-gsm-rental-pasada",
     "photo": "/images/web/gsm-fleet.webp",
-    "summary": "Bago magpadala ng litrato, itanong sa rental team kung anong detalye ang kailangan para sa kasalukuyang application. Ipakita ang aktuwal na puwesto at ang daan papasok nang malinaw.",
+    "summary": "Kasama ang mga larawan ng parking sa checklist na inilathala ng TNVS Car Rental noong 24 Oktubre 2026. Ipakita ang mismong puwesto at pasukan. Hingin sa rental team ang channel para sa larawan, lalo na kung kasama sa application ang patunay ng kakayahang pinansyal.",
     "sections": [
       {
         "heading": "Kunan ang puwesto sa normal na gamit nito",
@@ -1589,8 +1601,8 @@
     ],
     "references": [
       {
-        "label": "DT Car · Green GSM EV rental",
-        "href": "/business/green-gsm-rental-pasada/"
+        "label": "TNVS Car Rental · model rates and documents, 24 Oct 2026",
+        "href": "https://www.facebook.com/61595874147900/posts/122095007301529138/"
       }
     ],
     "lang": "fil-PH",
@@ -1598,7 +1610,8 @@
       "green-gsm-rental-guide-filipino",
       "ev-rental-daily-budget"
     ],
-    "date": "2026-11-25"
+    "date": "2026-11-25",
+    "updated": "2026-12-03"
   },
   {
     "slug": "manila-maiche-zhongwen-yugu",
@@ -2239,7 +2252,7 @@
     "photo": "/images/web/gsm-fleet.webp",
     "lang": "fil-PH",
     "date": "2026-11-25",
-    "summary": "Mag-reply sa parehong recruitment conversation at banggitin ang orihinal na depot, araw at oras. Humiling ng bagong slot at hintayin ang kumpirmasyon bago bumiyahe.",
+    "summary": "Ang unang hakbang sa Driver Recruitment Program ay kumpirmadong interview appointment. Kung hindi ka nakaabot, ibigay sa Driver Recruitment Network ang orihinal na depot at oras at humiling ng bagong slot. Hintayin ang kumpirmasyon bago pumunta para sa interview o alinmang test.",
     "sections": [
       {
         "heading": "Puwedeng kopyahing mensahe",
@@ -2264,10 +2277,15 @@
     ],
     "references": [
       {
+        "label": "Driver Recruitment Network · driver opportunity, 16 Nov 2026",
+        "href": "https://www.facebook.com/61591407076129/posts/122138803941380235/"
+      },
+      {
         "href": "https://www.greengsm.ph/driver-car",
         "label": "Opisyal na recruitment page ng Green GSM"
       }
-    ]
+    ],
+    "updated": "2026-12-03"
   },
   {
     "slug": "ev-rental-mahinang-pasada-budget",
@@ -2278,12 +2296,12 @@
     "photo": "/images/web/limo-green.webp",
     "lang": "fil-PH",
     "date": "2026-11-25",
-    "summary": "Gumawa ng magkahiwalay na budget para sa normal na araw at mahinang araw. Isama ang singil sa rental ayon sa aktuwal na kasunduan, enerhiya, parking at iba pang gastos na ikaw ang magbabayad.",
+    "summary": "Magkahiwalay ang upa at daily security deposit sa mga rate ng TNVS Car Rental. Parehong lumalabas na cash kahit mahina ang pasada. Gamitin ang kasalukuyang rate ng unit mo, at ibawas ang dalawang bahagi nang isang beses lang.",
     "sections": [
       {
-        "heading": "Halimbawang computation",
+        "heading": "Halimbawang kuwenta sa mahinang araw",
         "paragraphs": [
-          "Kung ₱2,000 ang pasok na pamasahe at ₱1,300 ang kabuuang gastos sa araw na iyon, ₱700 ang natitira bago ang iba pang obligasyon. Kung bumaba sa ₱1,400 ang pamasahe pero pareho pa rin ang gastos, ₱100 na lang ang natitira. Hindi ito opisyal na rate o kita ng Green GSM."
+          "Halimbawa, may payout kang ₱1,400 mula sa platform. Sa Herio rate ng gabay noong 11 Nobyembre 2026, ₱1,040 ang upa at ₱190 ang security contribution. May ₱170 pang natitira bago ang parking at iba pang gastos. Sa lumang ₱1,300 total noong 24 Oktubre, ₱100 ang matitira sa parehong payout. Para sa sarili mong budget, ipalit ang aktuwal na payout at ang rate sa pinirmahan mong kasunduan."
         ]
       },
       {
@@ -2303,10 +2321,11 @@
     ],
     "references": [
       {
-        "href": "/business/green-gsm-rental-pasada/",
-        "label": "DT Car · Impormasyon sa serbisyo"
+        "label": "TNVS Car Rental · model rates and documents, 24 Oct 2026",
+        "href": "https://www.facebook.com/61595874147900/posts/122095007301529138/"
       }
-    ]
+    ],
+    "updated": "2026-12-03"
   },
   {
     "slug": "vinfast-vf3-magkano-filipino",

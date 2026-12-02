@@ -9361,13 +9361,13 @@
     ]
   },
   "green-gsm-driver-non-pro-license": {
-    "src": "/images/collection/13119.webp",
-    "width": 1500,
-    "height": 1181,
+    "src": "/images/editorial/guide-photos/dtcar-8590123be562aa75ca.webp",
+    "width": 744,
+    "height": 960,
     "kind": "photo",
-    "alt": "Si Lisa Dong sa tabi ng berdeng electric taxi na may roof sign.",
-    "credit": "Larawan mula sa DT Car · Green GSM taxi",
-    "source": "https://www.facebook.com/photo/?fbid=122170406510747133&set=pb.61572413993211.-2207520000"
+    "alt": "Mga hanay ng electric taxi na nakaparada sa depot.",
+    "source": "https://www.facebook.com/photo.php?fbid=122105618289380235",
+    "credit": "DT Car · larawan ng Green GSM fleet"
   },
   "green-gsm-driver-depot-metro-manila": {
     "src": "/images/editorial/green-gsm-driver-recruitment-archive.webp",
@@ -9388,13 +9388,13 @@
     "source": "/news/gsm-10000-vehicle-technology-rollout/"
   },
   "green-gsm-onboarding-medical-drug-test-support": {
-    "src": "/images/collection/01912.webp",
-    "width": 960,
-    "height": 1440,
+    "src": "/images/editorial/facebook-refresh/ev-fleet-pilot-driver-log-photo.webp",
+    "width": 1200,
+    "height": 799,
     "kind": "photo",
-    "alt": "Lisa Dong at the Green GSM Philippines launch display.",
-    "credit": "DT Car · Green GSM launch archive",
-    "source": "https://www.facebook.com/photo/?fbid=574870732325602"
+    "alt": "Turquoise electric taxis parked together in the Green GSM fleet.",
+    "source": "https://www.facebook.com/photo.php?fbid=1230054785553485",
+    "credit": "DT Car · Green GSM fleet archive"
   },
   "green-gsm-application-experienced-tnvs-driver": {
     "src": "/images/story-showroom.jpeg",
@@ -9406,22 +9406,22 @@
     "source": "/news/vinfast-car-owners-event/"
   },
   "green-gsm-boundary-hulog-rent-to-own": {
-    "src": "/images/collection/01911.webp",
-    "width": 960,
-    "height": 1440,
+    "src": "/images/editorial/guide-photos/dtc-img-05135.webp",
+    "width": 900,
+    "height": 1200,
     "kind": "photo",
-    "alt": "Si Lisa Dong sa pagitan ng mga nakaparadang electric taxi.",
-    "credit": "DT Car · larawan ng mga sasakyan",
-    "source": "https://www.facebook.com/photo/?fbid=574870708992271"
+    "alt": "Dalawang hanay ng berdeng electric taxi sa paradahan.",
+    "source": "https://www.facebook.com/photo/?fbid=122136750536747133",
+    "credit": "DT Car · larawan ng Green GSM fleet"
   },
   "green-gsm-rental-deposit-wallet-deductions": {
-    "src": "/images/3DD3712B-4470-467B-9924-8B588C36DFBE.jpeg",
-    "width": 1536,
-    "height": 1024,
+    "src": "/images/editorial/facebook-refresh/a-vinfast-fleet-quote-for-staggered-deliveries-photo.webp",
+    "width": 1200,
+    "height": 675,
     "kind": "photo",
-    "alt": "Dalawang kinatawan sa mesa na may dokumento at karatulang DT Car.",
-    "credit": "DT Car · larawan sa pagpirma ng kasunduan",
-    "source": "/editorial-policy/"
+    "alt": "Mga electric taxi na nakahanay sa paradahan.",
+    "source": "https://www.facebook.com/photo.php?fbid=122182999538747133",
+    "credit": "DT Car · larawan ng Green GSM fleet"
   },
   "green-gsm-rental-early-return-settlement": {
     "src": "/images/editorial/vinfast-for-a-business-with-seasonal-mileage-peaks-cover.webp",
@@ -9433,13 +9433,13 @@
     "credit": "DT Car · electric vehicle cabin"
   },
   "green-gsm-rental-for-grab-tnvs-eligibility": {
-    "src": "/images/gsm-launch.jpeg",
-    "width": 1536,
-    "height": 1067,
+    "src": "/images/editorial/electric-fleet-spare-vehicle-planning.webp",
+    "width": 1200,
+    "height": 800,
     "kind": "photo",
-    "alt": "Representatives at a Philippine electric-mobility event attended by DT Car.",
-    "credit": "DT Car event archive",
-    "source": "/news/gsm-10000-vehicle-technology-rollout/"
+    "alt": "Electric taxis travelling along a curved road.",
+    "source": "https://www.facebook.com/photo.php?fbid=122106484071380235",
+    "credit": "DT Car · Green GSM fleet archive"
   },
   "green-gsm-rental-repair-downtime": {
     "src": "/images/refresh/workshop.webp",
@@ -9489,12 +9489,12 @@
     }
   },
   "green-gsm-tnvs-rental-handover-checklist": {
-    "src": "/images/story-handover.jpeg",
+    "src": "/images/story-gsm-fleet.jpeg",
     "width": 1536,
-    "height": 1056,
+    "height": 1152,
     "kind": "photo",
-    "alt": "Dalawang tao sa isang vehicle handover na may hawak na malaking simbolikong susi.",
-    "credit": "DT Car · larawan sa isang vehicle handover",
-    "source": "/news/vinfast-sales-and-customer-handover/"
+    "alt": "Mga sasakyan ng Green GSM fleet sa iisang lugar.",
+    "source": "https://www.facebook.com/photo/?fbid=122127642206953146",
+    "credit": "DT Car · larawan ng Green GSM fleet"
   }
 }

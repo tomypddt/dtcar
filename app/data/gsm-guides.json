@@ -2,15 +2,15 @@
   {
     "slug": "green-gsm-driver-non-pro-license",
     "title": "Pwede bang mag-apply sa Green GSM kung non-pro ang lisensya?",
-    "description": "Alamin kung anong lisensya ang hinihingi sa taxi driver application at ano ang puwedeng itanong habang inaasikaso ang professional license.",
+    "description": "Puwedeng simulan ang Green GSM application gamit ang non-pro. Alamin kung kailan kailangan ang professional license, sino ang magbabayad sa upgrade at saan magpapasuri.",
     "category": "GREEN GSM DRIVERS",
     "service": "green-gsm-driver-application",
-    "summary": "Kailangan ng valid na Philippine professional driver’s license para sa Green GSM taxi driver role. Kung non-professional pa ang hawak mo, puwede kang magtanong sa recruitment kung kailan ka dapat magsumite kapag updated na ang lisensya mo.",
+    "summary": "Oo. Ayon sa Driver Recruitment Program ng 10 Hunyo 2026, puwedeng simulan ang pagproseso kung non-professional ang lisensya mo. Kailangan ang professional driver’s license bago pumirma ng kontrata. Sagot ng aplikante ang gastos sa pag-upgrade.",
     "sections": [
       {
-        "heading": "Tingnan ang hawak mong lisensya",
+        "heading": "Kailan kailangan ang professional license?",
         "paragraphs": [
-          "Basahin ang uri at expiry date sa mismong lisensya. Magkaiba ang sitwasyon ng may non-pro, may expired na professional license, at may valid na professional license. Sabihin kung alin ang sa iyo para makapagbigay ang recruiter ng angkop na susunod na hakbang."
+          "Sabihin sa Driver Recruitment Network kung valid pa ang non-pro mo at kung kailan mo inaasahang makukuha ang professional license. Puwedeng magsimula ang screening habang inaasikaso ang upgrade. Bago pumirma, kailangang maipakita ang professional license. Ayon sa recruitment guide, walang reimbursement para sa upgrade."
         ]
       },
       {
@@ -33,6 +33,10 @@
     ],
     "references": [
       {
+        "label": "Driver Recruitment Network · driver opportunity, 16 Nov 2026",
+        "href": "https://www.facebook.com/61591407076129/posts/122138803941380235/"
+      },
+      {
         "label": "Green GSM Philippines · impormasyon para sa aplikante",
         "href": "https://www.greengsm.ph/driver-car"
       },
@@ -51,7 +55,8 @@
       "green-gsm-onboarding-medical-drug-test-support",
       "paano-mag-apply-green-gsm-taxi-driver"
     ],
-    "date": "2026-12-02"
+    "date": "2026-12-02",
+    "updated": "2026-12-03"
   },
   {
     "slug": "green-gsm-driver-depot-metro-manila",
@@ -59,7 +64,7 @@
     "description": "Ihambing ang mga depot na nakalista para sa Metro Manila at kalapit na lugar, at alamin kung saan kukumpirmahin ang interview bago bumiyahe.",
     "category": "GREEN GSM DRIVERS",
     "service": "green-gsm-driver-application",
-    "summary": "Ibigay sa DT Car recruitment ang pinanggagalingan mong barangay at ang araw na puwede ka. May ilang depot sa opisyal na listahan ng Green GSM. Ang mahalagang makuha ay ang eksaktong venue at oras para sa sarili mong application.",
+    "summary": "Hingin muna sa Driver Recruitment Network ang kumpirmadong lugar at oras ng interview. Sa Driver Recruitment Program, nauuna ang interview sa drug test, driving test at training. Sabihin kung aling hakbang ang nakatakda sa iyo para tama ang depot na pupuntahan.",
     "sections": [
       {
         "heading": "Pumili ng posibleng ruta",
@@ -87,6 +92,10 @@
     ],
     "references": [
       {
+        "label": "Driver Recruitment Network · driver opportunity, 16 Nov 2026",
+        "href": "https://www.facebook.com/61591407076129/posts/122138803941380235/"
+      },
+      {
         "label": "Green GSM Philippines · driver requirements and depot directory",
         "href": "https://www.greengsm.ph/en/driver-car"
       },
@@ -101,7 +110,8 @@
       "green-gsm-driver-relocation-from-province",
       "green-gsm-driver-interview-preparation"
     ],
-    "date": "2026-12-02"
+    "date": "2026-12-02",
+    "updated": "2026-12-03"
   },
   {
     "slug": "green-gsm-driver-relocation-from-province",
@@ -109,7 +119,7 @@
     "description": "Ask about the assigned depot, reporting date, housing arrangements and relocation support before moving for a Green GSM taxi driver role.",
     "category": "GREEN GSM DRIVERS",
     "service": "green-gsm-driver-application",
-    "summary": "Green GSM lists a relocation route for driver applicants. Before booking a one-way trip, get the destination depot, your application stage and the timing of any support in writing. A relocation enquiry is a reasonable first step while you are still in your home province.",
+    "summary": "Applying from outside Metro Manila? The DT Car recruitment guide starts with a confirmed interview, followed by testing and training. Give Driver Recruitment Network your home province and earliest travel date. Ask which appointment requires travel and whether relocation support applies to your intake.",
     "sections": [
       {
         "heading": "Work out the cost before the first shift",
@@ -118,9 +128,9 @@
         ]
       },
       {
-        "heading": "Ask when support becomes payable",
+        "heading": "Find out when support would reach you",
         "paragraphs": [
-          "Green GSM’s driver page describes conditional relocation support. Ask recruitment which cities and applicants qualify, how a month is counted and when the first payment is released. If you have to pay for a room before then, keep it in your own cash estimate until you receive written confirmation."
+          "The national Green GSM driver page describes a relocation benefit subject to location and eligibility. The recruitment checklist does not promise housing or travel money to every applicant. Ask for the covered expenses, timing and amount for your assigned depot before committing to a room or a ticket."
         ]
       },
       {
@@ -137,6 +147,10 @@
     ],
     "references": [
       {
+        "label": "Driver Recruitment Network · driver opportunity, 16 Nov 2026",
+        "href": "https://www.facebook.com/61591407076129/posts/122138803941380235/"
+      },
+      {
         "label": "Green GSM Philippines · driver requirements and depot directory",
         "href": "https://www.greengsm.ph/en/driver-car"
       },
@@ -151,7 +165,8 @@
       "green-gsm-application-experienced-tnvs-driver",
       "green-gsm-income-offer-questions"
     ],
-    "date": "2026-12-02"
+    "date": "2026-12-02",
+    "updated": "2026-12-03"
   },
   {
     "slug": "green-gsm-onboarding-medical-drug-test-support",
@@ -159,7 +174,7 @@
     "description": "Find out what to ask the recruiter about clinic instructions, receipts and reimbursement before paying for driver onboarding tests.",
     "category": "GREEN GSM DRIVERS",
     "service": "green-gsm-driver-application",
-    "summary": "Green GSM’s Philippine driver page mentions support for medical and drug test clearance, subject to conditions. Ask the recruitment team to confirm the accepted clinic, which tests to book and how support is paid for your application.",
+    "summary": "The 10 June Driver Recruitment Program lists original medical and drug-test results and names Hi-Precision on its onboarding checklist. The published sequence puts the drug test and driving test after interview confirmation. Ask Driver Recruitment Network for your depot’s clinic instructions before paying.",
     "sections": [
       {
         "heading": "Before booking a clinic",
@@ -168,9 +183,9 @@
         ]
       },
       {
-        "heading": "Before paying",
+        "heading": "Get the payment instructions before the visit",
         "paragraphs": [
-          "Request the current support limit and check whether the clinic bills the programme or you pay and claim later. Ask what name should appear on the receipt, who receives it and how long you have to submit it. Keep a copy of both the instruction and the itemised receipt."
+          "Green GSM lists conditional support for medical and drug-test clearance. Ask whether the depot issues a clinic referral, whether you pay first and which receipt is required. If you already have results, send the test date and clinic name privately and ask whether the depot will accept them."
         ]
       },
       {
@@ -187,6 +202,10 @@
     ],
     "references": [
       {
+        "label": "Driver Recruitment Network · driver opportunity, 16 Nov 2026",
+        "href": "https://www.facebook.com/61591407076129/posts/122138803941380235/"
+      },
+      {
         "label": "Green GSM Philippines · driver requirements and depot directory",
         "href": "https://www.greengsm.ph/en/driver-car"
       }
@@ -197,7 +216,8 @@
       "green-gsm-driver-depot-metro-manila",
       "green-gsm-driver-interview-preparation"
     ],
-    "date": "2026-12-02"
+    "date": "2026-12-02",
+    "updated": "2026-12-03"
   },
   {
     "slug": "green-gsm-application-experienced-tnvs-driver",
@@ -205,7 +225,7 @@
     "description": "Gabay para sa dating o aktibong TNVS driver na gustong lumipat sa Green GSM taxi at magtanong tungkol sa qualifying milestones.",
     "category": "GREEN GSM DRIVERS",
     "service": "green-gsm-driver-application",
-    "summary": "May hiwalay na TNVS option sa recruitment portal ng Green GSM. Kung may ride-hailing experience ka at gusto mong maging taxi driver, sabihin iyon sa recruitment para maituro nila ang application route at ang katibayang kailangan para sa iyong batch.",
+    "summary": "Sa recruitment guide ng 10 Hunyo, ang aplikanteng 56–60 ay kailangang may hindi bababa sa isang taon ng four-wheel TNVS driving experience at makapagpakita ng app screen o opisyal na patunay. Ibigay sa Driver Recruitment Network ang tagal ng experience at lungsod mo para makumpirma ang patakaran ng kasalukuyang batch.",
     "sections": [
       {
         "heading": "Ilarawan ang aktuwal mong experience",
@@ -220,9 +240,9 @@
         ]
       },
       {
-        "heading": "Ipakumpirma ang bawat milestone",
+        "heading": "Ano ang susunod pagkatapos ng screening?",
         "paragraphs": [
-          "May binabanggit na qualifying milestones ang opisyal na driver page. Hingin ang kasalukuyang detalye para sa iyong depot: ano ang kailangang makumpleto, mula kailan binibilang, at kailan makikita ang bayad. Kung may umiiral kang kasunduan sa dating operator, tingnan din ang sarili mong turnover date bago pumili ng start date."
+          "Sa recruitment guide, may drug test at driving test, classroom training at on-the-job training bago pirmahan ang kontrata at iabot ang sasakyan. Hindi awtomatikong nalalaktawan ang mga hakbang dahil may TNVS experience. Kung may incentive na kasama sa offer mo, hingin ang mga kondisyon at petsa ng bayad."
         ]
       }
     ],
@@ -232,6 +252,10 @@
       "Milestones at payout dates"
     ],
     "references": [
+      {
+        "label": "Driver Recruitment Network · driver opportunity, 16 Nov 2026",
+        "href": "https://www.facebook.com/61591407076129/posts/122138803941380235/"
+      },
       {
         "label": "Green GSM · Ka-Green, TNVS and relocation application routes",
         "href": "https://driver.greengsm.ph/"
@@ -247,7 +271,8 @@
       "green-gsm-income-offer-questions",
       "paano-mag-apply-green-gsm-taxi-driver"
     ],
-    "date": "2026-12-02"
+    "date": "2026-12-02",
+    "updated": "2026-12-03"
   },
   {
     "slug": "green-gsm-boundary-hulog-rent-to-own",
@@ -255,40 +280,40 @@
     "description": "Alamin kung ordinaryong upa, upa na may buyout, o lease-to-own ang alok sa iyo para sa TNVS. Tingnan kung paano at kailan lilipat ang pagmamay-ari.",
     "category": "GREEN GSM RENTAL",
     "service": "green-gsm-rental-pasada",
-    "summary": "Kung ang hanap mo ay rent-to-own, hingin ang nakasulat na kondisyon ng paglipat ng ownership. Sa rental programme na inilathala ng Green GSM, may opsiyong bilhin ang unit batay sa residual value. May hiwalay ding lease-to-own na ipinapakita sa mga model page.",
+    "summary": "Limang taon ang rental na inilarawan ng TNVS Car Rental. Pagkatapos ng ikalimang taon, maaaring mag-alok ang GSM na bilhin mo ang unit sa presyong ibibigay nito. Ang pagbabayad ng upa at security deposit ay hindi awtomatikong naglilipat ng pagmamay-ari.",
     "sections": [
       {
-        "heading": "Ano ang binabayaran ng boundary?",
+        "heading": "Saan napupunta ang hulog?",
         "paragraphs": [
-          "Sa quote, hanapin ang magkakahiwalay na linya para sa upa, deposito at anumang halagang ikinakaltas sa presyo ng unit. Posibleng pareho ang tawag na “hulog” sa usapan pero iba ang gamit sa kontrata. Ipaturo kung aling bayad ang ibabawas sa halagang kailangan para mapasaiyo ang sasakyan."
+          "Magkaibang linya sa mga inilathalang rate ang upa at ang araw-araw na kontribusyon sa security deposit. Hingin ang breakdown para sa model mo. Kung may nagsabing mababawas sa presyo ng pagbili ang naihulog mo, ipaturo ang mismong probisyon at paraan ng pagkukuwenta sa iyong kontrata."
         ]
       },
       {
-        "heading": "Humingi ng halimbawa ng buyout",
+        "heading": "Ano ang puwedeng mangyari pagkaraan ng limang taon?",
         "paragraphs": [
-          "Pumili ng petsa, halimbawa pagkatapos ng dalawang taon. Hingin sa sales ang sample computation sa petsang iyon: magkano na ang naibayad, magkano pa ang buyout, at ano ang transfer fees. Itanong kung sino ang magtatakda ng residual value at kung kailan mo malalaman ang aktuwal na halaga."
+          "Gumamit ang Page ng salitang “rent-to-own” sa mga post nito. Sa paliwanag ng DT Car sa programa, maaaring may alok na bilhin ang unit pagkatapos ng limang taon. Hingin sa sales ang nakasulat na purchase option, ang paraan ng pagtatakda ng presyo at ang kailangang dokumento para sa transfer bago magpasya."
         ]
       },
       {
-        "heading": "Kung ownership ang pinakaimportante sa iyo",
+        "heading": "Kung pagmamay-ari ang iyong pangunahing layunin",
         "paragraphs": [
-          "Sabihin iyon sa unang mensahe, kasama ang model at lungsod. Humingi ng parehong written rental-with-buyout at lease-to-own terms kung available. Sa bawat isa, hanapin kung sino ang registered owner habang naghuhulog, ang huling kailangang bayaran at ang dokumentong matatanggap pagkatapos."
+          "Ipadala sa TNVS Car Rental ang lungsod mo at ang gustong model. Puwede mong itanong, “Kung tatapusin ko ang limang taon, may nakasulat bang option to buy sa offer ko? Magkano ang babayaran ko pa, at ano ang mangyayari sa security deposit?” Itabi ang sagot kasama ng alok."
         ]
       }
     ],
     "checklist": [
-      "Uri ng kasunduan sa mismong kontrata",
-      "Sample buyout at transfer fees",
-      "Kondisyon at petsa ng paglipat ng ownership"
+      "Limang taong term at model sa kontrata",
+      "Hiwalay na upa at security deposit",
+      "Nakasulat na purchase option at presyo kung may alok"
     ],
     "references": [
       {
-        "label": "Green GSM Platform · Philippine rental programme, 13 April 2026",
-        "href": "https://platform.greengsm.ph/news/rental-program-from-green-gsm-platform"
+        "label": "TNVS Car Rental · ownership and earnings conditions, 9 Nov 2026",
+        "href": "https://www.facebook.com/61595874147900/posts/122108678727529138/"
       },
       {
-        "label": "Green GSM Platform · Herio Green lease-to-own information",
-        "href": "https://platform.greengsm.ph/herio_green"
+        "label": "TNVS Car Rental · model rates and documents, 24 Oct 2026",
+        "href": "https://www.facebook.com/61595874147900/posts/122095007301529138/"
       }
     ],
     "lang": "fil-PH",
@@ -297,26 +322,27 @@
       "green-gsm-rental-early-return-settlement",
       "green-gsm-rental-guide-filipino"
     ],
-    "date": "2026-12-02"
+    "date": "2026-12-02",
+    "updated": "2026-12-03"
   },
   {
     "slug": "green-gsm-rental-deposit-wallet-deductions",
     "title": "Green GSM rental deposit: magkano ang kailangang ihanda at kailan?",
-    "description": "Hatiin ang cash na kailangan sa registration, contract signing at daily wallet deductions bago pumirma para sa isang TNVS rental unit.",
+    "description": "Tingnan ang ₱5,000 na paunang deposito, ang pagkakaiba ng upa at daily security contribution at ang tanong sa sales bago magbayad.",
     "category": "GREEN GSM RENTAL",
     "service": "green-gsm-rental-pasada",
-    "summary": "Hingin sa rental team ang deposit schedule para sa mismong model. Sa inilathalang rental example ng Green GSM noong Abril, magkahiwalay ang unang bayad, bayad sa pirmahan at balanseng kinakaltas sa wallet. Gamitin ang kasalukuyang quote para malaman ang kailangan mo ngayong araw.",
+    "summary": "₱5,000 ang paunang deposito sa post ng TNVS Car Rental noong 24 Oktubre at sa gabay noong 11 Nobyembre 2026. Hiwalay dito ang upa at kontribusyon sa security deposit bawat araw. May dalawang magkaibang rate sheet kaya humingi ng kasalukuyang breakdown para sa model mo bago magbayad.",
     "sections": [
       {
-        "heading": "Ilista ang tatlong petsa ng bayad",
+        "heading": "Mula referral hanggang deposito",
         "paragraphs": [
-          "Gumawa ng tatlong linya: registration, pirmahan at unang araw na may bawas sa wallet. Isulat ang halagang due sa bawat petsa at kung ano ang makukuha mo kapalit, gaya ng receipt, signed agreement o handover record. Itanong kung mag-iiba ang dates kapag naantala ang release."
+          "Ayon sa gabay noong 11 Nobyembre, ilagay muna ang referral code sa opisyal na registration bago bayaran ang ₱5,000. Itabi ang patunay ng bayad. Kasunod pa ang pagsusumite at pag-check ng dokumento, kontrata at handover bago makuha ang sasakyan."
         ]
       },
       {
-        "heading": "Ihiwalay ang deposito sa upa",
+        "heading": "Halimbawa ng pagkakaiba ng dalawang rate sheet",
         "paragraphs": [
-          "Kung may nakasulat na daily deduction, itanong kung para iyon sa deposit balance, sa regular na upa, o may dalawang magkaibang kaltas. Humingi ng sample wallet statement para sa isang linggo. Tingnan din ang mangyayari kung kulang ang laman ng wallet sa isang araw."
+          "Sa post noong 24 Oktubre, ₱1,050 ang upa sa Herio at ₱250 ang daily deposit contribution, o ₱1,300 lahat. Sa gabay noong 11 Nobyembre, ₱1,040 at ₱190 ang dalawang bahagi, o ₱1,230 lahat. Mga halagang may petsa ito. Hingin ang quote ng kasalukuyang batch at ang paraan ng pagkaltas."
         ]
       },
       {
@@ -333,8 +359,8 @@
     ],
     "references": [
       {
-        "label": "Green GSM Platform · Philippine rental programme, 13 April 2026",
-        "href": "https://platform.greengsm.ph/news/rental-program-from-green-gsm-platform"
+        "label": "TNVS Car Rental · model rates and documents, 24 Oct 2026",
+        "href": "https://www.facebook.com/61595874147900/posts/122095007301529138/"
       }
     ],
     "lang": "fil-PH",
@@ -343,7 +369,8 @@
       "green-gsm-rental-early-return-settlement",
       "ev-rental-daily-budget"
     ],
-    "date": "2026-12-02"
+    "date": "2026-12-02",
+    "updated": "2026-12-03"
   },
   {
     "slug": "green-gsm-rental-early-return-settlement",
@@ -351,7 +378,7 @@
     "description": "Prepare a written exit estimate covering the remaining rent, deposit, inspection and handback date before deciding whether to return your EV.",
     "category": "GREEN GSM RENTAL",
     "service": "green-gsm-rental-pasada",
-    "summary": "Ask for a dated settlement estimate before you return the vehicle. The relevant dates can include notice, physical handback, inspection and the last wallet deduction. Ask which date stops each charge under your signed rental agreement.",
+    "summary": "TNVS Car Rental’s 24 October 2026 post describes a five-year rental and separates rent from daily security-deposit contributions. Before an early return, ask for the notice clause and a settlement for a specific handback date. The public post gives no early-exit fee or refund formula.",
     "sections": [
       {
         "heading": "Put one possible return date on the request",
@@ -362,7 +389,7 @@
       {
         "heading": "Read the exit estimate line by line",
         "paragraphs": [
-          "Separate unpaid rent, any agreed early-end fee, damage assessment, deposit credit and the resulting balance due or refund. If considering a buyout instead, request that estimate separately for the same date. A deposit paid at registration can have different terms from a later security payment."
+          "Match the unpaid rent, any early-end charge and any damage assessment to your agreement. Ask how much of the initial deposit and the accumulated daily security contribution is credited, when the final balance is determined and when you can expect a statement. A possible purchase offer after year five does not set an early-return price."
         ]
       },
       {
@@ -379,8 +406,12 @@
     ],
     "references": [
       {
-        "label": "Green GSM Platform · Philippine rental programme, 13 April 2026",
-        "href": "https://platform.greengsm.ph/news/rental-program-from-green-gsm-platform"
+        "label": "TNVS Car Rental · ownership and earnings conditions, 9 Nov 2026",
+        "href": "https://www.facebook.com/61595874147900/posts/122108678727529138/"
+      },
+      {
+        "label": "TNVS Car Rental · model rates and documents, 24 Oct 2026",
+        "href": "https://www.facebook.com/61595874147900/posts/122095007301529138/"
       }
     ],
     "lang": "en-PH",
@@ -389,7 +420,8 @@
       "green-gsm-rental-deposit-wallet-deductions",
       "green-gsm-tnvs-rental-handover-checklist"
     ],
-    "date": "2026-12-02"
+    "date": "2026-12-02",
+    "updated": "2026-12-03"
   },
   {
     "slug": "green-gsm-rental-for-grab-tnvs-eligibility",
@@ -397,7 +429,7 @@
     "description": "Check the rental contract, operator and vehicle documents, and Grab’s onboarding requirements before reserving a unit for GrabCar.",
     "category": "GREEN GSM RENTAL",
     "service": "green-gsm-rental-pasada",
-    "summary": "Green GSM promotes rentals for its ride-hailing platform. If you intend to use GrabCar, get written permission for that use and verify the exact vehicle with Grab. Renting an EV alone does not activate a driver account or approve the vehicle for another platform.",
+    "summary": "TNVS Car Rental’s 24 October offer is for driving with Green GSM. It gives no permission to use a rented unit for GrabCar. If Grab is the reason you want the vehicle, first get the permitted-use clause for that unit and verify its eligibility with Grab before paying the deposit.",
     "sections": [
       {
         "heading": "Start with the proposed operator and unit",
@@ -425,8 +457,8 @@
     ],
     "references": [
       {
-        "label": "Green GSM Platform · Philippine rental programme, 13 April 2026",
-        "href": "https://platform.greengsm.ph/news/rental-program-from-green-gsm-platform"
+        "label": "TNVS Car Rental · model rates and documents, 24 Oct 2026",
+        "href": "https://www.facebook.com/61595874147900/posts/122095007301529138/"
       },
       {
         "label": "Grab Philippines · Virtual TNVS Center advisories",
@@ -443,7 +475,8 @@
       "green-gsm-rental-deposit-wallet-deductions",
       "green-gsm-driver-job-or-ev-rental"
     ],
-    "date": "2026-12-02"
+    "date": "2026-12-02",
+    "updated": "2026-12-03"
   },
   {
     "slug": "green-gsm-rental-repair-downtime",
@@ -451,7 +484,7 @@
     "description": "Alamin ang itatanong tungkol sa maintenance, downtime, replacement unit at daily rent kapag hindi maipasada ang EV.",
     "category": "GREEN GSM RENTAL",
     "service": "green-gsm-rental-pasada",
-    "summary": "Ipakumpirma sa rental team kung kailan nagpapatuloy, nababawasan o humihinto ang upa habang nasa talyer ang unit. May binabanggit na periodic maintenance ang Green GSM sa programme nito. Hiwalay na tanong ang mangyayari sa daily rent habang hindi ka makabiyahe.",
+    "summary": "Kasama sa post ng TNVS Car Rental noong 24 Oktubre ang periodic maintenance at vehicle insurance ayon sa kontrata. Walang nakasaad doon na awtomatikong titigil ang daily rent kapag nasa talyer ang unit. Ibigay sa rental team ang job order at petsa para makuha ang patakarang sakop ng iyong unit.",
     "sections": [
       {
         "heading": "Kilalanin muna kung anong klaseng service",
@@ -479,8 +512,12 @@
     ],
     "references": [
       {
-        "label": "Green GSM Platform · Philippine rental programme, 13 April 2026",
-        "href": "https://platform.greengsm.ph/news/rental-program-from-green-gsm-platform"
+        "label": "TNVS Car Rental · maintenance and insurance, 24 Oct 2026",
+        "href": "https://www.facebook.com/61595874147900/posts/122095001655529138/"
+      },
+      {
+        "label": "TNVS Car Rental · model rates and documents, 24 Oct 2026",
+        "href": "https://www.facebook.com/61595874147900/posts/122095007301529138/"
       }
     ],
     "lang": "fil-PH",
@@ -489,7 +526,8 @@
       "green-gsm-tnvs-rental-handover-checklist",
       "ev-rental-mahinang-pasada-budget"
     ],
-    "date": "2026-12-02"
+    "date": "2026-12-02",
+    "updated": "2026-12-03"
   },
   {
     "slug": "green-gsm-tnvs-charging-between-shifts",
@@ -497,7 +535,7 @@
     "description": "Plan a charging stop around your operating area, eligibility, access hours and a second station you can reach if the first is busy.",
     "category": "GREEN GSM RENTAL",
     "service": "green-gsm-rental-pasada",
-    "summary": "Choose a primary charger and a backup before your first shift. Ask the rental team which network and account apply to the offered unit. A charging benefit only helps your shift if you can reach an eligible, working station at the time you need it.",
+    "summary": "TNVS Car Rental advertised free charging through March 2029, and Driver Recruitment Network’s rental post specifies participating V-Green charging through 31 March 2029, subject to policy. Before your first shift, confirm that your rental unit and account qualify and identify a backup station on your route.",
     "sections": [
       {
         "heading": "Try the route at your working hours",
@@ -525,8 +563,12 @@
     ],
     "references": [
       {
-        "label": "Green GSM Platform · Philippine rental programme, 13 April 2026",
-        "href": "https://platform.greengsm.ph/news/rental-program-from-green-gsm-platform"
+        "label": "Driver Recruitment Network · Green GSM rental charging, 22 Oct 2026",
+        "href": "https://www.facebook.com/61591407076129/posts/122133934167380235/"
+      },
+      {
+        "label": "TNVS Car Rental · ownership and earnings conditions, 9 Nov 2026",
+        "href": "https://www.facebook.com/61595874147900/posts/122108678727529138/"
       }
     ],
     "lang": "en-PH",
@@ -535,7 +577,8 @@
       "ev-rental-daily-budget",
       "ev-charging-philippines-cost"
     ],
-    "date": "2026-12-02"
+    "date": "2026-12-02",
+    "updated": "2026-12-03"
   },
   {
     "slug": "herio-green-vf5-limo-green-tnvs-rental",
@@ -543,7 +586,7 @@
     "description": "Compare five-seat and seven-seat EV offers using the same rental terms, passenger needs and realistic work schedule in the Philippines.",
     "category": "GREEN GSM RENTAL",
     "service": "green-gsm-rental-pasada",
-    "summary": "Start with the trips you expect to take and ask which model your area can actually supply. Green GSM describes the Herio Green and VF 5 as five-seaters and the Limo Green as a seven-seater. A larger vehicle only improves your figures if the extra capacity helps with bookings you can accept.",
+    "summary": "DT Car’s 11 November 2026 rental guide listed daily totals of ₱1,230 for Herio Green, ₱1,270 for VF 5 Plus and ₱1,535 for Limo Green. Each figure combines rent and a security-deposit contribution. The October figures were different. Ask TNVS Car Rental for a dated quote for the model offered to you.",
     "sections": [
       {
         "heading": "Match the cabin to your trips",
@@ -552,9 +595,9 @@
         ]
       },
       {
-        "heading": "Put the offers on the same basis",
+        "heading": "Compare rent and security contributions separately",
         "paragraphs": [
-          "Request the model, contract type, daily or monthly charge, deposit schedule, charging eligibility and any buyout terms. Green GSM’s earlier rental announcement names VF 5 and Limo Green, while its current model pages also describe lease-to-own options. Ask for a dated offer for each vehicle you are considering."
+          "The 11 November guide lists ₱1,040 rent plus ₱190 security contribution per day for Herio, ₱1,080 plus ₱190 for VF 5 Plus, and ₱1,310 plus ₱225 for Limo. The 24 October TNVS Car Rental post listed ₱1,300 total for Herio and ₱1,650 total for Limo. Compare figures from the same offer and date. Neither historical table establishes the rate for a new booking."
         ]
       },
       {
@@ -571,20 +614,12 @@
     ],
     "references": [
       {
-        "label": "Green GSM Philippines · VinFast models for ride-hailing",
-        "href": "https://www.greengsm.ph/en/news/planning-to-buy-an-ev-for-ride-hailing-go-straight-to-the-green-gsm-platform-get-a-vinfast-evand-earn-big"
+        "label": "TNVS Car Rental · model rates and documents, 24 Oct 2026",
+        "href": "https://www.facebook.com/61595874147900/posts/122095007301529138/"
       },
       {
-        "label": "Green GSM Platform · Herio Green lease-to-own information",
-        "href": "https://platform.greengsm.ph/herio_green"
-      },
-      {
-        "label": "Green GSM Platform · Limo Green rental and lease-to-own information",
-        "href": "https://platform.greengsm.ph/limo_green?order-type=rent"
-      },
-      {
-        "label": "Green GSM Platform · Philippine rental programme, 13 April 2026",
-        "href": "https://platform.greengsm.ph/news/rental-program-from-green-gsm-platform"
+        "label": "TNVS Car Rental · VinFast rental models, 26 Oct 2026",
+        "href": "https://www.facebook.com/61595874147900/posts/122096492571529138/"
       }
     ],
     "lang": "en-PH",
@@ -593,7 +628,8 @@
       "green-gsm-tnvs-charging-between-shifts",
       "ev-rental-daily-budget"
     ],
-    "date": "2026-12-02"
+    "date": "2026-12-02",
+    "updated": "2026-12-03"
   },
   {
     "slug": "green-gsm-tnvs-rental-handover-checklist",
@@ -601,7 +637,7 @@
     "description": "Itala ang kondisyon ng unit, charge, mileage at accessories kasama ang staff bago umalis sa pickup point.",
     "category": "GREEN GSM RENTAL",
     "service": "green-gsm-rental-pasada",
-    "summary": "Bago umalis sa pickup, ipatugma ang unit sa rental agreement at humingi ng kopya ng condition report. Makakatulong ang unang record kapag may tanong sa damage, nawawalang gamit, unang kaltas o kondisyon ng unit sa araw ng pagbabalik.",
+    "summary": "Sa gabay ng GSM Rental noong 11 Nobyembre, nauuna ang pagsusuri ng dokumento, kontrata, account activation at on-the-job training bago pirmahan ang handover at kunin ang susi. Sa pickup, itugma sa form ang ibinigay na unit at itala ang kondisyon nito kasama ang staff.",
     "sections": [
       {
         "heading": "Ikutin ang sasakyan kasama ang staff",
@@ -629,8 +665,8 @@
     ],
     "references": [
       {
-        "label": "Green GSM Platform · Philippine rental programme, 13 April 2026",
-        "href": "https://platform.greengsm.ph/news/rental-program-from-green-gsm-platform"
+        "label": "TNVS Car Rental · model rates and documents, 24 Oct 2026",
+        "href": "https://www.facebook.com/61595874147900/posts/122095007301529138/"
       }
     ],
     "lang": "fil-PH",
@@ -639,6 +675,7 @@
       "green-gsm-rental-repair-downtime",
       "green-gsm-tnvs-charging-between-shifts"
     ],
-    "date": "2026-12-02"
+    "date": "2026-12-02",
+    "updated": "2026-12-03"
   }
 ]

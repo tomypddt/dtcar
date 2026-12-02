@@ -103,18 +103,18 @@
     "category": "DRIVER GUIDE",
     "service": "green-gsm-driver-application",
     "photo": "/images/web/gsm-fleet.webp",
-    "summary": "If you want to apply to drive a Green GSM taxi, use the driver recruitment route. If you want to rent a vehicle for ride-hailing, request the rental terms for the vehicle you are considering. The next appointment, documents and payments depend on the route.",
+    "summary": "For a Green GSM taxi driving job, Driver Recruitment Network handles screening enquiries. For a VinFast EV rental, TNVS Car Rental handles questions about the unit, deposit and lease. Tell the team which arrangement you want before sending documents or making a payment.",
     "sections": [
       {
-        "heading": "When you are applying as a driver",
+        "heading": "If you are applying for a taxi driving job",
         "paragraphs": [
-          "Start with the official Philippine taxi driver application. Green GSM describes a professional driving licence requirement and an assessment process. Tell the recruitment team your city and when you can attend, then obtain the current location and document list before travelling. Keep the contact or reference from that application."
+          "The 10 June 2026 Driver Recruitment Program allows initial processing with a non-professional licence and requires the professional licence before signing. Its sequence is a confirmed interview, drug and driving tests, classroom training and on-the-job training, then contract and vehicle handover. Ask Driver Recruitment Network which stage and depot apply to you."
         ]
       },
       {
-        "heading": "When you are asking to rent a vehicle",
+        "heading": "If you want to rent a vehicle for Green GSM trips",
         "paragraphs": [
-          "Tell the rental team which vehicle, location and start date you are considering. Request the payment schedule, deposit treatment, charging arrangements and responsibilities during downtime. Before paying, match the programme and model named on your form with the written offer you received."
+          "TNVS Car Rental’s October post lists a ₱5,000 initial deposit and a five-year rental. Ask for the current model-specific rent and daily security-deposit contribution. GSM may offer a purchase after year five under the agreement. Paying the rental charges alone does not transfer ownership."
         ]
       },
       {
@@ -136,20 +136,21 @@
     ],
     "references": [
       {
-        "label": "Green GSM Philippine taxi driver application",
-        "href": "https://www.greengsm.ph/en/driver-car"
+        "label": "Driver Recruitment Network · driver opportunity, 16 Nov 2026",
+        "href": "https://www.facebook.com/61591407076129/posts/122138803941380235/"
       },
       {
-        "label": "Green GSM’s description of its rental programme",
-        "href": "https://www.greengsm.ph/en/news/rental-program-from-green-gsm-platform"
+        "label": "TNVS Car Rental · model rates and documents, 24 Oct 2026",
+        "href": "https://www.facebook.com/61595874147900/posts/122095007301529138/"
       },
       {
-        "label": "DT Car rental enquiries",
-        "href": "/business/green-gsm-rental-pasada/"
+        "label": "TNVS Car Rental · ownership and earnings conditions, 9 Nov 2026",
+        "href": "https://www.facebook.com/61595874147900/posts/122108678727529138/"
       }
     ],
     "lang": "en-PH",
-    "date": "2026-11-25"
+    "date": "2026-11-25",
+    "updated": "2026-12-03"
   },
   {
     "slug": "ev-rental-daily-budget",
@@ -158,7 +159,7 @@
     "category": "DRIVER GUIDE",
     "service": "green-gsm-rental-pasada",
     "photo": "/images/web/limo-green.webp",
-    "summary": "Start with the amount the platform actually pays you. Subtract the rental payment, any separately payable deposit instalment, charging, parking and other driver-paid costs. Compare the cash left across both busy and quiet shifts before choosing a vehicle.",
+    "summary": "For a Green GSM rental shift, start with your actual payout and subtract the combined daily rent and security contribution once. TNVS Car Rental’s October post and DT Car’s November guide quote different daily totals. Use the one in your dated offer when budgeting.",
     "sections": [
       {
         "heading": "Use a settlement statement for your starting figure",
@@ -167,10 +168,10 @@
         ]
       },
       {
-        "heading": "Work one hypothetical shift",
+        "heading": "Work one shift with a dated rate",
         "paragraphs": [
-          "Imagine ₱2,400 released to a driver, a ₱1,000 rental payment, a ₱200 deposit instalment, ₱180 spent on charging and ₱100 in other costs. That leaves ₱920 in cash from the shift. If receipts fall to ₱1,700 with the same outgoings, ₱220 remains. These are invented worksheet inputs, not published programme rates or expected earnings.",
-          "Track the deposit instalment separately in your records. Its effect on cash today is clear, but whether any amount is returned or applied later depends on the agreement. Ask for those terms in writing."
+          "The 11 November 2026 guide listed the Herio at ₱1,040 rent plus ₱190 security contribution per day. Using that historical ₱1,230 total, an illustrative ₱2,400 platform payout leaves ₱1,170 before parking, charging outside any benefit and other costs. A ₱1,700 payout would leave ₱470 on the same basis. Substitute your own payout and contracted rate.",
+          "The earlier 24 October Page post listed ₱1,300 for Herio. Keep the security contribution in your cash budget, but track it separately from rent so you can reconcile it with the deposit ledger."
         ]
       },
       {
@@ -191,16 +192,13 @@
     ],
     "references": [
       {
-        "label": "Green GSM’s description of its rental programme",
-        "href": "https://www.greengsm.ph/en/news/rental-program-from-green-gsm-platform"
-      },
-      {
-        "label": "TNVS Car Rental programme updates",
-        "href": "https://www.facebook.com/profile.php?id=61595874147900"
+        "label": "TNVS Car Rental · model rates and documents, 24 Oct 2026",
+        "href": "https://www.facebook.com/61595874147900/posts/122095007301529138/"
       }
     ],
     "lang": "en-PH",
-    "date": "2026-11-25"
+    "date": "2026-11-25",
+    "updated": "2026-12-03"
   },
   {
     "slug": "compare-ev-workshop-estimates",
@@ -983,13 +981,13 @@
     "photo": "/images/web/gsm-fleet.webp",
     "lang": "fil-PH",
     "date": "2026-11-25",
-    "summary": "Kung gusto mong magmaneho ng Green GSM taxi, puwede kang magsimula sa opisyal na online application o magtanong sa DT Car tungkol sa recruitment. Ayon sa Green GSM, kailangang 18 taong gulang pataas at may valid na Philippine professional driver’s license. Kumpirmahin ang depot at iskedyul bago bumiyahe.",
+    "summary": "I-message ang Driver Recruitment Network para sa interview. Sa Driver Recruitment Program ng 10 Hunyo 2026, puwedeng simulan ang pagproseso ng non-pro, pero kailangan nang professional ang lisensya bago pumirma. Sunod sa interview ang mga test at training bago ang kontrata at handover.",
     "sections": [
       {
-        "heading": "Ano ang kailangan sa aplikante?",
+        "heading": "Anong lisensya at dokumento ang ihahanda?",
         "paragraphs": [
-          "Tingnan ang expiry date at uri ng lisensya mo. Kung student permit o non-professional ang hawak mo, ang nakalistang requirement ng Green GSM para sa taxi driver ay professional license. Kung malapit na itong mag-expire, tanungin ang recruitment team kung kailan kailangang magpakita ng updated na lisensya.",
-          "Maghanda ng maikling paglalarawan ng karanasan mo. Halimbawa, sabihin kung anong sasakyan ang minaneho mo, gaano katagal, at aling mga ruta ang pamilyar sa iyo. Binabanggit ng Green GSM ang kaalaman sa ruta at maayos na pakikitungo sa pasahero."
+          "Sa recruitment guide, dalawang photocopy ng magkabilang panig ng lisensya na may tatlong specimen signature ang nasa checklist. Kasama rin ang NBI clearance, barangay clearance, medical at drug-test results. Tinukoy ang police clearance habang hinihintay ang NBI. Hingin ang kumpletong listahan ng kasalukuyang depot bago pumunta.",
+          "Kung non-pro ang hawak mo, sabihin ito sa unang mensahe. Ayon sa guide, puwedeng iproseso ang application bago matapos ang upgrade, at sagot ng aplikante ang gastos sa upgrade."
         ]
       },
       {
@@ -1015,12 +1013,16 @@
       }
     ],
     "checklist": [
-      "Tingnan kung valid ang professional license.",
+      "Sabihin kung non-pro o professional ang hawak mong lisensya.",
       "Ihanda ang lungsod, karanasan at available na araw.",
       "Kumpirmahin ang depot, oras at kailangang dokumento.",
       "Itabi ang confirmation at susunod na instruction."
     ],
     "references": [
+      {
+        "label": "Driver Recruitment Network · driver opportunity, 16 Nov 2026",
+        "href": "https://www.facebook.com/61591407076129/posts/122138803941380235/"
+      },
       {
         "label": "Green GSM Pilipinas · gabay sa pag-apply bilang taxi driver",
         "href": "https://www.greengsm.ph/driver-car"
@@ -1034,6 +1036,7 @@
       "green-gsm-driver-application-guide",
       "green-gsm-driver-job-or-ev-rental",
       "green-gsm-rental-guide-filipino"
-    ]
+    ],
+    "updated": "2026-12-03"
   }
 ]

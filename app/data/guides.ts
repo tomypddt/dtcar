@@ -362,7 +362,7 @@ const content: Guide[] = [
     "description": "A practical guide to Green GSM driver enquiries, professional licence requirements and appointment preparation in the Philippines.",
     "category": "DRIVER GUIDE",
     "service": "green-gsm-driver-application",
-    "summary": "To start a Green GSM driver enquiry through DT Car, send your city, professional driver’s licence status, driving experience and availability. Green GSM’s published requirements include a valid Philippine professional licence and an interview and driving assessment.",
+    "summary": "DT Car’s recruitment guide allows an applicant with a non-professional licence to start processing and requires a professional licence before contract signing. Send Driver Recruitment Network your city, licence status and availability for a confirmed interview.",
     "sections": [
       {
         "heading": "Choose recruitment or rental first",
@@ -379,10 +379,9 @@ const content: Guide[] = [
         ]
       },
       {
-        "heading": "Check the appointment before travelling",
+        "heading": "Which appointment comes next?",
         "paragraphs": [
-          "The official Green GSM recruitment page publishes locations and application information. Availability and instructions can depend on the intake, so confirm the depot, contact person, time and documents directly before making the trip.",
-          "Write down the agreed address and allow time to find the entrance. If you cannot attend, tell the recruitment contact so the next step can be rearranged. Do not assume an enquiry message means an interview slot has already been reserved."
+          "The 10 June Driver Recruitment Program gives this sequence: confirmed interview, drug and driving tests, classroom training, on-the-job training, contract signing and vehicle handover. Ask which depot, date and originals apply to your next step. The sequence is a guide to the stages and does not guarantee completion in a fixed number of days."
         ]
       },
       {
@@ -402,6 +401,10 @@ const content: Guide[] = [
     ],
     "references": [
       {
+        "label": "Driver Recruitment Network · driver opportunity, 16 Nov 2026",
+        "href": "https://www.facebook.com/61591407076129/posts/122138803941380235/"
+      },
+      {
         "label": "Green GSM official driver requirements",
         "href": "https://www.greengsm.ph/en/driver-car"
       }
@@ -410,27 +413,34 @@ const content: Guide[] = [
     "related": [
       "green-gsm-rental-guide-filipino"
     ],
-    "date": "2026-11-25"
+    "date": "2026-11-25",
+    "updated": "2026-12-03"
   },
   {
     "slug": "green-gsm-rental-guide-filipino",
-    "updated": "2026-12-02",
+    "updated": "2026-12-03",
     "title": "Paano magparehistro sa Green GSM EV rental",
     "description": "Alamin kung paano magsimula ng bagong rental application sa DT Car at kung saan mag-follow up ng dati nang booking.",
     "category": "GABAY SA RENTAL",
     "service": "green-gsm-rental-pasada",
-    "summary": "Bukas na ulit ang pagpaparehistro sa Green GSM rental sa DT Car. Ibigay sa rental team ang iyong lungsod at gustong petsa ng pagsisimula para makuha ang kasalukuyang listahan ng sasakyan at kondisyon ng pag-upa.",
+    "summary": "I-message ang TNVS Car Rental gamit ang lungsod mo at gustong unit. Sa gabay noong 11 Nobyembre, ilalagay muna ang referral code sa registration bago ang ₱5,000 na paunang deposito. Susunod pa ang dokumento, pagsusuri, kontrata at handover.",
     "sections": [
       {
-        "heading": "Kung balak mo pa lang mag-apply",
+        "heading": "Mga dokumentong kailangan sa pag-apply",
         "paragraphs": [
-          "I-message ang rental team ng DT Car gamit ang link sa ibaba. Itanong ang mga dokumento, presyo at lokasyon ng pagkuha ng sasakyan. Para magmaneho ng Green GSM taxi, gamitin ang hiwalay na driver application."
+          "Sa checklist ng TNVS Car Rental noong 24 Oktubre, kailangan ang professional driver’s license, NBI o police clearance, medical certificate, drug test, TIN, larawan ng parking at patunay ng kakayahang pinansyal. Bank certificate at statements ng huling tatlong buwan ang binanggit na mas pinipili. Ipa-confirm kung saan ligtas isumite ang personal na dokumento."
         ]
       },
       {
         "heading": "Kung may dati ka nang booking",
         "paragraphs": [
-          "Itago ang confirmation, resibo at booking reference. Sa pribadong channel, magtanong sa team na nakalagay sa confirmation tungkol sa status at mga tuntunin ng iyong booking. Huwag ilagay ang ID o detalye ng bayad sa public comments."
+          "Ipadala nang pribado ang reference at petsa ng bayad. Ayon sa November guide, may online submission, appointment sa depot para sa mga dokumento, verification, contract, activation at training bago handover. Sabihin kung aling hakbang ang tapos mo para masagot ng sales ang eksaktong kulang. Hingin ang petsa at kasalukuyang rate sa sulat."
+        ]
+      },
+      {
+        "heading": "Kung gusto mong bilhin ang unit",
+        "paragraphs": [
+          "Limang taon ang term na binanggit sa post. Maaaring mag-alok ang GSM na ibenta ang unit pagkaraan ng limang taon. Alamin sa kontrata ang option at presyo bago magbayad kung ito ang mahalaga sa iyo."
         ]
       }
     ],
@@ -441,8 +451,12 @@ const content: Guide[] = [
     ],
     "references": [
       {
-        "label": "Magparehistro sa Green GSM rental sa DT Car",
-        "href": "/business/green-gsm-rental-pasada/"
+        "label": "TNVS Car Rental · ownership and earnings conditions, 9 Nov 2026",
+        "href": "https://www.facebook.com/61595874147900/posts/122108678727529138/"
+      },
+      {
+        "label": "TNVS Car Rental · model rates and documents, 24 Oct 2026",
+        "href": "https://www.facebook.com/61595874147900/posts/122095007301529138/"
       }
     ],
     "lang": "fil-PH",
