@@ -1,4 +1,4 @@
-const folder='1Z6JuWE1JD0oks51MycjgvbMLdCfjNTW6';
+const folder='1QgDilDVN_v_2THGiJIru3ODDLL70MmPT';
 const source='78446f17-ed05-464d-bd73-6ceb724ebb00';
 const json=(status,message)=>Response.json({message},{status,headers:{'Cache-Control':'no-store'}});
 async function api(url,options){
@@ -33,12 +33,12 @@ export async function onRequestPost({request,env}){
       fileId=(await api('https://www.googleapis.com/drive/v3/files/generateIds?count=1',{headers:google})).ids[0];
       await db.prepare('UPDATE quotes SET drive=? WHERE id=?').bind(fileId,id).run();
     }
-    const meta=await fetch('https://www.googleapis.com/drive/v3/files/'+fileId+'?fields=id',{headers:google,signal:AbortSignal.timeout(12000)});
+    const meta=await fetch('https://www.googleapis.com/drive/v3/files/'+fileId+'?fields=id&supportsAllDrives=true',{headers:google,signal:AbortSignal.timeout(12000)});
     if(meta.status===404){
       const boundary='dtcar'+id;
       const metadata={id:fileId,name:'DT Car - '+customer+' - '+id+'.pdf',parents:[folder],mimeType:'application/pdf'};
       const body=new Blob(['--'+boundary+'\r\nContent-Type: application/json\r\n\r\n'+JSON.stringify(metadata)+'\r\n--'+boundary+'\r\nContent-Type: application/pdf\r\n\r\n',pdf,'\r\n--'+boundary+'--']);
-      await api('https://www.googleapis.com/upload/drive/v3/files?uploadType=multipart',{method:'POST',headers:{...google,'Content-Type':'multipart/related; boundary='+boundary},body});
+      await api('https://www.googleapis.com/upload/drive/v3/files?uploadType=multipart&supportsAllDrives=true',{method:'POST',headers:{...google,'Content-Type':'multipart/related; boundary='+boundary},body});
     }else if(!meta.ok)throw Error('drive read');
     const url='https://drive.google.com/file/d/'+fileId+'/view';
     const notion=(path,body)=>api('https://api.notion.com/v1/'+path,{method:'POST',headers:{Authorization:'Bearer '+env.NOTION_TOKEN,'Notion-Version':'2025-09-03','Content-Type':'application/json'},body:JSON.stringify(body)});
