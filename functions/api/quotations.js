@@ -14,8 +14,9 @@ async function driveRequest(env,payload){
     if(next.origin!=='https://script.googleusercontent.com')throw Error('drive redirect');
     result=await fetch(next,{redirect:'error',signal:AbortSignal.timeout(15000)});
   }
-  if(!result.ok)throw Error('drive response');
-  const data=await result.json();
+  if(!result.ok)throw Error('drive HTTP '+result.status);
+  const data=await result.json().catch(()=>{throw Error('drive response format')});
+  if(data.error)throw Error('drive script '+(/^(auth|folder|allocate|upload|invalid)$/.test(data.error)?data.error:'rejected'));
   if(typeof data.id!=='string'||!/^[A-Za-z0-9_-]{10,200}$/.test(data.id))throw Error('drive file id');
   return data.id;
 }
@@ -55,10 +56,12 @@ export async function onRequestPost({request,env}){
     const existing=await notion('data_sources/'+source+'/query',{filter:{property:'Google Drive Link',url:{equals:url}},page_size:1});
     const rich=content=>[{type:'text',text:{content}}];
     const page=existing.results[0]||await notion('pages',{parent:{type:'data_source_id',data_source_id:source},properties:{'Quotation Name':{title:rich('Báo giá xe · '+customer)},'Selling Price':{number:total},'Quotation Status':{select:{name:'Draft'}},'Google Drive Link':{url}},children:[{object:'block',type:'paragraph',paragraph:{rich_text:rich(channel+' · '+contact+'\n'+details)}}]});
-    await db.prepare('UPDATE quotes SET notion=?,lease=0 WHERE id=?').bind(page.id,id).run();
+    await db.prepare('UPDATE quotes SET notion=?,lease=0,last_error=NULL WHERE id=?').bind(page.id,id).run();
     return json(200,'Đã lưu PDF trên Drive và tạo báo giá trong Tour Quotations.');
-  }catch{
-    await db.prepare('UPDATE quotes SET lease=0 WHERE id=?').bind(id).run();
+  }catch(err){
+    const reason=String(err.message||'');
+    const known=/^(drive (?:HTTP [0-9]{3}|endpoint|redirect|response format|file id|id mismatch|script (?:auth|folder|allocate|upload|invalid|rejected))|upstream [0-9]{3})$/.test(reason);
+    await db.prepare('UPDATE quotes SET lease=0,last_error=? WHERE id=?').bind(known?reason:'upstream transport',id).run();
     return json(502,'Chưa xác nhận lưu đủ hai nơi. Hãy bấm lưu lại cùng báo giá.');
   }
 }
