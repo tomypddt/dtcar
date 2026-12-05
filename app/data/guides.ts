@@ -23,7 +23,7 @@ type GuidePriceComparison = {
   checked: string;
   models: { name: string; href: string; withSubscription: string; batteryIncluded: string }[];
 };
-export type Guide = { priceComparison?: GuidePriceComparison; photoCredit?: string; updated?: string; photoWidth?: number; photoHeight?: number; photoKind?: string; inlinePhoto?: InlinePhoto; additionalPhotos?: InlinePhoto[]; enquiry?: string; photoAlt?: string; photoSource?: string; photo?: string; slug: string; title: string; description: string; category: string; service: string; summary: string; sections: { heading: string; paragraphs: string[] }[]; checklist: string[]; references: { label: string; href: string }[]; lang: string; related: string[]; date: string };
+export type Guide = { quickAnswerLink?: { label: string; href: string }; priceComparison?: GuidePriceComparison; photoCredit?: string; updated?: string; photoWidth?: number; photoHeight?: number; photoKind?: string; inlinePhoto?: InlinePhoto; additionalPhotos?: InlinePhoto[]; enquiry?: string; photoAlt?: string; photoSource?: string; photo?: string; slug: string; title: string; description: string; category: string; service: string; summary: string; sections: { heading: string; paragraphs: string[] }[]; checklist: string[]; references: { label: string; href: string }[]; lang: string; related: string[]; date: string };
 const content: Guide[] = [
   ...marketGuides,
   ...vExpansion,

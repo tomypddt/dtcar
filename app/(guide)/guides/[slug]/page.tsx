@@ -151,6 +151,7 @@ export default async function GuidePage({params}: Props) {
  <header className="knowledgeHead"><p className="eyebrow">{displayCategory}</p><h1>{g.title}</h1><p>{g.description}</p><small>DT Car · <time dateTime={g.date}>{formattedDate}</time></small></header>
  <div className="guideLayout"><div className="guideContent">
  <aside id="quick-answer" className="answerBox"><strong>{labels.quick}</strong><p>{g.summary}</p>
+ {g.quickAnswerLink && <p><Link href={g.quickAnswerLink.href}>{g.quickAnswerLink.label}</Link></p>}
  {gsmMessenger && <p><a className="guideAction" href={gsmMessenger} data-enquiry-service={g.service}>{gsmActionLabel} →</a></p>}
  {comparisonRental && <p><a className="guideAction" href={comparisonRental.action.href + "?ref=" + encodeURIComponent(g.slug)} data-enquiry-service={comparisonRental.slug}>{gsmActionLabels.rental} →</a></p>}
  </aside>
