@@ -5,19 +5,19 @@ on:
 permissions: {}
 jobs:
   mobile:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     timeout-minutes: 15
     steps:
       - name: Prepare mobile Chromium
         run: |
           npm install --no-save playwright@1.55.0
-          npx playwright install chromium
+          google-chrome --version
       - name: Follow public test drive journey
         run: |
           node <<'DTCAR_QA'
           const {chromium}=require('playwright');
           (async()=>{
-          const browser=await chromium.launch({headless:true});
+          const browser=await chromium.launch({headless:true,channel:"chrome"});
           try {
            const url='https://dtcar.ph/products-services/vinfast/limo-green/';
            let ready=false;for(let i=0;i<35;i++){const res=await fetch(url+'?qa-ready=20261209-'+i);if((await res.text()).includes('id="test-drive-title"')){ready=true;break;}await new Promise(r=>setTimeout(r,15000));}if(!ready)throw Error('Public form is not available');
