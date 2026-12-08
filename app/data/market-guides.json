@@ -1785,7 +1785,8 @@
       {
         "heading": "How should a transport business request a Limo Green demo?",
         "paragraphs": [
-          "Send DT Car the pickup pattern, passenger numbers, available loading space and two dates. Ask to test the actual proposed configuration and request a written quotation for the intended business use."
+          "Send DT Car the pickup pattern, passenger numbers, available loading space and two dates. Ask to test the actual proposed configuration and request a written quotation for the intended business use.",
+          "If you want to see the white Limo Green pictured by DT Car, include the colour in your request. Ask the adviser to confirm which demo vehicle will be on site and whether a unit in that colour is available to buy."
         ]
       }
     ],
@@ -1810,7 +1811,12 @@
       "vinfast-vf-mpv-7-versus-limo-green-for-a-seven-seat-shortlist"
     ],
     "date": "2026-11-27",
-    "enquiry": "Hello DT Car, I'd like to ask about this guide: VinFast Limo Green for passenger pickups: test a complete stop."
+    "enquiry": "Hello DT Car, I'd like to ask about this guide: VinFast Limo Green for passenger pickups: test a complete stop.",
+    "updated": "2026-12-09",
+    "quickAnswerLink": {
+      "label": "See the white Limo Green, Philippine prices and viewing options",
+      "href": "/products-services/vinfast/limo-green/"
+    }
   },
   {
     "slug": "used-car-manila-review-previous-seat-upholstery",

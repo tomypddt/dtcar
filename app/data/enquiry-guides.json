@@ -2608,39 +2608,55 @@
   },
   {
     "slug": "vf-mpv-7-quote-with-a-bank-loan",
-    "title": "VF MPV 7 quote with a bank loan",
+    "title": "VF MPV 7 and Limo Green financing in the Philippines",
     "category": "VinFast Philippines",
     "service": "vinfast-test-drive",
     "lang": "en-PH",
-    "description": "Request the cash price, down payment, instalment count and final payment from the same lender quotation.",
-    "summary": "Request the cash price, down payment, instalment count and final payment from the same lender quotation.",
+    "description": "Compare down payment, cash due at release and monthly instalments for the VF MPV 7 or Limo Green. See what to ask a lender about proof of income.",
+    "summary": "Ask DT Car for two written figures for the same vehicle and loan term: the cash you need before release and the monthly vehicle payment. If you choose battery subscription, add its monthly fee to your budget. The lender confirms the amount and terms after assessing your application.",
     "sections": [
       {
-        "heading": "Applying this to your decision",
+        "heading": "Which price should the lender use?",
         "paragraphs": [
-          "Compare two schedules with the same down payment. A seemingly smaller monthly figure over an extra year may raise the total even before administrative charges are added."
+          "Specify the model and battery choice on both quotes. Philippine starting prices checked on 9 December 2026 were ₱1,239,000 with subscription or ₱1,518,000 battery-included for VF MPV 7. For Limo Green the corresponding prices were ₱1,099,000 and ₱1,399,000. Ask for the dated cash selling price of your exact unit before comparing financing."
         ]
       },
       {
-        "heading": "Before you commit",
+        "heading": "What if my income records differ from the bank checklist?",
         "paragraphs": [
-          "For comparison, multiply the monthly amount by the number of instalments, then add the down payment, fees and any final balance exactly once."
+          "Tell the lender whether you are employed, self-employed or buying for a transport business. If you lack a requested bank statement, ask which alternatives the lender will accept for your case before submitting documents. BPI, for example, publishes different requirements by income source and a separate list for transport businesses. Send financial documents only through the lender’s confirmed application channel."
+        ]
+      },
+      {
+        "heading": "How much cash do I need on release day?",
+        "paragraphs": [
+          "Request the down payment, any reservation already credited, insurance, registration and fees payable upfront. Ask whether each charge is paid in cash or included in the loan. To compare two offers, use the same down payment and term, then compare the total of all instalments plus charges paid upfront and any final balloon payment. Count each item once."
+        ]
+      },
+      {
+        "heading": "What should I send DT Car for a quote?",
+        "paragraphs": [
+          "For example: “I am in Pasay and would like a Limo Green for passenger work. Please quote the battery-included and subscription options for my preferred down payment and term. Please show cash due at release, monthly loan payment, battery fee and quote expiry.” Substitute VF MPV 7 and your actual use if you are buying for your family."
         ]
       }
     ],
     "checklist": [],
     "references": [
       {
+        "label": "DT Car · Limo Green photos and prices",
+        "href": "/products-services/vinfast/limo-green/"
+      },
+      {
+        "label": "DT Car · VF MPV 7 prices and test drive",
+        "href": "/products-services/vinfast/mpv-7/"
+      },
+      {
         "label": "VinFast Philippines · Official price list",
         "href": "https://vinfastauto.ph/en/price-list"
       },
       {
-        "label": "Dealer locator and contact details",
-        "href": "https://vinfastauto.ph/en/dealer-locator"
-      },
-      {
-        "label": "DT Car · VinFast Philippines",
-        "href": "/products-services/vinfast/"
+        "label": "BPI · auto loan requirements by income source",
+        "href": "https://www.bpi.com.ph/personal/loans/auto-loan/requirements"
       }
     ],
     "date": "2026-11-26",
@@ -2649,7 +2665,12 @@
       "vinfast-finance-quotes-with-a-final-balloon-payment",
       "confirming-the-payment-recipient-for-a-vinfast-order"
     ],
-    "enquiry": "I would like to ask DT Car about this guide: VF MPV 7 quote with a bank loan."
+    "enquiry": "I would like a written vehicle financing quote for a VF MPV 7 or Limo Green.",
+    "updated": "2026-12-09",
+    "quickAnswerLink": {
+      "label": "See VF MPV 7 prices with and without the battery",
+      "href": "/products-services/vinfast/mpv-7/"
+    }
   },
   {
     "slug": "booking-a-limo-green-demonstration-in-metro-manila",
