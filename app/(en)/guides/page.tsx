@@ -17,6 +17,21 @@ export default function GuidesPage() {
   return <SubPage><section className="knowledgeHub">
     <header className="knowledgeHead"><p className="eyebrow">DT Car FIELD GUIDE</p>
       <h1>Car, EV and driver guides in the Philippines</h1>
+      <p>Looking for a vehicle or a service rather than an article? Start with the relevant DT Car enquiry page. For used cars, ask for current availability and a viewing by appointment.</p>
+      <nav className="topicLinks" aria-label="Vehicle and service enquiries">
+        <a href="/products-services/used-cars/">Browse used cars in Metro Manila</a>
+        <a href="/products-services/sell-your-car/">Request a car appraisal</a>
+        <a href="/products-services/vinfast/vf3/">VinFast VF 3 prices and battery options</a>
+        <a href="/products-services/vinfast/vf7/">VinFast VF 7 prices and variants</a>
+        <a href="/business/green-gsm-driver-application/">Apply to drive for Green GSM</a>
+        <a href="/business/green-gsm-rental-pasada/">Ask about TNVS EV rental</a>
+        <a href="/products-services/hoc-lai-xe/" lang="vi">Học lái xe tại Philippines</a>
+        <a href="/products-services/tu-van-bang-lai/" lang="vi">Tư vấn bằng lái</a>
+        <a href="/products-services/tour-philippines/" lang="vi">Tour Philippines</a>
+        <a href="/business/vinfast-workshop-service/">VinFast workshop enquiries</a>
+        <a href="/business/fleet-installation/">Fleet installation enquiries</a>
+        <a href="/business/vgreen-charging-site-proposal/">Propose a V-Green charging site</a>
+      </nav>
       <a className="toolLink" href="/tools/ev-cost-calculator/">Try the EV energy cost calculator →</a>
     </header><GuideDirectory cards={cards}/>
   </section></SubPage>;
