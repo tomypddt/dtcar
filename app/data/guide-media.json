@@ -2263,6 +2263,7 @@
     "height": 800,
     "source": "https://www.facebook.com/photo.php?fbid=122361430250008877",
     "kind": "photo",
+    "additionalPhotos": [{"src":"/images/ads/vinfast/limo-green-lisa-coast.webp","alt":"Rear three-quarter view of a white Limo Green, showing the tailgate used for the luggage check.","source":"https://www.facebook.com/61572413993211/posts/122191975460747133/","credit":"Lisa Dong · DT Car","width":590,"height":394,"sectionHeading":"What fits behind the third row?"}],
     "inlinePhoto": {
       "src": "/images/editorial/vinfast-vf-mpv-7-versus-limo-green-for-a-seven-seat-shortlist-detail.webp",
       "alt": "Rear views of the MPV 7 and Limo Green in the same comparison",
@@ -4011,10 +4012,9 @@
     "source": "https://www.facebook.com/photo.php?fbid=122190526490953146",
     "credit": "Dong Huyen · Facebook",
     "kind": "photo",
-    "additionalPhotos": [{"src":"/images/editorial/guide-photos/dtc-img-01971.webp","alt":"Passenger row seen from the side, showing the space behind the front seat in the Limo Green.","width":869,"height":1200,"source":"https://www.facebook.com/photo/?fbid=767199119759428","credit":"DT Car Xe chất Philippines · Facebook","sectionHeading":"Bring the passenger who finds boarding hardest"}],
     "inlinePhoto": {
       "src": "/images/editorial/market-expansion/limo-green-demo-kerb-access-passenger-detail.webp",
-      "alt": "Side view of a Limo Green during a separate exterior photograph.",
+      "alt": "The front of the white Limo Green beside the coast.",
       "width": 860,
       "height": 1400,
       "source": "https://www.facebook.com/photo.php?fbid=122190526748953146",
