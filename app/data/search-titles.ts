@@ -19,13 +19,13 @@ export const storySearchTitles: Record<string,string> = {
  'dt-tour-philippines-curated-journeys':'DT Tour: Du lịch Philippines theo lịch trình riêng',
 };
 export const guideSearchTitles:Record<string,string>={
-'vinfast-vf3-price-philippines':'VinFast VF 3 Price Philippines: Compare Options | DT Car',
+'vinfast-vf3-price-philippines':'VinFast VF 3 Price Philippines: Battery Options | DT Car',
 'vinfast-vf5-price-philippines':'VinFast VF 5 Plus Price Philippines | DT Car',
 'car-appraisal-photos-manila':'Car Appraisal Photo Checklist for Manila | DT Car',
 'charging-site-proposal-checklist':'EV Charging Site Proposal Checklist | DT Car',
 'ev-charging-philippines-cost':'EV Charging Costs in the Philippines | DT Car',
 'fleet-dashcam-meter-installation':'Fleet Dashcam and Meter Installation Guide | DT Car',
-'green-gsm-driver-application-guide':'Green GSM Driver Application Guide | DT Car',
+'green-gsm-driver-application-guide':'How to Apply as a Green GSM Taxi Driver | DT Car',
 'used-car-inspection-checklist':'Used-Car Inspection and Appraisal Checklist | DT Car',
 'vinfast-service-appointment-checklist':'VinFast Service Appointment Checklist | DT Car',
 };
