@@ -25,8 +25,8 @@ export default function GuidesPage() {
         <a href="/products-services/vinfast/vf7/">VinFast VF 7 prices and variants</a>
         <a href="/business/green-gsm-driver-application/">Apply to drive for Green GSM</a>
         <a href="/business/green-gsm-rental-pasada/">Ask about TNVS EV rental</a>
-        <a href="/products-services/hoc-lai-xe/" lang="vi">Học lái xe tại Philippines</a>
-        <a href="/products-services/tu-van-bang-lai/" lang="vi">Tư vấn bằng lái</a>
+        <a href="/guides/hoc-lai-xe-so-tu-dong-o-manila-khi-chua-tung-cam-lai/" lang="vi">Học lái xe tại Philippines</a>
+        <a href="/guides/nguoi-viet-da-co-bang-lai-muon-hoi-thu-tuc-o-philippines-bat-dau-tu-dau/" lang="vi">Tư vấn bằng lái</a>
         <a href="/products-services/tour-philippines/" lang="vi">Tour Philippines</a>
         <a href="/business/vinfast-workshop-service/">VinFast workshop enquiries</a>
         <a href="/business/fleet-installation/">Fleet installation enquiries</a>
