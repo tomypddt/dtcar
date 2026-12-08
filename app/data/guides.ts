@@ -41,11 +41,13 @@ const content: Guide[] = [
   ...gsmGuides,
   {
     "slug": "vinfast-vf3-price-philippines",
-    "title": "VinFast VF 3 Price in the Philippines: What to Compare",
-    "description": "Compare VF 3 starting prices, battery options and quote details before arranging a VinFast test drive with DT Car.",
+    "title": "VinFast VF 3 Price in the Philippines: Battery Options",
+    "description": "Compare the Philippine VF 3 starting prices of ₱590,000 with battery subscription and ₱745,000 with battery included, checked 25 November 2026.",
     "category": "VINFAST",
     "service": "vinfast-test-drive",
-    "summary": "The VinFast Philippine price list shows the VF 3 from ₱590,000 with a battery subscription and ₱745,000 without a battery subscription, checked on 25 November 2026. Compare the recurring battery fee and the written quotation alongside the upfront price.",
+    "summary": "For the base VF 3, VinFast’s Philippine price list checked on 25 November 2026 showed ₱590,000 with a separate battery subscription or ₱745,000 with the battery included. The first price excludes the recurring battery fee. Ask for a current quote for the base VF 3 or VF 3 Plus, including the battery arrangement, other charges and availability.",
+    "quickAnswerLink": { "href": "/products-services/vinfast/vf3/", "label": "See VF 3 prices, battery options and request a quote" },
+    "updated": "2026-12-09",
     "sections": [
       {
         "heading": "Use your planned ownership period",
