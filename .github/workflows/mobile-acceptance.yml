@@ -23,7 +23,7 @@ jobs:
            let ready=false;for(let i=0;i<35;i++){const res=await fetch(url+'?qa-ready=20261209-'+i);if((await res.text()).includes('Internal sales access code')){ready=true;break;}await new Promise(r=>setTimeout(r,15000));}if(!ready)throw Error('Public form is not available');
            const result=await (async ({browser})=>{
            const context=await browser.newContext({viewport:{width:390,height:844},isMobile:true,hasTouch:true,deviceScaleFactor:2});
-           await context.addInitScript(()=>{const gen=Crypto.prototype.randomUUID;Crypto.prototype.randomUUID=function(){return document.querySelector('#test-drive input[name=name]')?.value==='DT CAR INTERNAL TEST'?'1966d071-97fc-49d2-a7a7-53b42e0554bc':gen.call(this)}});const p=await context.newPage();p.setDefaultTimeout(12000);
+           const p=await context.newPage();p.setDefaultTimeout(12000);
            const result={network:[],posts:0};let submitted;
            p.on('request',req=>{if(req.method()==='POST'&&req.url()==='https://app.dtcar.ph/api/test-drive'){result.posts++;submitted=req.postDataJSON()}});
            p.on('response',r=>{let u=new URL(r.url());if(u.pathname.includes('/collect')&&u.hostname.includes('analytics')){let raw=r.request().postData()||'';let names=raw.split('\n').map(s=>new URLSearchParams(s).get('en')).filter(Boolean);if(u.searchParams.has('en'))names.push(u.searchParams.get('en'));result.network.push([r.status(),u.searchParams.get('tid'),names]);}if(u.hostname==='app.dtcar.ph'&&u.pathname==='/api/test-drive')(result.backendResponses??=[]).push(r.status())});
@@ -37,8 +37,8 @@ jobs:
            await form.evaluate(f=>f.addEventListener("submit",()=>queueMicrotask(()=>f.requestSubmit()),{once:true}));await form.getByRole("button",{name:"Send test drive request"}).tap();await p.locator('#test-drive [role=status], #test-drive [role=alert]').first().waitFor({timeout:40000});
            result.confirm=await p.locator('#test-drive [role=status], #test-drive [role=alert]').first().innerText();
            result.id=submitted?.id;result.postsBeforeReplay=result.posts;
-           if(result.confirm.includes('received')&&submitted){result.replay=await p.evaluate(async body=>{let r=await fetch('https://app.dtcar.ph/api/test-drive',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(body)});return [r.status(),await r.json()]},submitted);}
-           await p.waitForTimeout(3500);
+           if(result.confirm.includes('received')&&submitted){result.replay=await p.evaluate(async body=>{let r=await fetch('https://app.dtcar.ph/api/test-drive',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(body)});return [r.status,await r.json()]},submitted);}
+           await p.waitForTimeout(7500);
            result.events=await p.evaluate(()=>window.dataLayer?.filter(a=>a[0]==='event').map(a=>[a[1],a[2]?.enquiry_service,a[2]?.form_name,a[2]?.internal_test]));
            const cmp=await context.newPage();await cmp.goto('https://dtcar.ph/guides/vinfast-vf-mpv-7-versus-limo-green-for-a-seven-seat-shortlist/');let im=cmp.locator('img[src*="mpv-7-lisa-rear"]');await im.scrollIntoViewIfNeeded();await im.evaluate(i=>i.decode());result.photo=await im.getAttribute('alt');result.cities=await cmp.locator('article').innerText().then(t=>['Metro Manila','Cebu','Davao'].map(c=>[c,t.includes(c)]));
           }catch(e){result.title=await p.title();result.visible=(await p.locator('body').innerText()).slice(0,900);result.id=submitted?.id;result.issue=String(e).slice(0,800)}finally{await context.close()}return result})({browser});console.log('DT_QA_RESULT '+JSON.stringify(result));if(result.issue||!result.confirm?.includes('received'))process.exitCode=1;
