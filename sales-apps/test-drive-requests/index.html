@@ -1,0 +1,15 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>Test drive requests | DT Car Sales</title><style>body{font:16px/1.5 system-ui;color:#172b3a;max-width:45rem;margin:2rem auto;padding:0 1rem}input,button{font:inherit;padding:.6rem}li{padding:1rem 0;border-bottom:1px solid #ddd;overflow-wrap:anywhere}small{color:#456}label{display:block}</style></head><body><main><h1>Limo Green test drive requests</h1><form id="access"><label>Internal sales access code <input id="key" type="password" required autocomplete="current-password"></label><button>View requests</button></form><p role="status" id="status"></p><ol id="list"></ol><button id="older" hidden>Older requests</button></main><script>
+let before=0;
+async function show(append){
+  const status=document.querySelector('#status'),list=document.querySelector('#list'),older=document.querySelector('#older');
+  if(!append){list.replaceChildren();before=0;}older.hidden=true;
+  try{
+    const r=await fetch('/api/test-drive-inbox'+(before?'?before='+before:''),{method:'POST',headers:{Authorization:'Bearer '+document.querySelector('#key').value},cache:'no-store'});
+    if(!r.ok)throw Error(r.status===401?'Check the internal sales access code.':'Cannot load requests.');
+    const rows=(await r.json()).requests;
+    for(const row of rows){const li=document.createElement('li'),name=document.createElement('strong'),contact=document.createElement('p'),ref=document.createElement('small');name.textContent=row.name+' · '+row.city;contact.textContent=row.email;ref.textContent=new Date(row.created).toLocaleString('en-PH',{timeZone:'Asia/Manila'})+' Manila · '+row.id+' · '+(row.crm_status==='delivered'?'In Notion':'Follow up from this inbox');li.append(name,contact,ref);list.append(li);}
+    if(rows.length)before=rows[rows.length-1].created;older.hidden=rows.length<50;status.textContent=list.children.length+' requests shown.';
+  }catch(e){status.textContent=e.message;}
+}
+document.querySelector('#access').onsubmit=e=>{e.preventDefault();show(false);};document.querySelector('#older').onclick=()=>show(true);
+</script></body></html>

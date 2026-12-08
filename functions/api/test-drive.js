@@ -2,7 +2,7 @@ const origin = "https://dtcar.ph";
 const source = "b948200a-df96-4e32-98ea-64a7686aac93";
 const headers = { "Access-Control-Allow-Origin": origin, "Cache-Control": "no-store", "Vary": "Origin" };
 const reply = (status, body) => Response.json(body, { status, headers });
-const rich = content => [{ text: { content } }];
+const rich = content => [{ type: "text", text: { content } }];
 
 export function onRequestOptions() {
   return new Response(null, { status: 204, headers: { ...headers, "Access-Control-Allow-Methods": "POST", "Access-Control-Allow-Headers": "Content-Type" } });
@@ -36,7 +36,7 @@ export async function onRequestPost({ request, env }) {
       typeof name !== "string" || !name.trim() || name.length > 80 || typeof email !== "string" ||
       email.length > 254 || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email) ||
       !["Metro Manila", "Cebu", "Davao", "Other"].includes(city)) return reply(422, {});
-  if (!env.NOTION_TOKEN || !env.SALES_SAVE_KEY || !env.QUOTES) return reply(503, {});
+  if (!env.SALES_SAVE_KEY || !env.QUOTES) return reply(503, {});
   const db = env.QUOTES;
   const now = Date.now();
   const fingerprint = await digest(env.SALES_SAVE_KEY + JSON.stringify([name, email, city]));
@@ -49,7 +49,9 @@ export async function onRequestPost({ request, env }) {
   const lock = await db.prepare("UPDATE web_test_drive_receipts SET lease=? WHERE id=? AND received=0 AND lease<?").bind(now + 60000, id, now).run();
   if (!lock.meta.changes) return reply(409, {});
   const title = (name === "DT CAR INTERNAL TEST" ? "DT CAR INTERNAL TEST · " : "") + "Limo Green test drive · " + id;
+  let crmStatus = "delivered";
   try {
+    if (!env.NOTION_TOKEN) throw new Error("CRM unavailable");
     let found = false;
     if (!insert.meta.changes) {
       const existing = await notion(env, "data_sources/" + source + "/query", { filter: { property: "Activity Name", title: { equals: title } }, page_size: 1 });
@@ -66,10 +68,14 @@ export async function onRequestPost({ request, env }) {
         "Notes": { rich_text: rich([name.trim(), email, city, "Limo Green · dtcar.ph"].join("\n")) }
       }
     });
-    await db.prepare("UPDATE web_test_drive_receipts SET received=1,lease=0 WHERE id=?").bind(id).run();
-    return reply(201, { received: true, id });
   } catch (error) {
-    console.error("Test drive delivery", error.message);
-    return reply(503, {});
+    crmStatus = /^CRM status [0-9]{3}$/.test(error.message) ? error.message : "CRM unavailable";
+    console.error("Test drive delivery", crmStatus);
   }
+  // The sales inbox is a durable team destination even when the CRM is unavailable.
+  await db.batch([
+    db.prepare("INSERT OR IGNORE INTO test_drive_sales_inbox (id,name,email,city,created,crm_status) VALUES (?,?,?,?,?,?)").bind(id,name.trim(),email,city,now,crmStatus),
+    db.prepare("UPDATE web_test_drive_receipts SET received=1,lease=0 WHERE id=?").bind(id)
+  ]);
+  return reply(201, { received: true, id });
 }
