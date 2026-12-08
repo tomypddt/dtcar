@@ -5,6 +5,7 @@ import { measurementId } from './Analytics';
 import { analyticsPageLocation } from '@/app/data/analytics-page-location';
 
 function contactMethod(link: HTMLAnchorElement) {
+  if (link.origin === location.origin && link.hash === '#test-drive' && link.dataset.enquiryService) return 'test_drive_form';
   if (link.protocol === 'tel:') return 'phone';
   if (link.protocol === 'mailto:') return 'email';
   if (link.protocol !== 'https:') return;

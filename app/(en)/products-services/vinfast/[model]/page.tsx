@@ -1,3 +1,4 @@
+import TestDriveRequest from "@/app/components/TestDriveRequest";
 import BusinessStory from "@/app/components/BusinessStory";
 import PhotoCollection from "@/app/components/PhotoCollection";
 import { photoGroups, servicePhotoGroups } from "@/app/data/photo-collection";
@@ -34,6 +35,7 @@ export default async function ModelPage({params}:Props){
     <header className={layout.hero}><div>
       <p className={layout.kicker}>{model.segment}</p><h1>{model.headline}</h1><p className={layout.lead}>{model.summary}</p>
       <div className={styles.quickPrice}><strong>From {peso(model.withPlan)}</strong><span>With battery subscription. Recurring fee separate.</span></div>
+      {model.slug === "limo-green" && <p><a className={layout.button} href="#test-drive" data-enquiry-service={model.campaign}>Request a test drive</a></p>}
       <Quote model={model}/>
     </div><figure className={layout.heroPhoto}><img src={heroPath} alt={hero.caption} width={1200} height={720} fetchPriority="high"/><figcaption>{hero.credit} · Photo is not confirmation of current stock.</figcaption></figure></header>
     <section className={styles.stats} aria-label="At a glance">{[[model.seats,"Seating"],[model.range,"Manufacturer test range"],[model.charging,"10% to 70% in ideal conditions"]].map(([value,label])=><div key={label}><strong>{value}</strong><span>{label}</span></div>)}</section>
@@ -42,6 +44,7 @@ export default async function ModelPage({params}:Props){
       {model.variants && <div className={styles.tableWrap}><table className={styles.variantTable}><caption>Compare trims</caption><thead><tr><th scope="col">Trim</th><th scope="col">Battery subscription</th><th scope="col">Battery included</th></tr></thead><tbody>{model.variants.map(v=><tr key={v.name}><th scope="row">{v.name}<small>{v.note}</small></th><td>{peso(v.withPlan)}</td><td>{peso(v.withBattery)}</td></tr>)}</tbody></table></div>}
       <p className={styles.note}>Starting suggested retail prices · Checked {pricesChecked}. <a href={model.priceRef ?? priceSource}>{model.priceRefLabel ?? "VinFast Philippines price list"}</a>. Price, available colour, stock and delivery are confirmed on quotation.</p>
     </section>
+    {model.slug === "limo-green" && <TestDriveRequest/>}
     {lisaPhotos.length>0&&<section className={layout.section} aria-labelledby="lisa-photos"><h2 id="lisa-photos">Lisa Dong with the {model.name}</h2><div className={styles.gallery}>{lisaPhotos.map(photo=><figure key={photo.key}><a href={vinfastModelImage(model.slug,photo.key)}><img data-format="portrait" src={vinfastModelImage(model.slug,photo.key)} loading="lazy" decoding="async" alt={photo.caption} width={960} height={576}/></a><figcaption>{photo.caption}<small>{photo.source?<a href={photo.source}>{photo.credit} ↗</a>:photo.credit} · Example vehicle</small></figcaption></figure>)}</div></section>}
     {modelPhotos.length>0&&<section className={layout.section} aria-label="Model photo gallery"><h2>See the {model.name} up close</h2><div className={styles.gallery}>{modelPhotos.map(photo=><figure key={photo.key}><a href={vinfastModelImage(model.slug,photo.key)}><img src={vinfastModelImage(model.slug,photo.key)} loading="lazy" decoding="async" alt={photo.caption} width={960} height={576}/></a><figcaption>{photo.caption}<small>{photo.source?<a href={photo.source}>{photo.credit} ↗</a>:photo.credit} · Example vehicle</small></figcaption></figure>)}</div></section>}
     <section className={layout.section} id="offers"><h2>Charging benefits and offers</h2><div className={styles.offers}>{model.offers.map(([title,copy])=><div key={title}><h3>{title}</h3><p>{copy}</p></div>)}</div><p className={styles.note}><a href={promotionSource}>VinFast PH promotions</a> · <a href={chargingSource}>Current V-Green charging guidance</a></p></section>

@@ -7,3 +7,10 @@
 .gallery img[data-format="portrait"]{object-fit:contain;background:#edf0f4}
 
 .stats>div,.priceGrid>div,.offers>div,.specGrid>div,.gallery figure{border-radius:5px;background:#fff;border-color:#e1e2dc}.gallery{gap:20px}.gallery figcaption{padding:18px}.priceGrid>div{border-top:3px solid #b8132b}.variantTable thead{background:#ecece5}
+
+.testForm{max-width:36rem;scroll-margin-top:5rem;margin:2rem 0}
+.testForm form,.testForm label{display:grid;gap:.5rem}
+.testForm form{gap:1rem}
+.testForm input,.testForm select,.testForm button{font:inherit;padding:.75rem;min-height:44px;width:100%;box-sizing:border-box}
+.testForm button{background:#a71127;color:white;border:0;border-radius:.35rem;cursor:pointer}
+.testForm .trap{display:none}

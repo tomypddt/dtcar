@@ -530,8 +530,9 @@
   {
     "slug": "limo-green-demo-kerb-access-passenger",
     "title": "VinFast Limo Green test drive: can passengers reach the second row from the kerb?",
-    "description": "On your VinFast Limo Green test drive, check the step up from the kerb, reach to the handhold and room to open the door as passengers enter the second row.",
-    "updated": "2026-12-05",
+    "description": "Test second-row access in the VinFast Limo Green. Check the step up from the kerb, handhold reach and door clearance as passengers get in and out.",
+    "intro": "Bring the passenger who usually sits in the second row. With the Limo Green parked beside a kerb, have them open the door, step in and get back out with their usual bag. Notice where they reach for support and how much room the door needs.",
+    "updated": "2026-12-09",
     "quickAnswerLink": {
       "label": "Compare Limo Green prices with battery subscription or battery included",
       "href": "/products-services/vinfast/limo-green/"

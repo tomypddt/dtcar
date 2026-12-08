@@ -148,7 +148,7 @@ export default async function GuidePage({params}: Props) {
  return <SubPage vi={isTravel} contact={headerContact}><JsonLd data={structuredData}/>
  <article className="serviceGuide knowledgeArticle" lang={g.lang}>
  <nav className="guideCrumbs" aria-label={isTravel?"Đường dẫn":"Breadcrumb"}><Link href="/">{labels.home}</Link><span>/</span><Link href="/guides/">{labels.guides}</Link><span>/</span><span>{displayCategory}</span></nav>
- <header className="knowledgeHead"><p className="eyebrow">{displayCategory}</p><h1>{g.title}</h1><p>{g.description}</p><small>DT Car · <time dateTime={g.date}>{formattedDate}</time></small></header>
+ <header className="knowledgeHead"><p className="eyebrow">{displayCategory}</p><h1>{g.title}</h1><p>{g.intro ?? g.description}</p><small>DT Car · <time dateTime={g.date}>{formattedDate}</time></small></header>
  <div className="guideLayout"><div className="guideContent">
  <aside id="quick-answer" className="answerBox"><strong>{labels.quick}</strong><p>{g.summary}</p>
  {g.quickAnswerLink && <p><Link href={g.quickAnswerLink.href}>{g.quickAnswerLink.label}</Link></p>}
