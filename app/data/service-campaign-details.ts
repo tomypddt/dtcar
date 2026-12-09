@@ -7,7 +7,7 @@ type Detail = {
 };
 export const serviceCampaignDetails: Record<string,Detail|undefined> = {
   "sell-your-car":{
-    focus:"Moving out, upgrading or selling a spare car? Start with a few photos. The DT Car We Buy Cars team will tell you what it needs for a valuation and help arrange the next step.",
+    focus:"Send We Buy Cars your model, year, mileage, city and recent photos for an initial appraisal. If you are leaving the Philippines, include your last available inspection date. If the car is financed, mention the outstanding loan so the team can discuss the next steps with you.",
     blocksTitle:"Sell on a timeline that works for you",
     blocks:[
       {title:"Upgrading your car",text:"Tell us when you want to move on from your current vehicle. Ask for a purchase offer and compare it with your other options before you decide.",image:"/images/ads/used-cars.webp",imageAlt:"Pre-owned Toyota SUV from the DT Car photo library"},
@@ -35,7 +35,7 @@ export const serviceCampaignDetails: Record<string,Detail|undefined> = {
     note:"Photos are examples from DT Car’s vehicle library. Asking us to appraise a car does not commit you to selling it. Use the official inbox and do not post IDs, bank documents or full registration details in public comments.",
   },
   "used-cars":{
-    focus:"Shopping for a city car, a family MPV or an SUV? Send your budget and must-haves. We’ll check the current list and confirm a specific unit before you go to see it.",
+    focus:"The cars pictured below are examples from a previous sales post. Message Quality Car Manila for cars available today. Include your budget, preferred model or number of seats and viewing area. Ask for current photos, the asking price and the meeting point before travelling.",
     blocksTitle:"What kind of car fits your week?",
     blocks:[
       {title:"City commute: compact cars and sedans",text:"Tell us where you park, whether you need automatic transmission and how much you want to spend in total. Ask which current options fit those limits.",image:"/images/ads/buyer-sedan.webp",imageAlt:"Honda sedan from DT Car’s pre-owned vehicle photo library"},
