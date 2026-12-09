@@ -10,7 +10,9 @@ if (root/'_redirects').is_file():
   if len(parts)==3 and parts[2] in ('301','302') and parts[1].startswith('/'):
    redirects[parts[0]]=parts[1]
  for target in redirects.values():
-  if not (root/target.lstrip('/')/'index.html').is_file():errors.append(('redirect','missing destination',target))
+  destination = root / target.lstrip('/')
+  if not destination.is_file() and not (destination / 'index.html').is_file():
+   errors.append(('redirect','missing destination',target))
 class Page(HTMLParser):
  def __init__(self):super().__init__();self.h1=0;self.links=[];self.canon=[];self.ids=[];self.ld=[];self.inld=False;self.buffer='';self.title='';self.intitle=False;self.figure=None;self.guide_images=[];self.guide_sources=[];self.og_images=[];self.alternates={};self.description=[];self.robots=[]
  def handle_starttag(self,t,attrs):
