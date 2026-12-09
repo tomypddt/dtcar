@@ -4,13 +4,14 @@ import EditorialHero from "@/app/components/EditorialHero";
 import JournalTourList from "@/app/(en)/travel/JournalTourList";
 import TravelJournal from "@/app/(en)/travel/TravelJournal";
 import {tourPath} from "@/app/data/tour-catalogue";
+import {adPath} from "@/app/data/ad-landings";
 import {guides,guidePath} from "@/app/data/guides";
 import Link from "next/link";
 import {SubPage} from "@/app/components/Subpage";
 import {pageMetadata} from "@/app/data/site";
 export const metadata=pageMetadata({path:"/travel/",title:"Du lịch Philippines, tour riêng và xe đưa đón | DT Tour",description:"Khám phá Philippines cùng DT Tour: tour riêng, đón sân bay, thuê xe có tài xế và lịch trình theo nhóm. Tư vấn bằng tiếng Việt.",locale:"vi_VN",image:"/images/collection/15057.webp"});
 export default function TravelPage(){return <SubPage vi><div lang="vi">
-<EditorialHero label="DT TOUR · DU LỊCH PHILIPPINES" title="Một hành trình, đúng ý bạn." text="Từ biển đảo đến những chuyến đi cuối tuần gần Manila. DT Tour cùng bạn chọn điểm đến, sắp xếp xe và lên lịch theo thời gian của cả nhóm." image="/images/collection/15057.webp" caption="Khám phá đầm nước bằng thuyền · ảnh từ DT Tour" action="Xem lịch trình và giá tour" href="#itineraries" tone="travel"/>
+<EditorialHero label="DT TOUR" title="Du lịch Philippines và xe đưa đón cho khách Việt" text="Khám phá biển đảo, lên lịch cuối tuần gần Manila hoặc đặt xe có tài xế. DT Tour tư vấn bằng tiếng Việt theo điểm đón, số khách và thời gian của cả nhóm." image="/images/collection/15057.webp" caption="Khám phá đầm nước bằng thuyền · ảnh từ DT Tour" action="Xem lịch trình tour riêng và hỏi giá" href={adPath("tour-philippines")} tone="travel"/>
 <section className="detailIntro"><p className="eyebrow">ĐỒNG HÀNH CÙNG DT TOUR</p><div><h2>Hiểu điểm đến. Chăm từng chặng đi.</h2><p>Chúng tôi tiếp nhận nhu cầu bằng tiếng Việt, điều phối xe riêng, lưu trú và hoạt động tại Philippines. Lịch trình được xây theo ngày bay, số khách, hành lý và nhịp đi mong muốn của nhóm.</p><a className="primary darkPrimary" href="https://m.me/dulichphilippinesdttour">Nhắn DT Tour để lên lịch</a></div></section>
 <div id="itineraries"><JournalTourList/></div>
 <section className="detailGrid"><article><span>01</span><h3>Văn hóa và phố cổ</h3><p>Kiến trúc lịch sử, ẩm thực địa phương và những chuyến tham quan riêng trong ngày.</p></article><article><span>02</span><h3>Thiên nhiên và nghỉ dưỡng</h3><p>Nếu muốn dành trọn ngày bên suối khoáng, bạn có thể chọn Hidden Valley. Gửi điểm đón và độ tuổi của các thành viên để DT Tour tư vấn giờ đi.</p><Link href={tourPath("hidden-valley")}>Xem lịch trình Hidden Valley →</Link></article><article><span>03</span><h3>Biển đảo và du thuyền</h3><p>Ở Subic, nhóm có thể chọn chuyến du thuyền ngắm hoàng hôn. Với nhiều ngày hơn, xem lịch trình đi thuyền giữa các đảo ở El Nido.</p><Link href={tourPath("subic-du-thuyen")}>Xem chuyến du thuyền Subic →</Link><br/><Link href={tourPath("el-nido")}>Xem lịch trình El Nido →</Link></article></section>

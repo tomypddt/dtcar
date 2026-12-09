@@ -34,7 +34,7 @@ export const services: Service[] = [
     action: {label: "Request a VF 6 or VF 7 quotation", href: messenger},
     comparison: {
       heading: "What are the VF 6 and VF 7 starting prices?",
-      caption: "VinFast Philippines list checked 25 November 2026 · amounts in PHP",
+      caption: "VinFast Philippines list checked 9 December 2026 · amounts in PHP",
       columns: ["Variant", "With battery subscription", "Without subscription"],
       rows: [["VF 6 Eco","₱1,249,000","₱1,499,000"],["VF 6 Plus","₱1,409,000","₱1,699,000"],["VF 7 Eco","₱1,430,000","₱1,760,000"],["VF 7 Plus","₱1,550,000","₱2,380,000"]],
       source: priceList
@@ -50,7 +50,7 @@ export const services: Service[] = [
       {question:"How much more is a VF 6 Plus than Eco?",answer:"On the published list the difference is ₱160,000 with battery subscription or ₱200,000 without. Ask for the equipment sheet for both variants to decide which features you would actually use."},
       {question:"Which quotation should a fleet buyer request?",answer:"Specify the quantity by variant, delivery locations, expected monthly kilometres per vehicle and charging arrangements. Ask for the delivery schedule and after-sales contacts in the same proposal."}
     ],
-    references:[{label:"Compare battery ownership arrangements",href:"/guides/vinfast-battery-subscription-comparison/"},{label:"Browse selected VinFast model prices",href:"/guides/vinfast-price-list-philippines/"}],
+    references:[{label:"See VF 6 Eco and Plus prices and request a quote",href:"/products-services/vinfast/vf6/"},{label:"See VF 7 Eco and Plus prices and request a quote",href:"/products-services/vinfast/vf7/"},{label:"Compare battery ownership arrangements",href:"/guides/vinfast-battery-subscription-comparison/"}],
     stories:[], related:"vinfast-test-drive"
   },
   {
@@ -165,7 +165,7 @@ export const services: Service[] = [
       { question: "Is an estimate from photos the final price?", answer: "The photos support an initial assessment. The appraiser still needs to check the car’s condition and records before confirming an offer." },
       { question: "Can I speak with the team in another language?", answer: "DT Car has English/Filipino, Vietnamese, Chinese and Korean vehicle channels. Use the contact directory below to reach your preferred team." },
     ],
-    references: [{label:"DT Car – We Buy Cars seller and agent channel",href:"https://www.facebook.com/profile.php?id=61596445001029"}, { label: "DT Car language and contact directory", href: "/contact/" }],
+    references: [{label:"Send your vehicle details to DT Car for an appraisal",href:"/products-services/sell-your-car/"}, {label:"DT Car – We Buy Cars seller and agent channel",href:"https://www.facebook.com/profile.php?id=61596445001029"}, { label: "DT Car language and contact directory", href: "/contact/" }],
     stories: ["pre-owned-cars-professional-inspection"],
   },
   {

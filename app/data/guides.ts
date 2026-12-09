@@ -123,7 +123,9 @@ const content: Guide[] = [
     "description": "Check VF 5 Plus starting prices and prepare a practical family test drive, charging plan and written quotation.",
     "category": "VINFAST",
     "service": "vinfast-test-drive",
-    "summary": "VinFast’s Philippine list shows the VF 5 Plus from ₱949,000 with a battery subscription or ₱1,099,000 without one, checked on 25 November 2026. The ₱150,000 upfront difference should be considered alongside recurring fees and your intended use.",
+    "summary": "VinFast’s Philippine list shows the VF 5 Plus from ₱949,000 with a battery subscription or ₱1,099,000 with the battery included, checked on 9 December 2026. Compare the ₱150,000 upfront difference with the recurring fee for your expected mileage.",
+    "updated": "2026-12-09",
+    "quickAnswerLink": {"label": "View the VF 5 Plus and request an itemized quote", "href": "/products-services/vinfast/vf5/"},
     "sections": [
       {
         "heading": "Compare offers for the same model year and variant",

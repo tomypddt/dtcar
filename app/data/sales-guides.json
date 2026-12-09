@@ -822,16 +822,26 @@
   },
   {
     "slug": "vinfast-vf5-plus-vs-vf6-eco-quote",
-    "title": "VF 5 Plus or VF 6 Eco: what does the upgrade cost?",
-    "description": "Compare the published model-price difference and ask for both VinFast quotations on the same basis.",
-    "summary": "On the VinFast Philippines price list checked 25 November 2026, the VF 6 Eco starts ₱300,000 above the VF 5 Plus with a battery subscription. Without a subscription, the listed starting-price difference is ₱400,000.",
+    "title": "VinFast VF 5 Plus vs VF 6 Eco: price comparison in the Philippines",
+    "description": "Compare VF 5 Plus and VF 6 Eco starting prices with or without a battery subscription. See the upfront difference and ask for matching quotes.",
+    "summary": "The VF 5 Plus starts at ₱949,000 with a battery subscription or ₱1,099,000 with the battery included. The VF 6 Eco starts at ₱1,249,000 or ₱1,499,000 respectively. The upfront difference is ₱300,000 with a subscription or ₱400,000 with the battery included. Ask for recurring fees separately.",
+    "updated": "2026-12-09",
+    "quickAnswerLink": {"label": "See VF 6 Eco and Plus prices and ask for a quote", "href": "/products-services/vinfast/vf6/"},
+    "priceComparison": {
+      "caption": "VinFast Philippines starting prices",
+      "checked": "2026-12-09",
+      "models": [
+        {"name": "VF 5 Plus", "href": "/products-services/vinfast/vf5/", "withSubscription": "₱949,000", "batteryIncluded": "₱1,099,000"},
+        {"name": "VF 6 Eco", "href": "/products-services/vinfast/vf6/", "withSubscription": "₱1,249,000", "batteryIncluded": "₱1,499,000"}
+      ]
+    },
     "category": "VINFAST",
     "service": "vinfast-test-drive",
     "sections": [
       {
         "heading": "Read the two comparisons separately",
         "paragraphs": [
-          "With a battery subscription, the listed starting prices are ₱949,000 for VF 5 Plus and ₱1,249,000 for VF 6 Eco. Without a subscription, they are ₱1,099,000 and ₱1,499,000. The differences describe upfront vehicle prices; they do not include the running cost of the subscription, insurance or other quoted fees."
+          "Ask DT Car to list recurring battery costs, registration, insurance and delivery separately on each quote. The published prices are for the vehicle upfront. Use the same options and monthly driving distance when comparing the two totals."
         ]
       },
       {
