@@ -85,7 +85,7 @@ export const services: Service[] = [
       { question: "Can I arrange an independent inspection?", answer: "Tell the sales team you would like an independent inspection and agree the arrangements for the specific vehicle before booking or paying." },
       { question: "Where can I meet the team?", answer: "DT Car currently receives customers by appointment. Confirm the meeting address and vehicle with the team before travelling; see the contact page for current meeting-location information." }
     ],
-    references: [{ label: "Contact DT Car in your preferred language", href: "/contact/" }],
+    references: [{ label: "Browse published used-car examples and ask about current availability", href: "/products-services/used-cars/" }, { label: "Contact DT Car in your preferred language", href: "/contact/" }],
     stories: ["pre-owned-cars-professional-inspection"],
     related: "sell-my-car-manila"
   },
