@@ -131,7 +131,11 @@ export default async function GuidePage({params}: Props) {
        : earlyServiceLinks[g.service])
      : g.lang === "vi" && isTravel
        ? {href:specificTourPath ?? "/products-services/tour-philippines/",label:"Xem lịch trình và hỏi báo giá DT Tour"}
-       : undefined);
+       : g.lang === "vi" && g.service === "driving-lessons" && g.slug !== "hoc-lai-xe-so-tu-dong-o-manila-khi-chua-tung-cam-lai"
+         ? {href:"/guides/hoc-lai-xe-so-tu-dong-o-manila-khi-chua-tung-cam-lai/",label:"Xem hướng dẫn đăng ký học lái và liên hệ đội tiếng Việt"}
+         : g.lang === "vi" && g.service === "licence" && g.slug !== "nguoi-viet-da-co-bang-lai-muon-hoi-thu-tuc-o-philippines-bat-dau-tu-dau"
+           ? {href:"/guides/nguoi-viet-da-co-bang-lai-muon-hoi-thu-tuc-o-philippines-bat-dau-tu-dau/",label:"Xem hướng dẫn và hỏi đội tư vấn bằng lái tiếng Việt"}
+           : undefined);
  const cardHeading = ({vi:"Dịch vụ DT Car", "zh-Hans":"DT Car 服务", ko:"DT Car 서비스"} as Record<string,string>)[g.lang] ?? "DT Car services";
  const structuredData = {
    "@graph": [
