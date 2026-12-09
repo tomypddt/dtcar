@@ -17,7 +17,11 @@ export function generateStaticParams(){return vinfastAdModels.map(({slug})=>({mo
 function getModel(slug: string){return vinfastAdModels.find((model)=>model.slug===slug) ?? notFound();}
 export async function generateMetadata({params}:Props){
   const model=getModel((await params).model);
-  return pageMetadata({path:vinfastModelPath(model.slug),title:`VinFast ${model.name} Price, Specs & Offers | DT Car`,description:`From ${peso(model.withPlan)} with battery subscription or ${peso(model.withBattery)} with battery included. See photos, Philippine specs and ask DT Car for a quote.`,image:vinfastModelImage(model.slug,model.photos[0].key)});
+  const title = model.slug === "vf5" || model.slug === "vf6" ? `${model.headline} | DT Car` : `VinFast ${model.name} Price, Specs & Offers | DT Car`;
+  const description = model.slug === "vf6"
+    ? "See Philippine starting prices for VF 6 Eco and Plus with a battery subscription or with the battery included. Ask DT Car for a quote by trim."
+    : `From ${peso(model.withPlan)} with battery subscription or ${peso(model.withBattery)} with battery included. See photos, Philippine specs and ask DT Car for a quote.`;
+  return pageMetadata({path:vinfastModelPath(model.slug),title,description,image:vinfastModelImage(model.slug,model.photos[0].key)});
 }
 
 function Quote({model}:{model:VinfastAdModel}){
@@ -34,7 +38,7 @@ export default async function ModelPage({params}:Props){
     <nav className={layout.crumb} aria-label="Breadcrumb"><Link href={adHubPath}>Products / Services</Link><span>/</span><Link href={vinfastHub}>VinFast</Link><span>/</span><span aria-current="page">{model.name}</span></nav>
     <header className={layout.hero}><div>
       <p className={layout.kicker}>{model.segment}</p><h1>{model.headline}</h1><p className={layout.lead}>{model.summary}</p>
-      <div className={styles.quickPrice}><strong>From {peso(model.withPlan)}</strong><span>With battery subscription. Recurring fee separate.</span></div>
+      {model.slug !== "vf5" && model.slug !== "vf6" && <div className={styles.quickPrice}><strong>From {peso(model.withPlan)}</strong><span>With battery subscription. Recurring fee separate.</span></div>}
       {model.slug === "limo-green" && <p><a className={layout.button} href="#test-drive" data-enquiry-service={model.campaign}>Request a test drive</a></p>}
       <Quote model={model}/>
     </div><figure className={layout.heroPhoto}><img src={heroPath} alt={hero.caption} width={1200} height={720} fetchPriority="high"/><figcaption>{hero.credit} · Photo is not confirmation of current stock.</figcaption></figure></header>
@@ -42,7 +46,8 @@ export default async function ModelPage({params}:Props){
     <section className={layout.section}><h2>Philippines price and battery options</h2>
       <div className={styles.priceGrid}><div><h3>With battery subscription</h3><strong>{peso(model.withPlan)}</strong><p>{model.fee}</p></div><div><h3>Battery included</h3><strong>{peso(model.withBattery)}</strong><p>Vehicle purchase includes the battery, with no separate battery subscription. Ask for the final written amount, optional items and inclusions.</p></div></div>
       {model.variants && <div className={styles.tableWrap}><table className={styles.variantTable}><caption>Compare trims</caption><thead><tr><th scope="col">Trim</th><th scope="col">Battery subscription</th><th scope="col">Battery included</th></tr></thead><tbody>{model.variants.map(v=><tr key={v.name}><th scope="row">{v.name}<small>{v.note}</small></th><td>{peso(v.withPlan)}</td><td>{peso(v.withBattery)}</td></tr>)}</tbody></table></div>}
-      <p className={styles.note}>Starting suggested retail prices · Checked {pricesChecked}. <a href={model.priceRef ?? priceSource}>{model.priceRefLabel ?? "VinFast Philippines price list"}</a>. Price, available colour, stock and delivery are confirmed on quotation.</p>
+      <p className={styles.note}>Starting suggested retail prices · Checked {model.priceChecked ?? pricesChecked}. <a href={model.priceRef ?? priceSource}>{model.priceRefLabel ?? "VinFast Philippines price list"}</a>. Price, available colour, stock and delivery are confirmed on quotation.</p>
+      {model.buyingGuide && <p className={styles.note}><Link href={model.buyingGuide.href}>{model.buyingGuide.label} →</Link></p>}
     </section>
     {model.slug === "limo-green" && <TestDriveRequest/>}
     {lisaPhotos.length>0&&<section className={layout.section} aria-labelledby="lisa-photos"><h2 id="lisa-photos">Lisa Dong with the {model.name}</h2><div className={styles.gallery}>{lisaPhotos.map(photo=><figure key={photo.key}><a href={vinfastModelImage(model.slug,photo.key)}><img data-format="portrait" src={vinfastModelImage(model.slug,photo.key)} loading="lazy" decoding="async" alt={photo.caption} width={960} height={576}/></a><figcaption>{photo.caption}<small>{photo.source?<a href={photo.source}>{photo.credit} ↗</a>:photo.credit} · Example vehicle</small></figcaption></figure>)}</div></section>}

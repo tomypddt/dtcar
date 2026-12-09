@@ -1722,10 +1722,12 @@
   {
     "slug": "hoc-lai-xe-so-tu-dong-o-manila-khi-chua-tung-cam-lai",
     "title": "Học lái xe số tự động ở Manila khi chưa từng cầm lái",
-    "description": "Hỏi cách tổ chức buổi đầu. Chọn gói sau khi biết mục tiêu.",
+    "description": "Hỏi lịch học lái xe số tự động tại Manila cho người mới. Gửi khu vực, giờ có thể học và nhu cầu hướng dẫn bằng tiếng Việt.",
     "category": "HỌC LÁI XE",
     "service": "driving-lessons",
-    "summary": "Khi hỏi lớp đầu tiên, cho biết bạn chưa từng lái, muốn tập xe số tự động và cần giáo viên hướng dẫn bằng ngôn ngữ nào.",
+    "summary": "Để hỏi buổi học lái xe số tự động ở Manila, hãy gửi khu vực bạn ở, thời gian rảnh và cho biết bạn chưa từng lái. Nếu muốn học bằng tiếng Việt, nhờ DT Car xác nhận giáo viên, địa điểm và học phí trước khi đặt lịch.",
+    "updated": "2026-12-09",
+    "quickAnswerLink": {"label": "Điền tin nhắn hỏi lịch học lái", "href": "#enquiry-message"},
     "sections": [
       {
         "heading": "Hỏi cách tổ chức buổi đầu",
@@ -1747,8 +1749,8 @@
     ],
     "references": [
       {
-        "label": "DT Car · Học lái xe bằng tiếng Việt",
-        "href": "/vi/hoc-lai-xe-philippines/"
+        "label": "Đã có bằng lái nước ngoài? Xem cách hỏi về sử dụng hoặc chuyển đổi bằng",
+        "href": "/guides/nguoi-viet-da-co-bang-lai-muon-hoi-thu-tuc-o-philippines-bat-dau-tu-dau/"
       },
       {
         "label": "Land Transportation Office · Cơ quan cấp phép",
@@ -1937,10 +1939,12 @@
   {
     "slug": "nguoi-viet-da-co-bang-lai-muon-hoi-thu-tuc-o-philippines-bat-dau-tu-dau",
     "title": "Người Việt đã có bằng lái muốn hỏi thủ tục ở Philippines: bắt đầu từ đâu?",
-    "description": "Gửi phần mô tả trước. Xin tên thủ tục chính thức.",
+    "description": "Đang có bằng lái Việt Nam? Xác định nhu cầu sử dụng, chuyển đổi hoặc xin bằng tại Philippines và hỏi đội DT Car bằng tiếng Việt.",
     "category": "TƯ VẤN BẰNG LÁI",
     "service": "licence",
-    "summary": "Hãy nói rõ bạn đang cần tìm hiểu việc sử dụng bằng hiện có, chuyển đổi bằng hay học để xin bằng mới. Mỗi câu hỏi cần đối chiếu một thủ tục khác nhau.",
+    "summary": "Nếu đang có bằng lái Việt Nam và muốn lái xe tại Philippines, hãy xác định bạn cần hỏi về việc dùng bằng hiện có hay chuyển đổi sang bằng Philippines. Gửi đội DT Car nơi cấp bằng, tình trạng còn hạn và loại xe muốn lái để được hướng dẫn tra đúng thủ tục LTO.",
+    "updated": "2026-12-09",
+    "quickAnswerLink": {"label": "Điền tin nhắn hỏi thủ tục bằng lái", "href": "#enquiry-message"},
     "sections": [
       {
         "heading": "Gửi phần mô tả trước",
@@ -1962,12 +1966,12 @@
     ],
     "references": [
       {
-        "label": "DT Car · Tư vấn bằng lái",
-        "href": "/vi/tu-van-bang-lai-philippines/"
+        "label": "Chưa từng lái? Xem cách hỏi buổi học lái xe số tự động ở Manila",
+        "href": "/guides/hoc-lai-xe-so-tu-dong-o-manila-khi-chua-tung-cam-lai/"
       },
       {
-        "label": "Land Transportation Office · Cơ quan cấp phép",
-        "href": "https://lto.gov.ph/"
+        "label": "LTO Philippines · Hướng dẫn chuyển đổi bằng lái nước ngoài",
+        "href": "https://www.lto.gov.ph/wp-content/uploads/2023/09/9-CC2024-DL-CONVERSION.pdf"
       }
     ],
     "lang": "vi",

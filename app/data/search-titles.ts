@@ -20,7 +20,7 @@ export const storySearchTitles: Record<string,string> = {
 };
 export const guideSearchTitles:Record<string,string>={
 'vinfast-vf3-price-philippines':'VinFast VF 3 Price Philippines: Base, Eco & Plus | DT Car',
-'vinfast-vf5-price-philippines':'VinFast VF 5 Plus Price Philippines | DT Car',
+'vinfast-vf5-price-philippines':'VF 5 Plus Quotation & Test-Drive Checklist | DT Car',
 'vinfast-vf7-eco-plus-price':'VinFast VF 7 Price Philippines: Eco vs Plus | DT Car',
 'car-appraisal-photos-manila':'Car Appraisal Photo Checklist for Manila | DT Car',
 'charging-site-proposal-checklist':'EV Charging Site Proposal Checklist | DT Car',

@@ -1494,17 +1494,19 @@
   },
   {
     "slug": "deed-of-sale-and-transfer-of-ownership-for-a-philippine-used-car",
-    "title": "Deed of sale and transfer of ownership for a Philippine used car",
+    "title": "OR/CR and deed of sale for a Philippine used-car transfer",
     "category": "Selling a car",
     "service": "sell-my-car-manila",
     "lang": "en-PH",
-    "description": "Match the registered owner, buyer and vehicle identifiers against the supporting documents before anyone signs.",
-    "summary": "Match the registered owner, buyer and vehicle identifiers against the supporting documents before anyone signs. Agree who will present the transaction to the receiving LTO office.",
+    "description": "Check what the LTO Official Receipt, Certificate of Registration and deed of sale each show before paying for or handing over a used car.",
+    "summary": "OR means Official Receipt and CR means Certificate of Registration. When buying or selling a used car, ask to see both and compare the registration details with the vehicle and deed of sale. Confirm with the receiving LTO office what it needs to record the transfer.",
+    "updated": "2026-12-09",
     "sections": [
       {
-        "heading": "Applying this to your decision",
+        "heading": "Check what each document shows",
         "paragraphs": [
-          "Ask the receiving office about the deed, registration certificate, official receipt, identity and authority documents and any clearance required for this particular transfer. A signed deed by itself is not confirmation of an updated registration. LTO lists the original deed or applicable transfer instrument and the PNP-HPG vehicle clearance among the requirements. Check which originals, identity and registration records are required for the actual transaction."
+          "The OR records a payment to LTO. Check the registered owner and vehicle identifiers on the CR against the car and the deed of sale. If the seller differs from the registered owner or the CR shows an encumbrance, ask the receiving office which authority or release documents it requires before you pay or release the car.",
+          "Ask the receiving office about the deed, registration records and clearance needed for your transfer. The LTO Citizen’s Charter lists the original deed or applicable transfer instrument and PNP-HPG vehicle clearance among the requirements. Check the current list for your transaction."
         ]
       },
       {

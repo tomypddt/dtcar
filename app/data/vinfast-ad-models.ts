@@ -15,7 +15,8 @@ type Photo = { key: string; caption: string; credit: string; lisa?: boolean; sou
 export type VinfastAdModel = {
   slug: string; campaign: string; name: string; headline: string; segment: string; summary: string;
   withPlan: number; withBattery: number; fee: string; range: string; seats: string; charging: string;
-  priceRef?: string; priceRefLabel?: string; variants?: {name:string; withPlan:number; withBattery:number; note:string}[];
+  priceRef?: string; priceRefLabel?: string; priceChecked?: string; buyingGuide?: {href:string; label:string};
+  variants?: {name:string; withPlan:number; withBattery:number; note:string}[];
   specs: Pair[]; benefits: Pair[]; offers: Pair[]; faq: Pair[];
   photos: Photo[]; sources: Pair[];
 };
@@ -70,10 +71,12 @@ export const vinfastAdModels: VinfastAdModel[] = [
   },
   {
     slug:"vf5",campaign:"dtcar_vinfast_vf5",name:"VF 5 Plus",
-    headline:"VinFast VF 5 Plus: the five-seat EV for city life",
+    headline:"VinFast VF 5 Plus price in the Philippines",
     segment:"Subcompact electric SUV · VF 5 Plus",
-    summary:"A compact SUV for commuting, small families and easy parking. Compare the upfront cost of a battery subscription with the price of a vehicle that includes the battery.",
+    summary:"VinFast lists the five-seat VF 5 Plus from ₱949,000 with a battery subscription or ₱1,099,000 with the battery included. Ask DT Car to itemize the current subscription fee, vehicle price and inclusions before ordering.",
     withPlan:949000,withBattery:1099000,
+    priceChecked:"9 December 2026",
+    buyingGuide:{href:"/guides/vinfast-vf5-plus-vs-vf6-eco-quote/",label:"Compare the VF 5 Plus with the VF 6 Eco"},
     fee:"VinFast’s January 2026 Philippine schedule listed ₱1,950/month up to 2,000 km and ₱2,900/month above that. Confirm the current contract before ordering.",
     seats:"5 seats",range:"326 km NEDC",charging:"<33 min DC",
     specs:[["Seats and luggage","5 seats; 260 L cargo capacity with seats up"],["Motor","Single electric motor, up to 100 kW (135 hp)"],["Manufacturer range","326 km (NEDC)"],["DC charging","10% to 70% in under 33 minutes in ideal conditions"],["Dimensions","3,967 × 1,723 × 1,579 mm"],["Cabin","8-inch touchscreen; Apple CarPlay and Android Auto"],["Airbags","Six, according to the Philippine product page"]],
@@ -85,10 +88,12 @@ export const vinfastAdModels: VinfastAdModel[] = [
   },
   {
     slug:"vf6",campaign:"dtcar_vinfast_vf6",name:"VF 6",
-    headline:"VinFast VF 6: compare the Eco and Plus electric SUVs",
+    headline:"VinFast VF 6 price in the Philippines: Eco and Plus",
     segment:"Compact electric SUV · Eco and Plus",
-    summary:"Choose the VF 6 configuration that fits your commute and family. See both Philippine price pairs, then ask for the trim’s exact features and test-drive availability.",
+    summary:"The VF 6 Eco starts at ₱1,249,000 with a battery subscription or ₱1,499,000 with the battery included. The VF 6 Plus starts at ₱1,409,000 or ₱1,699,000 respectively. Ask for an itemized quote for the trim and battery option you want.",
     withPlan:1249000,withBattery:1499000,
+    priceChecked:"9 December 2026",
+    buyingGuide:{href:"/guides/vf-6-eco-or-plus-for-two-drivers/",label:"Compare VF 6 Eco and Plus on a test drive"},
     fee:"VinFast’s January 2026 Philippine schedule listed ₱2,350/month for both trims. Confirm current terms.",
     variants:[{name:"VF 6 Eco",withPlan:1249000,withBattery:1499000,note:"130 kW / 250 Nm. Manufacturer lists up to 480 km NEDC for the model."},{name:"VF 6 Plus",withPlan:1409000,withBattery:1699000,note:"150 kW / 310 Nm. The Philippine specification page lists eight airbags for Plus."}],
     seats:"5 seats",range:"Up to 480 km NEDC",charging:"≈25 min DC",
