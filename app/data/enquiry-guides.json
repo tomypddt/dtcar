@@ -416,8 +416,9 @@
     "category": "USED CARS",
     "service": "used-cars-manila",
     "lang": "en-PH",
-    "description": "With a total ceiling of ₱300,000, a ₱280,000 example leaves ₱20,000 for inspection, ownership paperwork and immediate maintenance together.",
-    "summary": "With a total ceiling of ₱300,000, a ₱280,000 example leaves ₱20,000 for inspection, ownership paperwork and immediate maintenance together.",
+    "description": "How to shortlist used cars under ₱300,000 in the Philippines without exceeding your total budget. Allow for inspection, paperwork and immediate work.",
+    "summary": "With a total ceiling of ₱300,000, a car advertised at ₱280,000 leaves ₱20,000 for inspection, ownership paperwork, insurance and immediate maintenance together. This is an example, not a quote. Request available vehicles below your purchase-price limit and confirm the actual costs for each car.",
+    "updated": "2026-12-09",
     "sections": [
       {
         "heading": "Applying this to your decision",
@@ -428,7 +429,7 @@
       {
         "heading": "Before you commit",
         "paragraphs": [
-          "Collect actual estimates first. If they exceed the remainder, negotiate the vehicle price or move to a lower-priced shortlist."
+          "Collect actual estimates first. Check the exact year and variant, odometer reading, ownership documents, recent photos, disclosed faults and current availability before travelling. If the total exceeds your budget, negotiate the purchase price or move to a lower-priced shortlist."
         ]
       }
     ],

@@ -2,8 +2,9 @@
   {
     "slug": "used-car-500k-manila-shortlist",
     "title": "Buying a used car under ₱500,000 in Manila",
-    "description": "Build a shortlist around a total budget of ₱500,000 and request currently available cars to view.",
-    "summary": "A ₱500,000 budget can mean two different things: the maximum purchase price or everything you can spend before the first drive. Tell the seller which ceiling applies so the shortlist leaves room for the work each car actually needs.",
+    "description": "Buying a used car under ₱500,000 in Manila? Set your vehicle-price ceiling and reserve for inspection, paperwork and repairs. Ask for current cars.",
+    "summary": "If ₱500,000 is your total used-car budget, subtract the money you need for inspection, ownership paperwork, insurance and immediate work before setting the vehicle-price limit. For example, reserving ₱40,000 leaves ₱460,000 for the car. Ask DT Car for available cars within your actual ceiling; this is a budgeting example, not a stock list.",
+    "updated": "2026-12-09",
     "category": "USED CARS",
     "service": "used-cars-manila",
     "sections": [
@@ -16,7 +17,7 @@
       {
         "heading": "Turn the ceiling into a buying brief",
         "paragraphs": [
-          "Suppose you want to keep ₱40,000 for initial expenses. That gives you a ₱460,000 vehicle-price ceiling. This is a budgeting example, not an estimate of transfer costs or repairs. Ask which costs are included in each offer before using that number to shortlist.",
+          "Divide your shortlist into the purchase amount, required expenses before use, and optional work that can wait. Ask which costs are included in each written offer and use actual estimates for paperwork, insurance and repairs rather than a fixed allowance.",
           "Specify automatic or manual, the number of regular passengers and your viewing area. One non-negotiable requirement is more helpful than a long list of favourite models."
         ]
       },

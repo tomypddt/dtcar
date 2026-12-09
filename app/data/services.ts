@@ -211,7 +211,7 @@ export const services: Service[] = [
       { title: "Confirm your appointment", text: "Get the date, time and depot address from the recruitment team before travelling. If you already applied, include your reference in the same message thread." },
     ],
     questions: [{ question: "What if I want to rent a vehicle for my own trips?", answer: "Use the Green GSM EV rental programme linked below. The rental team handles vehicle availability and rental terms." }],
-    references: [{ label: "DT Car driver recruitment page", href: "https://www.facebook.com/profile.php?id=61591407076129" }, { label: "Green GSM Philippines driver information", href: "https://www.greengsm.ph/en/driver-car" }],
+    references: [{ label: "DT Car driver recruitment page", href: "https://www.facebook.com/profile.php?id=61591407076129" }, { label: "Green GSM Philippines driver information", href: "https://www.greengsm.ph/en/driver-car" }, { label: "Cainta, Taguig and Metro Manila depot appointment guide (Filipino)", href: "/guides/green-gsm-driver-depot-metro-manila/" }],
     stories: ["green-gsm-driver-recruitment"],
     related: "green-gsm-rental-pasada",
   },

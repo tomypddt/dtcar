@@ -2331,19 +2331,21 @@
   },
   {
     "slug": "vinfast-vf3-magkano-filipino",
-    "title": "Magkano ang VinFast VF 3 kung may battery subscription?",
-    "description": "Tingnan ang Philippine VF 3 starting prices at ihambing ang dalawang battery arrangement sa parehong quote.",
+    "title": "Magkano ang VinFast VF 3 Base, Eco at Plus sa Pilipinas?",
+    "description": "Ihambing ang VF 3 Base, Eco at Plus sa Pilipinas, may battery subscription o kasama ang baterya. Humingi ng kasalukuyang quotation.",
     "category": "VINFAST",
     "service": "vinfast-test-drive",
     "photo": "/images/web/showroom.webp",
     "lang": "fil-PH",
     "date": "2026-11-25",
-    "summary": "Sa opisyal na Philippine price list na tiningnan noong 25 Nobyembre 2026, mula ₱590,000 ang VF 3 na may battery subscription at mula ₱745,000 ang walang subscription. Ang pagitan sa panimulang presyo ay ₱155,000.",
+    "summary": "Sa Philippine price list na tiningnan noong 25 Nobyembre 2026, mula ₱590,000 ang Base na may battery subscription at ₱745,000 kung kasama ang baterya. Sa mga ulat noong 8 Disyembre 2026, ang Eco ay ₱599,000 o ₱755,000 at ang Plus ay ₱629,000 o ₱785,000, ayon sa battery arrangement. Hiwalay pa ang buwanang bayad sa subscription. Kumpirmahin ang presyo at stock sa DT Car.",
+    "quickAnswerLink": {"href": "/products-services/vinfast/vf3/", "label": "Tingnan ang VF 3 variants at humingi ng quote (English model page)"},
+    "updated": "2026-12-09",
     "sections": [
       {
         "heading": "Alin ang bagay sa paggamit mo?",
         "paragraphs": [
-          "Ilista ang tinatayang kilometrahe mo kada buwan at gaano katagal mong balak gamitin ang kotse. Humingi ng nakasulat na kasalukuyang bayad sa subscription at mga kondisyong applicable sa iyo. Hindi sapat ang ₱155,000 na agwat para malaman kung alin ang mas mura sa buong panahon ng paggamit."
+          "Ilista ang tinatayang kilometrahe mo kada buwan at gaano katagal mong balak gamitin ang kotse. Humingi ng nakasulat na kasalukuyang bayad sa subscription at mga kondisyong applicable sa iyo. Hindi sapat ang agwat sa presyo ng bawat variant para malaman kung alin ang mas mura sa buong panahon ng paggamit."
         ]
       },
       {
@@ -2365,7 +2367,9 @@
       {
         "href": "https://vinfastauto.ph/en/price-list",
         "label": "Opisyal na presyo ng VinFast Philippines"
-      }
+      },
+      {"href": "https://unbox.ph/news/vinfast-vf3-eco-plus/", "label": "Ulat sa VF 3 Eco at Plus prices, 8 Disyembre 2026"},
+      {"href": "https://auto.yugatech.com/news/vinfast-vf-3-eco-and-plus-arrive-in-ph-from-599-000/", "label": "Ulat sa Philippine arrival at prices, 8 Disyembre 2026"}
     ]
   }
 ]

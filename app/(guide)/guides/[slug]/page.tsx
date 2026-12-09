@@ -111,6 +111,31 @@ export default async function GuidePage({params}: Props) {
  const cardCopy = serviceCard && (g.lang === "vi"
    ? [viCardText[serviceCard.kind], serviceCard.label]
    : cardTranslations[g.lang]?.[serviceCard.kind] ?? enCardCopy[serviceCard.kind]);
+ const earlyServiceLinks: Record<string, {href: string; label: string}> = {
+   "used-cars-manila": {href:"/products-services/used-cars/",label:"Browse DT Car’s used-car options and ask what is available"},
+   "sell-my-car-manila": {href:"/products-services/sell-your-car/",label:"Send your vehicle details for an appraisal"},
+   "vinfast-test-drive": {href:"/products-services/vinfast/",label:"Compare VinFast models and request a quote"},
+   "vinfast-vf6-vf7-philippines": {href:"/products-services/vinfast/",label:"Compare VinFast models and request a quote"},
+   "vinfast-workshop-service": {href:"/business/vinfast-workshop-service/",label:"Ask about a VinFast service appointment"},
+   "fleet-installation": {href:"/business/fleet-installation/",label:"Request a fleet installation quotation"},
+   "electric-fleet-quotation-philippines": {href:"/business/electric-fleet-quotation-philippines/",label:"Request a fleet vehicle quotation"},
+   "vgreen-charging-site-proposal": {href:"/business/vgreen-charging-site-proposal/",label:"Send a V-Green site proposal"}
+ };
+ const cardLocalPath = serviceCard?.href.startsWith(origin + "/") ? serviceCard.href.slice(origin.length) : undefined;
+ const specificModelPath = cardLocalPath && /^\/products-services\/vinfast\/(?:vf3|vf5|vf6|vf7|vf8|vf9|limo-green|mpv-7)\/$/.test(cardLocalPath) ? cardLocalPath : undefined;
+ const specificTourPath = cardLocalPath && cardLocalPath.startsWith("/products-services/tour-philippines/") ? cardLocalPath : undefined;
+ const earlyServiceLink = g.quickAnswerLink
+   ?? (g.lang === "en-PH"
+     ? (specificModelPath && serviceCard?.kind === "vinfast"
+       ? {href:specificModelPath,label:"See the model, price options and ask for a quote"}
+       : earlyServiceLinks[g.service])
+     : g.lang === "vi" && isTravel
+       ? {href:specificTourPath ?? "/products-services/tour-philippines/",label:"Xem lịch trình và hỏi báo giá DT Tour"}
+       : g.lang === "vi" && g.service === "driving-lessons" && g.slug !== "hoc-lai-xe-so-tu-dong-o-manila-khi-chua-tung-cam-lai"
+         ? {href:"/guides/hoc-lai-xe-so-tu-dong-o-manila-khi-chua-tung-cam-lai/",label:"Xem hướng dẫn đăng ký học lái và liên hệ đội tiếng Việt"}
+         : g.lang === "vi" && g.service === "licence" && g.slug !== "nguoi-viet-da-co-bang-lai-muon-hoi-thu-tuc-o-philippines-bat-dau-tu-dau"
+           ? {href:"/guides/nguoi-viet-da-co-bang-lai-muon-hoi-thu-tuc-o-philippines-bat-dau-tu-dau/",label:"Xem hướng dẫn và hỏi đội tư vấn bằng lái tiếng Việt"}
+           : undefined);
  const cardHeading = ({vi:"Dịch vụ DT Car", "zh-Hans":"DT Car 服务", ko:"DT Car 서비스"} as Record<string,string>)[g.lang] ?? "DT Car services";
  const structuredData = {
    "@graph": [
@@ -151,7 +176,7 @@ export default async function GuidePage({params}: Props) {
  <header className="knowledgeHead"><p className="eyebrow">{displayCategory}</p><h1>{g.title}</h1><p>{g.intro ?? g.description}</p><small>DT Car · <time dateTime={g.date}>{formattedDate}</time></small></header>
  <div className="guideLayout"><div className="guideContent">
  <aside id="quick-answer" className="answerBox"><strong>{labels.quick}</strong><p>{g.summary}</p>
- {g.quickAnswerLink && <p><Link href={g.quickAnswerLink.href}>{g.quickAnswerLink.label}</Link></p>}
+ {earlyServiceLink && <p><Link href={earlyServiceLink.href}>{earlyServiceLink.label}</Link></p>}
  {gsmMessenger && <p><a className="guideAction" href={gsmMessenger} data-enquiry-service={g.service}>{gsmActionLabel} →</a></p>}
  {comparisonRental && <p><a className="guideAction" href={comparisonRental.action.href + "?ref=" + encodeURIComponent(g.slug)} data-enquiry-service={comparisonRental.slug}>{gsmActionLabels.rental} →</a></p>}
  </aside>
