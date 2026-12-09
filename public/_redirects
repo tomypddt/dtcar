@@ -38,3 +38,22 @@
 /business/ads/vinfast/vf8/ /products-services/vinfast/vf8/ 301
 /business/ads/vinfast/vf9 /products-services/vinfast/vf9/ 301
 /business/ads/vinfast/vf9/ /products-services/vinfast/vf9/ 301
+
+# Old HTML routes still reported in Search Console.
+/contact.html /contact/ 301
+/services.html /products-services/ 301
+/about.html /about/ 301
+/team.html /about/ 301
+
+# Previously published image URLs with numeric suffixes. Redirect to the same original image.
+/images/360EFD10-780F-41E9-8A38-905566633118.jpeg-8 /images/360EFD10-780F-41E9-8A38-905566633118.jpeg 301
+/images/3B201622-AA7A-4A05-B30C-C22C209A3814.jpeg0 /images/3B201622-AA7A-4A05-B30C-C22C209A3814.jpeg 301
+/images/85F9AFEC-BC83-4902-8DDD-83A832C18996.jpeg-9 /images/85F9AFEC-BC83-4902-8DDD-83A832C18996.jpeg 301
+/images/6F53F67D-A5E1-4A3F-861A-B98108F6A9FB.jpeg1 /images/6F53F67D-A5E1-4A3F-861A-B98108F6A9FB.jpeg 301
+/images/A4857DB4-1CEC-48EB-85F1-563DD51DB9A0.jpeg5 /images/A4857DB4-1CEC-48EB-85F1-563DD51DB9A0.jpeg 301
+/images/85F9AFEC-BC83-4902-8DDD-83A832C18996.jpeg8 /images/85F9AFEC-BC83-4902-8DDD-83A832C18996.jpeg 301
+/images/FB2022D8-E30A-4A48-A324-52203B363079.jpeg6 /images/FB2022D8-E30A-4A48-A324-52203B363079.jpeg 301
+/images/story-limogreen.jpeg0 /images/story-limogreen.jpeg 301
+/images/FCB32BDB-21C2-492C-B2FA-4B62CA7BD9D7.jpeg3 /images/FCB32BDB-21C2-492C-B2FA-4B62CA7BD9D7.jpeg 301
+/images/FB2022D8-E30A-4A48-A324-52203B363079.jpeg-7 /images/FB2022D8-E30A-4A48-A324-52203B363079.jpeg 301
+/images/91526570-951A-4990-A2C8-BCAE9773E638.jpeg-2 /images/91526570-951A-4990-A2C8-BCAE9773E638.jpeg 301
