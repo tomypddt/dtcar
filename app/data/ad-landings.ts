@@ -60,6 +60,7 @@ export const adLandings: AdLanding[] = [
     ],
     brief: ["Year, make, model, variant and odometer reading", "City, asking price and clear photos", "Ownership or financing status only. Do not send IDs or original papers in the first message."],
     questions: [
+      ["Paano magpa-appraise ng kotse sa Metro Manila?", "I-message ang We Buy Cars. Ipadala ang taon, modelo, kilometrahe, lungsod at mga bagong litrato. Kung may natitira pang hulog, sabihin ito sa unang mensahe. Kumpirmahin sa bangko ang halagang kailangang bayaran at kung kailan makukuha ang mga dokumento."],
       ["How can I compare a trade-in with a direct cash sale?", "Ask for the cash offer on your current car and a separate written price for the replacement. Compare the amount you would pay after fees and any outstanding finance. Send the same mileage, photos and condition notes for both estimates."],
       ["Is an estimate a final offer?", "No. A final offer depends on inspection, condition and verification of the vehicle and ownership details."],
       ["Who receives my message?", "The link opens the DT Car We Buy Cars Messenger page for seller enquiries, not the retail sales inbox."],
@@ -102,6 +103,7 @@ export const adLandings: AdLanding[] = [
     ],
     brief: ["Ngày dự kiến, số khách và nơi xuất phát", "Số ngày, điểm muốn đến và hoạt động ưu tiên", "Ngân sách dự kiến và nhu cầu xe riêng hoặc đón sân bay"],
     questions: [
+      ["Muốn hỏi xe một chiều hoặc đón tại NAIA, cần gửi gì?", "Gửi ngày đi, điểm đón và điểm trả cụ thể, số khách và số vali. Nếu đón ở NAIA, thêm số hiệu chuyến bay và nhà ga. Với chặng Manila đến Clark, ghi rõ điểm trả là sân bay hay khách sạn. Hỏi DT Tour xác nhận xe, tổng giá một chiều, phí cao tốc, đỗ xe và thời gian chờ trước khi đặt."],
       ["Khởi hành từ Hà Nội hoặc TP.HCM, nên gửi gì để nhận báo giá?", "Gửi sân bay khởi hành, ngày có thể đi, số đêm và số người lớn, trẻ em. Cho biết bạn muốn đi Manila, Cebu – Bohol hay Boracay. Yêu cầu báo riêng dịch vụ tại Philippines, chặng bay nội địa và vé quốc tế để so cùng phạm vi."],
       ["Tour có bao gồm vé máy bay và khách sạn không?", "Tùy lịch trình. Yêu cầu bảng báo giá ghi rõ các khoản đã bao gồm và các khoản cần tự đặt trước khi đóng cọc."],
       ["Có tư vấn cho nhóm đang ở Việt Nam không?", "Có thể nhắn bằng tiếng Việt để lên lịch với DT Tour. Gửi thành phố khởi hành và ngày dự kiến để đội tư vấn sắp xếp phương án."],

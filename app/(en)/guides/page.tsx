@@ -19,7 +19,7 @@ export default function GuidesPage() {
       <h1>Car, EV and driver guides in the Philippines</h1>
       <p>Looking for a vehicle or a service rather than an article? Start with the relevant DT Car enquiry page. For used cars, ask for current availability and a viewing by appointment.</p>
       <nav className="topicLinks" aria-label="Vehicle and service enquiries">
-        <a href="/products-services/used-cars/">Browse used cars in Metro Manila</a>
+        <a href="/products-services/used-cars/">Ask which used cars are available in Metro Manila</a>
         <a href="/products-services/sell-your-car/">Request a car appraisal</a>
         <a href="/products-services/vinfast/vf3/">VinFast VF 3 prices and battery options</a>
         <a href="/products-services/vinfast/vf7/">VinFast VF 7 prices and variants</a>
