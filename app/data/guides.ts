@@ -41,14 +41,20 @@ const content: Guide[] = [
   ...gsmGuides,
   {
     "slug": "vinfast-vf3-price-philippines",
-    "title": "VinFast VF 3 Price in the Philippines: Battery Options",
-    "description": "Compare the Philippine VF 3 starting prices of ₱590,000 with battery subscription and ₱745,000 with battery included, checked 25 November 2026.",
+    "title": "VinFast VF 3 Price in the Philippines: Base, Eco and Plus",
+    "description": "Compare VF 3 Base, Eco and Plus prices in the Philippines, from ₱590,000 with battery subscription. Check battery-inclusive prices and request a quote.",
     "category": "VINFAST",
     "service": "vinfast-test-drive",
-    "summary": "For the base VF 3, VinFast’s Philippine price list checked on 25 November 2026 showed ₱590,000 with a separate battery subscription or ₱745,000 with the battery included. The first price excludes the recurring battery fee. Ask for a current quote for the base VF 3 or VF 3 Plus, including the battery arrangement, other charges and availability.",
+    "summary": "VF 3 Base starts at ₱590,000 with battery subscription or ₱745,000 with the battery included, according to the Philippine price list. Philippine launch reports on 8 December 2026 list Eco at ₱599,000 or ₱755,000 and Plus at ₱629,000 or ₱785,000, respectively. Subscription prices exclude the recurring fee. Confirm the exact trim, current quote and availability with DT Car.",
     "quickAnswerLink": { "href": "/products-services/vinfast/vf3/", "label": "See VF 3 prices, battery options and request a quote" },
     "updated": "2026-12-09",
     "sections": [
+      {
+        "heading": "What is different about the Eco and Plus?",
+        "paragraphs": [
+          "VinFast introduced the two additional trims in November 2026. Philippine automotive publications reported their arrival and prices on 8 December. Both add phone integration and second-row ISOFIX points; Plus adds factory-installed rear camera, power-folding mirrors and wheel covers. Confirm the equipment and availability before paying. The original base-price comparison below remains based on the official price list."
+        ]
+      },
       {
         "heading": "Use your planned ownership period",
         "paragraphs": [
@@ -97,7 +103,9 @@ const content: Guide[] = [
       {
         "label": "Official VF 3 model information",
         "href": "https://shop.vinfastauto.ph/vf3"
-      }
+      },
+      {"label": "VinFast Eco and Plus announcement (November 2026)", "href": "https://vinfastauto.us/investor-relations/news/vinfast-philippines-introduces-vf-3-plus-and-vf-3-eco-bringing-more-style"},
+      {"label": "Philippine arrival and prices (8 December 2026)", "href": "https://auto.yugatech.com/news/vinfast-vf-3-eco-and-plus-arrive-in-ph-from-599-000/"}
     ],
     "lang": "en-PH",
     "related": [
