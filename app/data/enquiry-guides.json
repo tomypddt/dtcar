@@ -7596,7 +7596,7 @@
     "service": "sell-my-car-manila",
     "lang": "en-PH",
     "description": "Record the date first seen, the latest asking price and whether the seller can confirm the vehicle is still on offer.",
-    "summary": "Record the date first seen, the latest asking price and whether the seller can confirm the vehicle is still on offer.",
+    "summary": "When an online listing is months old, check whether the car is still available and when its asking price last changed. Compare cars of the same year and variant with similar mileage and condition. For an estimate on your own car, send its details and recent photos to We Buy Cars.",
     "sections": [
       {
         "heading": "Applying this to your decision",
@@ -7624,7 +7624,8 @@
       "used-car-valuation-philippines",
       "how-to-compare-a-dealer-offer-with-an-online-asking-price"
     ],
-    "enquiry": "I would like to ask DT Car about this guide: Car valuation when online listings are months old."
+    "enquiry": "I'd like an initial appraisal for my car. Year, make, model and variant: __. Mileage: __ km. City: __. Condition and recent repairs: __. Paid off or still financed: __. I can attach recent exterior, cabin and odometer photos.",
+    "updated": "2026-12-10"
   },
   {
     "slug": "selling-your-car-with-original-and-aftermarket-wheels",
