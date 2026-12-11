@@ -1,6 +1,3 @@
-pyenv: cannot rehash: /Users/imac/.pyenv/shims isn't writable
-pyenv: cannot rehash: /Users/imac/.pyenv/shims isn't writable
-pyenv: cannot rehash: /Users/imac/.pyenv/shims isn't writable
 import Link from "next/link";
 import type {ReactNode} from "react";
 import ProductsNavLink from "./ProductsNavLink";

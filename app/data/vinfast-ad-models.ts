@@ -1,6 +1,3 @@
-pyenv: cannot rehash: /Users/imac/.pyenv/shims isn't writable
-pyenv: cannot rehash: /Users/imac/.pyenv/shims isn't writable
-pyenv: cannot rehash: /Users/imac/.pyenv/shims isn't writable
 export const vinfastHub = "/products-services/vinfast/";
 export const compareLimoMpvPath = vinfastHub + "compare-limo-mpv7/";
 export const vinfastModelPath = (slug: string) => vinfastHub + slug + "/";

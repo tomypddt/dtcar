@@ -1,6 +1,3 @@
-pyenv: cannot rehash: /Users/imac/.pyenv/shims isn't writable
-pyenv: cannot rehash: /Users/imac/.pyenv/shims isn't writable
-pyenv: cannot rehash: /Users/imac/.pyenv/shims isn't writable
 import guideServiceCards from "@/app/data/guide-service-cards.json";
 import { SalesEnquiry } from "@/app/components/SalesEnquiry";
 import { guideAlternates } from "@/app/data/guide-alternates";
