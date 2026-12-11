@@ -1,6 +1,3 @@
-pyenv: cannot rehash: /Users/imac/.pyenv/shims isn't writable
-pyenv: cannot rehash: /Users/imac/.pyenv/shims isn't writable
-pyenv: cannot rehash: /Users/imac/.pyenv/shims isn't writable
 import PhotoCollection from "@/app/components/PhotoCollection";
 import { photoGroups, servicePhotoGroups } from "@/app/data/photo-collection";
 import EditorialHero from "@/app/components/EditorialHero";

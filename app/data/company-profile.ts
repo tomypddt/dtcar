@@ -1,6 +1,3 @@
-pyenv: cannot rehash: /Users/imac/.pyenv/shims isn't writable
-pyenv: cannot rehash: /Users/imac/.pyenv/shims isn't writable
-pyenv: cannot rehash: /Users/imac/.pyenv/shims isn't writable
 export const companyProfiles={
   "en": {
     "label": "DT Car",

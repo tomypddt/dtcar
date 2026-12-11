@@ -1,6 +1,3 @@
-pyenv: cannot rehash: /Users/imac/.pyenv/shims isn't writable
-pyenv: cannot rehash: /Users/imac/.pyenv/shims isn't writable
-pyenv: cannot rehash: /Users/imac/.pyenv/shims isn't writable
 "use client";
 import { useId, useRef, useState } from "react";
 import css from "./campaign-details.module.css";
