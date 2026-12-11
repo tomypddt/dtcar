@@ -1,3 +1,6 @@
+pyenv: cannot rehash: /Users/imac/.pyenv/shims isn't writable
+pyenv: cannot rehash: /Users/imac/.pyenv/shims isn't writable
+pyenv: cannot rehash: /Users/imac/.pyenv/shims isn't writable
 import TestDriveRequest from "@/app/components/TestDriveRequest";
 import BusinessStory from "@/app/components/BusinessStory";
 import PhotoCollection from "@/app/components/PhotoCollection";
@@ -17,7 +20,7 @@ export function generateStaticParams(){return vinfastAdModels.map(({slug})=>({mo
 function getModel(slug: string){return vinfastAdModels.find((model)=>model.slug===slug) ?? notFound();}
 export async function generateMetadata({params}:Props){
   const model=getModel((await params).model);
-  const title = model.slug === "vf5" || model.slug === "vf6" ? `${model.headline} | DT Car` : `VinFast ${model.name} Price, Specs & Offers | DT Car`;
+  const title = model.slug === "limo-green" ? "VinFast Limo Green Price in the Philippines | DT Car" : model.slug === "vf5" || model.slug === "vf6" ? `${model.headline} | DT Car` : `VinFast ${model.name} Price, Specs & Offers | DT Car`;
   const description = model.slug === "vf6"
     ? "See Philippine starting prices for VF 6 Eco and Plus with a battery subscription or with the battery included. Ask DT Car for a quote by trim."
     : `From ${peso(model.withPlan)} with battery subscription or ${peso(model.withBattery)} with battery included. See photos, Philippine specs and ask DT Car for a quote.`;
@@ -38,15 +41,16 @@ export default async function ModelPage({params}:Props){
     <nav className={layout.crumb} aria-label="Breadcrumb"><Link href={adHubPath}>Products / Services</Link><span>/</span><Link href={vinfastHub}>VinFast</Link><span>/</span><span aria-current="page">{model.name}</span></nav>
     <header className={layout.hero}><div>
       <p className={layout.kicker}>{model.segment}</p><h1>{model.headline}</h1><p className={layout.lead}>{model.summary}</p>
-      {model.slug !== "vf5" && model.slug !== "vf6" && <div className={styles.quickPrice}><strong>From {peso(model.withPlan)}</strong><span>With battery subscription. Recurring fee separate.</span></div>}
+      {model.slug !== "limo-green" && model.slug !== "vf5" && model.slug !== "vf6" && <div className={styles.quickPrice}><strong>From {peso(model.withPlan)}</strong><span>With battery subscription. Recurring fee separate.</span></div>}
       <p><a className={layout.button} href="#test-drive" data-drive-position="model_price" data-drive-model={model.name}>Request a {model.name} test drive</a></p>
       <Quote model={model}/>
     </div><figure className={layout.heroPhoto}><img src={heroPath} alt={hero.caption} width={1200} height={720} fetchPriority="high"/><figcaption>{hero.credit} · Photo is not confirmation of current stock.</figcaption></figure></header>
     <section className={styles.stats} aria-label="At a glance">{[[model.seats,"Seating"],[model.range,"Manufacturer test range"],[model.charging,"10% to 70% in ideal conditions"]].map(([value,label])=><div key={label}><strong>{value}</strong><span>{label}</span></div>)}</section>
-    <section className={layout.section}><h2>Philippines price and battery options</h2>
+    <section id="prices" className={layout.section}><h2>Philippines price and battery options</h2>
       <div className={styles.priceGrid}><div><h3>With battery subscription</h3><strong>{peso(model.withPlan)}</strong><p>{model.fee}</p></div><div><h3>Battery included</h3><strong>{peso(model.withBattery)}</strong><p>Vehicle purchase includes the battery, with no separate battery subscription. Ask for the final written amount, optional items and inclusions.</p></div></div>
       {model.variants && <div className={styles.tableWrap}><table className={styles.variantTable}><caption>Compare trims</caption><thead><tr><th scope="col">Trim</th><th scope="col">Battery subscription</th><th scope="col">Battery included</th></tr></thead><tbody>{model.variants.map(v=><tr key={v.name}><th scope="row">{v.name}<small>{v.note}</small></th><td>{peso(v.withPlan)}</td><td>{peso(v.withBattery)}</td></tr>)}</tbody></table></div>}
       <p className={styles.note}>Starting suggested retail prices · Checked {model.priceChecked ?? pricesChecked}. <a href={model.priceRef ?? priceSource}>{model.priceRefLabel ?? "VinFast Philippines price list"}</a>. Price, available colour, stock and delivery are confirmed on quotation.</p>
+      {model.slug === "limo-green" && <Quote model={model}/>}
       {model.buyingGuide && <p className={styles.note}><Link href={model.buyingGuide.href}>{model.buyingGuide.label} →</Link></p>}
     </section>
     <TestDriveRequest initialModel={model.name}/>
