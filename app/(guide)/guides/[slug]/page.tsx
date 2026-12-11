@@ -35,7 +35,7 @@ const viCardText: Record<string,string> = {
   driving:"DT Car có dịch vụ dạy lái xe và hỗ trợ thủ tục bằng lái tại Philippines.",
   tour:"Xem các lịch trình và lựa chọn tour từ DT Tour.",
   transfer:"Tra giá xe theo tuyến, điểm đón và nhu cầu hành lý của đoàn.",
-  "used-buy":"Xem danh sách xe cũ DT Car đã công bố và hỏi lịch xem xe.",
+  "used-buy":"Gửi ngân sách và mẫu xe bạn muốn tìm. DT Car sẽ kiểm tra xe còn bán và trao đổi lịch xem.",
   "used-sell":"Gửi thông tin xe để DT Car trao đổi về việc định giá.",
   workshop:"Hỏi DT Car về lịch kiểm tra hay bảo dưỡng VinFast.",
   contact:"Xem các kênh liên hệ chính thức của DT Car.",
@@ -44,15 +44,16 @@ const viCardText: Record<string,string> = {
 const enCardCopy: Record<string,[string,string]> = {
   tour:["Explore itineraries and tour options from DT Tour.","See tour options"],
   transfer:["Check a chauffeured ride estimate for your route and luggage needs.","Check ride estimates"],
-  "used-buy":["Browse DT Car’s published used-car selection and ask about availability.","Browse used cars"],
+  "used-buy":["Tell DT Car your budget and preferred model. Ask which cars are available and where you can view them.","Ask about available cars"],
   "used-sell":["Share your vehicle details with DT Car to ask about an appraisal.","Request an appraisal"],
   workshop:["Ask DT Car about a VinFast inspection or service appointment.","Ask about servicing"],
   contact:["Find DT Car’s official channels and contact the appropriate team.","See contact options"],
   vinfast:["Explore VinFast options and ask DT Car about a quote or a test drive.","Explore VinFast"]
 };
 const cardTranslations: Record<string,Record<string,[string,string]>> = {
-  "zh-Hans":{"used-buy":["查看 DT Car 已发布的二手车信息，咨询库存。","查看二手车"],"used-sell":["向 DT Car 提供车辆信息并咨询估价。","咨询二手车估价"],vinfast:["了解 VinFast 车型，并向 DT Car 咨询。","查看 VinFast"]},
-  ko:{"used-buy":["DT Car의 중고차 목록을 보고 차량 상태와 재고를 문의하세요.","중고차 보기"],"used-sell":["DT Car에 차량 정보를 보내고 매입 견적을 문의하세요.","차량 견적 문의"],vinfast:["VinFast 모델과 견적을 알아보세요.","차량 보기"],transfer:["이동 경로와 짐에 맞는 차량을 알아보세요.","차량 요금 확인"]}
+  "zh-Hans":{"used-buy":["告诉 DT Car 您的预算和意向车型，咨询在售车辆及看车地点。","咨询在售二手车"],"used-sell":["向 DT Car 提供车辆信息并咨询估价。","咨询二手车估价"],vinfast:["了解 VinFast 车型，并向 DT Car 咨询。","查看 VinFast"]},
+  "fil-PH":{"used-buy":["Ibigay ang budget at modelong hinahanap mo. Itanong kung aling sasakyan ang available at kung saan ito puwedeng tingnan.","Magtanong tungkol sa available na sasakyan"]},
+  ko:{"used-buy":["예산과 원하는 차종을 알려 주세요. 현재 판매 중인 차량과 차량을 볼 수 있는 장소를 문의하세요.","판매 중인 중고차 문의"],"used-sell":["DT Car에 차량 정보를 보내고 매입 견적을 문의하세요.","차량 견적 문의"],vinfast:["VinFast 모델과 견적을 알아보세요.","차량 보기"],transfer:["이동 경로와 짐에 맞는 차량을 알아보세요.","차량 요금 확인"]}
 };
 export default async function GuidePage({params}: Props) {
  const g=getGuide((await params).slug), service=services.find(s=>s.slug===g.service), url=origin+guidePath(g.slug);
@@ -109,7 +110,7 @@ export default async function GuidePage({params}: Props) {
  const photoAtSection = guidePhotosBySection(g);
  const serviceCard = guideServiceBySlug[g.slug];
  const cardCopy = serviceCard && (g.lang === "vi"
-   ? [viCardText[serviceCard.kind], serviceCard.label]
+   ? [viCardText[serviceCard.kind], serviceCard.kind === "used-buy" ? "Hỏi xe đang bán" : serviceCard.label]
    : cardTranslations[g.lang]?.[serviceCard.kind] ?? enCardCopy[serviceCard.kind]);
  const earlyServiceLinks: Record<string, {href: string; label: string}> = {
    "used-cars-manila": {href:"/products-services/used-cars/",label:"Browse DT Car’s used-car options and ask what is available"},
