@@ -75,7 +75,11 @@ export default function TestDriveRequest({ initialModel = "Undecided" }: { initi
         throw new Error();
       }
       setReceived(true);
-      track("generate_lead",fields.name.startsWith("[TEST]")?{internal_test:1,debug_mode:1}:{});
+      if (/^\[test\]/i.test(fields.name)) {
+        track("test_drive_qa_success", {internal_test:1, debug_mode:1});
+      } else {
+        track("generate_lead");
+      }
     } catch { setFailed(true);track("test_drive_error",{error_type:category}); }
     finally {sending.current=false;setBusy(false);}
   }
