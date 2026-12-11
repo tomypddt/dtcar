@@ -1,3 +1,6 @@
+pyenv: cannot rehash: /Users/imac/.pyenv/shims isn't writable
+pyenv: cannot rehash: /Users/imac/.pyenv/shims isn't writable
+pyenv: cannot rehash: /Users/imac/.pyenv/shims isn't writable
 export const vinfastHub = "/products-services/vinfast/";
 export const compareLimoMpvPath = vinfastHub + "compare-limo-mpv7/";
 export const vinfastModelPath = (slug: string) => vinfastHub + slug + "/";
@@ -25,17 +28,17 @@ const local = "DT Car photo library";
 export const vinfastAdModels: VinfastAdModel[] = [
   {
     slug: "limo-green", campaign: "dtcar_vinfast_limo_green", name: "Limo Green",
-    headline: "VinFast Limo Green: seven seats for passenger and fleet operations",
+    headline: "VinFast Limo Green price in the Philippines",
     segment: "7-seat electric MPV · Fleet or private purchase",
-    summary: "Limo Green starts at ₱1,099,000 with a battery subscription or ₱1,399,000 with the battery included. See the white Limo Green in the gallery, then ask DT Car for a cash or financed quote for your city.",
-    withPlan: 1099000, withBattery: 1399000,
+    summary: "Limo Green starts at ₱1,099,000 with a battery subscription or ₱1,399,000 with the battery included. Both prices are for the seven-seat electric MPV. Ask for a written cash or financing quote for your city.",
+    withPlan: 1099000, withBattery: 1399000, priceChecked: "11 December 2026",
     fee: "The battery plan is separate from the vehicle price. Ask for the current fee, mileage bands and commercial-use terms in writing.",
     seats: "7 seats", range: "450 km NEDC", charging: "≈30 min DC",
     specs: [["Seating","7 across three rows"],["Usable battery","60.13 kWh"],["Maximum motor output","150 kW / 280 Nm"],["Drivetrain","Front-wheel drive"],["Estimated range","Up to 450 km (NEDC)"],["DC charge time","About 30 minutes from 10% to 70%"],["Wheelbase","2,840 mm"]],
     benefits: [["Plan around a working day","Share a representative route, how far you drive and where the car stops between trips. Build a charging plan around those details rather than relying on the laboratory range."],["Check passenger and luggage fit","Try third-row access and bring a suitcase to a viewing if you plan to carry passengers with luggage."],["Compare like-for-like fleet quotes","Ask for the purchase price, any recurring subscription fees, warranty terms for your intended use and the number of vehicles the dealer can confirm."]],
     offers: [["V-Green charging",chargingTerms],["Fleet or retail quotation","Ask DT Car to confirm current discounts for the unit and purchase type, including any minimum quantity, delivery area, deadline or charging conditions. No fleet discount or stock is promised on this page."]],
     faq: [["Can I see a white Limo Green before reserving?","The coastal photo in the gallery shows a white Limo Green photographed by DT Car. Send your city, preferred colour and number of units. Ask sales for a dated photo of the unit on offer, any paint charge and the earliest confirmed viewing or delivery date."],["How do I compare a cash offer with monthly payments?","For cash, ask for the final price including registration, insurance and any discount for your number of units. For financing, give your intended down payment and term. Ask for the cash due before release, monthly instalment and separate battery fee in writing."],["Is this a rental or driver sign-up program?","No. This page is for purchasing the Limo Green. There is no rental or driver-recruitment offer on this page."],["Is commercial registration or a franchise included?","No. Vehicle purchase does not include a franchise, permit or platform onboarding. Confirm any requirements for your intended operation separately."],["What should I send for a quotation?","Send your city, number of units, estimated monthly kilometres and whether you prefer the battery-included price or a subscription quote."]],
-    photos: [{key:"road",caption:"Limo Green, front three-quarter view",credit:vinfast},{key:"sunset",caption:"Limo Green exterior profile",credit:vinfast},{key:"dash",caption:"Limo Green dashboard and front cabin",credit:vinfast},{key:"rear",caption:"Limo Green, rear three-quarter view",credit:vinfast},{key:"lisa-coast",lisa:true,caption:"Lisa Dong beside a white VinFast Limo Green on the coast",credit:"Lisa Dong – DT Car Facebook"}],
+    photos: [{key:"lisa-coast",lisa:true,caption:"Lisa Dong beside a white VinFast Limo Green on the coast",credit:"Lisa Dong – DT Car Facebook"},{key:"road",caption:"Limo Green, front three-quarter view",credit:vinfast},{key:"sunset",caption:"Limo Green exterior profile",credit:vinfast},{key:"dash",caption:"Limo Green dashboard and front cabin",credit:vinfast},{key:"rear",caption:"Limo Green, rear three-quarter view",credit:vinfast}],
     sources: [["DT Car guide to down payments and loan quotations","/guides/vf-mpv-7-quote-with-a-bank-loan/"],["Limo Green Philippine technical figures","https://platform.greengsm.ph/limo_green"],["Lisa Dong with Limo Green","https://www.facebook.com/61572413993211/posts/122191975460747133/"],["VinFast Limo Green brochure (illustrations, Vietnam edition)","https://static-cms-prod.vinfastauto.com/brochure/11112026/11112026-Brochure-Limo-Green.pdf"]],
   },
   {
