@@ -174,7 +174,7 @@ export const services: Service[] = [
     title: "VinFast Prices & Test Drives Philippines | DT Car",
     summary: "Compare Philippine starting prices for the VinFast VF 3 and VF 5 Plus, then ask DT Car for a written quote or a test drive near you. Include your city and preferred model so the team can check availability.",
     image: "/images/web/showroom.webp",
-    action: { label: "Request a VinFast test drive", href: messenger },
+    action: { label: "Request a VinFast test drive", href: "/business/vinfast-test-drive/#test-drive" },
     comparison: {
       caption: "Philippine starting prices in pesos · checked 25 November 2026",
       columns: ["Model", "With battery subscription", "Without battery subscription"],

@@ -15,7 +15,7 @@ type Props = {
 export function SalesEnquiry({ initialMessage, topic, vietnamese, team, messenger, buttonLabel, service }: Props) {
   const [canCopy, setCanCopy] = useState(Boolean(initialMessage.trim()));
   const [status, setStatus] = useState("");
-  const form = useRef<HTMLFormElement>(null);
+  const form = useRef<HTMLDivElement>(null);
   const field = () => form.current?.querySelector("textarea");
   // React initializes textarea.value during hydration. Keep this native control intact
   // so typing before the client bundle arrives survives that transition.
@@ -39,18 +39,18 @@ export function SalesEnquiry({ initialMessage, topic, vietnamese, team, messenge
   }
   return <section className="salesEnquiry">
     <h2>{vietnamese ? "Gửi yêu cầu cho " + team : "Contact " + team}</h2>
-    <form ref={form} onInput={event => {
+    <div ref={form} onInput={event => {
       if (event.target instanceof HTMLTextAreaElement) { setCanCopy(Boolean(event.target.value.trim())); setStatus(""); }
-    }} action="mailto:management@dtcar.ph" method="get" data-enquiry-service={service}>
-      <input type="hidden" name="subject" value={team + " · " + topic} />
+    }}>
+
       <label htmlFor="enquiry-message">{vietnamese ? "Điền chỗ trống rồi sao chép vào Messenger, hoặc gửi qua email." : "Fill in the blanks, then copy your message to Messenger or send it by email."}</label>
       <div dangerouslySetInnerHTML={{ __html: textarea }} />
       <div className="enquiryActions">
         <button type="button" onClick={copyMessage} disabled={!canCopy}>{vietnamese ? "Sao chép tin nhắn" : "Copy message"}</button>
         <a className="guideAction" href={messenger} data-enquiry-service={service}>{buttonLabel} →</a>
-        <button type="submit">{vietnamese ? "Mở email đã điền sẵn" : "Open email draft"}</button>
+        <a data-enquiry-email={team + " · " + topic} data-enquiry-service={service} href={"mailto:management@dtcar.ph?subject=" + encodeURIComponent(team + " · " + topic) + "&body=" + encodeURIComponent(initialMessage)}>{vietnamese ? "Mở email đã điền sẵn" : "Open email draft"}</a>
       </div>
-    </form>
+    </div>
     <small role="status">{status}</small>
   </section>;
 }
