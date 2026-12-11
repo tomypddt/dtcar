@@ -173,8 +173,9 @@ export default async function GuidePage({params}: Props) {
  };
  const headerContact = comparisonRental ? { href: "#quick-answer", label: "Choose a team" }
    : gsmMessenger ? { href: gsmMessenger, label: g.lang === "fil-PH" ? "Mag-message" : "Message us", service: g.service }
+   : g.lang === "vi" ? {href:salesHref,label:isTravel ? "Nhắn DT Tour" : "Nhắn DT Car",service:g.service}
    : undefined;
- return <SubPage vi={isTravel} contact={headerContact}><JsonLd data={structuredData}/>
+ return <SubPage vi={g.lang === "vi"} translations={guideAlternates(g.slug)} contact={headerContact}><JsonLd data={structuredData}/>
  <article className="serviceGuide knowledgeArticle" lang={g.lang}>
  <nav className="guideCrumbs" aria-label={isTravel?"Đường dẫn":"Breadcrumb"}><Link href="/">{labels.home}</Link><span>/</span><Link href="/guides/">{labels.guides}</Link><span>/</span><span>{displayCategory}</span></nav>
  <header className="knowledgeHead"><p className="eyebrow">{displayCategory}</p><h1>{g.title}</h1><p>{g.intro ?? g.description}</p><small>DT Car · <time dateTime={g.date}>{formattedDate}</time></small></header>
