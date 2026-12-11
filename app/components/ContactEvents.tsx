@@ -1,3 +1,6 @@
+pyenv: cannot rehash: /Users/imac/.pyenv/shims isn't writable
+pyenv: cannot rehash: /Users/imac/.pyenv/shims isn't writable
+pyenv: cannot rehash: /Users/imac/.pyenv/shims isn't writable
 'use client';
 
 import { useEffect } from 'react';
@@ -8,7 +11,7 @@ function contactMethod(link: HTMLAnchorElement) {
   if (link.protocol === 'tel:') return 'phone';
   if (link.protocol === 'mailto:') return 'email';
   if (link.protocol !== 'https:') return;
-  if (link.hostname === 'm.me') return 'social_contact';
+  if (link.hostname === 'm.me' || link.hostname === 't.me' || link.hostname === 'wa.me') return 'social_contact';
   if (link.hostname === 'platform.greengsm.ph' &&
       (link.pathname === '/dat_coc_xe' || new URLSearchParams(link.search).get('order-type') === 'rent')) {
     return 'rental_registration';
