@@ -12,7 +12,7 @@ export const metadata = pageMetadata({
 
 const messenger = "https://m.me/61596445001029?ref=sell_car_landing";
 const email = "mailto:management@dtcar.ph?subject=" + encodeURIComponent("Car appraisal | Sell Your Car page") +
-  "&body=" + encodeURIComponent("I'd like to sell my car.\nModel and year: \nMileage: \nCity: \nCondition: \nAsking price (optional): \nPhotos attached: ");
+  "&body=" + encodeURIComponent("I'd like to sell my car.\nModel and year: \nMileage: \nCity: \nCondition: \nOutstanding loan (if any): \nLast day available for inspection (if leaving): \nAsking price (optional): \nPhotos attached: ");
 
 export default function SellYourCar() {
   return (
@@ -23,7 +23,7 @@ export default function SellYourCar() {
       <section className="contactPage">
         <div>
           <h2>Ask for an appraisal</h2>
-          <p>Message the used-car team in English or Filipino. Photos of the exterior, interior and odometer help us review the condition before arranging an inspection.</p>
+          <p>Message the used-car team in English or Filipino. Send recent exterior, interior and odometer photos. If you are still paying off the car, mention the loan. If you are leaving the Philippines, include the last day you can show the vehicle.</p>
         </div>
         <div className="contactChannels">
           <a href={messenger}><div><h3>Send photos on Messenger</h3><p>DT Car – We Buy Cars</p></div><span aria-hidden="true">→</span></a>
