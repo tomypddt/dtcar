@@ -1,10 +1,13 @@
+pyenv: cannot rehash: /Users/imac/.pyenv/shims isn't writable
+pyenv: cannot rehash: /Users/imac/.pyenv/shims isn't writable
+pyenv: cannot rehash: /Users/imac/.pyenv/shims isn't writable
 export const companyProfiles={
   "en": {
     "label": "DT Car",
     "title": "Local knowledge. Practical delivery.",
     "intro": "Vehicle sales, workshop appointments, fleet installations and charging-site coordination in the Philippines.",
     "about": "A clear scope. A responsible contact.",
-    "body": "DT Car coordinates vehicle viewings, workshop enquiries and fleet projects from Metro Manila, with project contacts in Cebu and Davao. In Pasay, customers can arrange a meeting at Xpert Auto Casa in HK Sun Plaza. Contact the team first to confirm the vehicle, workshop or project location for your appointment.",
+    "body": "DT Car coordinates vehicle viewings, workshop enquiries and fleet projects from Metro Manila, with project contacts in Cebu and Davao. Meetings at Xpert Auto Casa in HK Sun Plaza, Pasay are by appointment only. Contact the team first to confirm the vehicle, workshop or project location for your appointment.",
     "areas": "Six areas of work",
     "names": [
       "VinFast sales",
@@ -57,7 +60,7 @@ export const companyProfiles={
     "title": "Hiểu thị trường. Sát công việc.",
     "intro": "Mua bán xe, kết nối xưởng dịch vụ, triển khai dự án đội xe và du lịch Philippines — cùng đội ngũ DT Car tại địa phương.",
     "about": "Rõ phạm vi. Rõ người phụ trách.",
-    "body": "DT Car điều phối lịch xem xe, hẹn xưởng và dự án đội xe từ Metro Manila, với đầu mối dự án tại Cebu và Davao. Ở Pasay, khách có thể hẹn gặp tại Xpert Auto Casa, HK Sun Plaza. Hãy liên hệ trước để xác nhận xe cần xem, xưởng tiếp nhận hoặc địa điểm dự án.",
+    "body": "DT Car điều phối lịch xem xe, hẹn xưởng và dự án đội xe từ Metro Manila, với đầu mối dự án tại Cebu và Davao. Tại Xpert Auto Casa, HK Sun Plaza, Pasay, DT Car chỉ tiếp khách đã hẹn trước. Hãy liên hệ trước để xác nhận xe cần xem, xưởng tiếp nhận hoặc địa điểm dự án.",
     "areas": "Sáu mảng hoạt động",
     "names": [
       "Kinh doanh xe VinFast",
@@ -110,7 +113,7 @@ export const companyProfiles={
     "title": "熟悉本地市场，落实每项工作。",
     "intro": "在菲律宾提供汽车销售、售后协调、车队设备安装及充电站项目支持。",
     "about": "明确范围，专人对接。",
-    "body": "DT Car 在马尼拉都会区协调看车、维修预约与车队项目，并在宿务和达沃设有项目联系人。在帕赛，客户可预约到 HK Sun Plaza 的 Xpert Auto Casa 会面。出发前请与团队确认车辆、接待门店或项目地点。",
+    "body": "DT Car 在马尼拉都会区协调看车、维修预约与车队项目，并在宿务和达沃设有项目联系人。位于帕赛 HK Sun Plaza 的 Xpert Auto Casa 会面点仅接待已预约的客户。出发前请与团队确认车辆、接待门店或项目地点。",
     "areas": "六大业务领域",
     "names": [
       "VinFast 汽车销售",
