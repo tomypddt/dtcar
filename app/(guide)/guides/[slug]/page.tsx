@@ -125,6 +125,8 @@ export default async function GuidePage({params}: Props) {
  const cardLocalPath = serviceCard?.href.startsWith(origin + "/") ? serviceCard.href.slice(origin.length) : undefined;
  const specificModelPath = cardLocalPath && /^\/products-services\/vinfast\/(?:vf3|vf5|vf6|vf7|vf8|vf9|limo-green|mpv-7)\/$/.test(cardLocalPath) ? cardLocalPath : undefined;
  const specificTourPath = cardLocalPath && cardLocalPath.startsWith("/products-services/tour-philippines/") ? cardLocalPath : undefined;
+ const firstLicence = ["nguoi-viet-lan-dau-xin-bang-lai-o-philippines", "nguoi-viet-hoi-bang-lai-philippines-lan-dau-phan-biet-truong-tu-van-va-lto"].includes(g.slug);
+ const limoBooking = g.slug === "booking-a-limo-green-demonstration-in-metro-manila";
  const earlyServiceLink = g.quickAnswerLink
    ?? (g.lang === "en-PH"
      ? (specificModelPath && serviceCard?.kind === "vinfast"
@@ -178,7 +180,10 @@ export default async function GuidePage({params}: Props) {
  <header className="knowledgeHead"><p className="eyebrow">{displayCategory}</p><h1>{g.title}</h1><p>{g.intro ?? g.description}</p><small>DT Car · <time dateTime={g.date}>{formattedDate}</time></small></header>
  <div className="guideLayout"><div className="guideContent">
  <aside id="quick-answer" className="answerBox"><strong>{labels.quick}</strong><p>{g.summary}</p>
- {earlyServiceLink && <p>{earlyServiceLink.href.startsWith("/products-services/vinfast/") ? <a href={g.slug === "limo-green-demo-kerb-access-passenger" ? earlyServiceLink.href + "#prices" : earlyServiceLink.href}>{g.slug === "limo-green-demo-kerb-access-passenger" ? "See Limo Green prices with and without the battery subscription" : earlyServiceLink.label}</a> : <Link href={earlyServiceLink.href}>{earlyServiceLink.label}</Link>}</p>}
+ {limoBooking && <p><a className="guideAction" data-drive-model="Limo Green" href="/products-services/vinfast/limo-green/#test-drive">Request a Limo Green test drive</a></p>}
+ {firstLicence && <p><a className="guideAction" href="#enquiry-message">Xem hướng dẫn và hỏi đội tư vấn bằng lái tiếng Việt</a></p>}
+ {firstLicence && <p><Link href="/guides/nguoi-viet-da-co-bang-lai-muon-hoi-thu-tuc-o-philippines-bat-dau-tu-dau/">Đã có bằng lái Việt Nam? Xem hướng dẫn dành cho người đã có bằng.</Link></p>}
+ {!firstLicence && !limoBooking && earlyServiceLink && <p>{earlyServiceLink.href.startsWith("/products-services/vinfast/") ? <a href={g.slug === "limo-green-demo-kerb-access-passenger" ? earlyServiceLink.href + "#prices" : earlyServiceLink.href}>{g.slug === "limo-green-demo-kerb-access-passenger" ? "See Limo Green prices with and without the battery subscription" : earlyServiceLink.label}</a> : <Link href={earlyServiceLink.href}>{earlyServiceLink.label}</Link>}</p>}
  {gsmMessenger && <p><a className="guideAction" href={gsmMessenger} data-enquiry-service={g.service}>{gsmActionLabel} →</a></p>}
  {comparisonRental && <p><a className="guideAction" href={comparisonRental.action.href + "?ref=" + encodeURIComponent(g.slug)} data-enquiry-service={comparisonRental.slug}>{gsmActionLabels.rental} →</a></p>}
  </aside>
@@ -209,7 +214,7 @@ export default async function GuidePage({params}: Props) {
    {!g.photoSource && g.photoCredit && <figcaption>{g.photoCredit}</figcaption>}
    {g.photoKind === "illustration" && <figcaption>{illustrationCredit}</figcaption>}
  </figure>
- {!isGsmProgramme && g.enquiry && <SalesEnquiry initialMessage={g.enquiry} topic={g.title} vietnamese={g.lang === "vi"} team={isTravel ? "DT Tour" : "DT Car"} messenger={enquiryLink} buttonLabel={salesLabel} service={g.service} />}
+ {!isGsmProgramme && g.enquiry && <SalesEnquiry initialMessage={firstLicence ? "Mình chưa từng có bằng lái, ở __. Nhờ DT Car hướng dẫn thủ tục LTO lần đầu và tách phí nhà nước với phí hỗ trợ." : g.enquiry} topic={g.title} vietnamese={g.lang === "vi"} team={isTravel ? "DT Tour" : "DT Car"} messenger={enquiryLink} buttonLabel={salesLabel} service={g.service} />}
  <nav className="articleContents" aria-label={labels.contents}><strong>{labels.contents}</strong><ol>{g.sections.map((s,i)=><li key={s.heading}><a href={'#section-'+i}>{s.heading}</a></li>)}</ol></nav>
 
  {g.sections.map((s,i)=><section id={'section-'+i} key={s.heading}><h2>{s.heading}</h2>{s.paragraphs.map(p=><p key={p}>{p}</p>)}{photoAtSection.filter(item => item.section === i).map(({ photo }) => (
