@@ -180,7 +180,7 @@ export default async function GuidePage({params}: Props) {
  <header className="knowledgeHead"><p className="eyebrow">{displayCategory}</p><h1>{g.title}</h1><p>{g.intro ?? g.description}</p><small>DT Car · <time dateTime={g.date}>{formattedDate}</time></small></header>
  <div className="guideLayout"><div className="guideContent">
  <aside id="quick-answer" className="answerBox"><strong>{labels.quick}</strong><p>{g.summary}</p>
- {limoBooking && <p><a className="guideAction" href="/products-services/vinfast/limo-green/#test-drive">Request a Limo Green test drive</a></p>}
+ {limoBooking && <p><a className="guideAction" data-drive-model="Limo Green" href="/products-services/vinfast/limo-green/#test-drive">Request a Limo Green test drive</a></p>}
  {firstLicence && <p><a className="guideAction" href="#enquiry-message">Xem hướng dẫn và hỏi đội tư vấn bằng lái tiếng Việt</a></p>}
  {firstLicence && <p><Link href="/guides/nguoi-viet-da-co-bang-lai-muon-hoi-thu-tuc-o-philippines-bat-dau-tu-dau/">Đã có bằng lái Việt Nam? Xem hướng dẫn dành cho người đã có bằng.</Link></p>}
  {!firstLicence && !limoBooking && earlyServiceLink && <p>{earlyServiceLink.href.startsWith("/products-services/vinfast/") ? <a href={g.slug === "limo-green-demo-kerb-access-passenger" ? earlyServiceLink.href + "#prices" : earlyServiceLink.href}>{g.slug === "limo-green-demo-kerb-access-passenger" ? "See Limo Green prices with and without the battery subscription" : earlyServiceLink.label}</a> : <Link href={earlyServiceLink.href}>{earlyServiceLink.label}</Link>}</p>}
