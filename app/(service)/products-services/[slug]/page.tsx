@@ -76,7 +76,11 @@ export default async function AdLandingPage({ params }: Props) {
     <section className={styles.panel}><div>
       <h2>{vi ? "Gửi gì trong tin nhắn đầu tiên?" : "What should I include in my first message?"}</h2>
       <ul>{page.brief.map((item) => <li key={item}>{item}</li>)}</ul>
-    </div><div><MessageLink page={page}/><Link className={styles.more} href={page.details.href}>{page.details.label} →</Link></div></section></>}
+    </div><div>
+      {page.slug === "vinfast"
+        ? <a className={styles.button} href="/business/vinfast-test-drive/#test-drive" data-drive-position="catalog">{page.action}<span aria-hidden="true"> ↗</span></a>
+        : <MessageLink page={page}/>}
+      <Link className={styles.more} href={page.details.href}>{page.details.label} →</Link></div></section></>}
     <section className={styles.section}><h2>{vi ? "Câu hỏi thường gặp" : "Frequently asked questions"}</h2>
       <div className={styles.faq}>{page.questions.map(([question, answer]) => <details key={question}><summary>{question}</summary><p>{answer}</p></details>)}</div>
     </section>
