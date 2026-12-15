@@ -722,9 +722,10 @@
     "category": "VINFAST",
     "service": "vinfast-vf6-vf7-philippines",
     "photo": "/images/web/showroom.webp",
-    "summary": "The Philippine price list shows VF 7 Eco from ₱1,430,000 with battery subscription or ₱1,760,000 battery included; VF 7 Plus from ₱1,550,000 or ₱2,380,000 respectively. The trim premium is ₱120,000 or ₱620,000. List prices do not include a promise of stock or financing; confirm a current quote.",
-    "quickAnswerLink": {"href": "/products-services/vinfast/vf7/", "label": "See VF 7 Eco and Plus prices, photos and request a quote"},
-    "updated": "2026-12-09",
+    "intro": "Compare the upfront cost of upgrading from Eco to Plus.",
+    "summary": "The VF 7 Plus costs ₱120,000 more upfront than the Eco with a battery subscription, or ₱620,000 more with the battery included.",
+    "quickAnswerLink": {"href": "/products-services/vinfast/vf7/", "label": "Compare VF 7 trims and get a quote"},
+    "updated": "2026-12-15",
     "sections": [
       {
         "heading": "Why a single upgrade figure can mislead",
