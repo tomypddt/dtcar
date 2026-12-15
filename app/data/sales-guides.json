@@ -824,11 +824,12 @@
     "slug": "vinfast-vf5-plus-vs-vf6-eco-quote",
     "title": "VinFast VF 5 Plus vs VF 6 Eco: price comparison in the Philippines",
     "description": "Compare VF 5 Plus and VF 6 Eco starting prices with or without a battery subscription. See the upfront difference and ask for matching quotes.",
-    "summary": "The VF 5 Plus starts at ₱949,000 with a battery subscription or ₱1,099,000 with the battery included. The VF 6 Eco starts at ₱1,249,000 or ₱1,499,000 respectively. The upfront difference is ₱300,000 with a subscription or ₱400,000 with the battery included. Ask for recurring fees separately.",
-    "updated": "2026-12-09",
-    "quickAnswerLink": {"label": "See VF 6 Eco and Plus prices and ask for a quote", "href": "/products-services/vinfast/vf6/"},
+    "intro": "Compare the VF 5 Plus and VF 6 Eco under the same battery terms.",
+    "summary": "Compared with the VF 5 Plus, the VF 6 Eco costs ₱300,000 more upfront with a subscription or ₱400,000 more with the battery included. Ask for recurring fees separately.",
+    "updated": "2026-12-15",
+    "quickAnswerLink": {"label": "Compare VF 6 Eco and Plus prices and get a quote", "href": "/products-services/vinfast/vf6/"},
     "priceComparison": {
-      "caption": "VinFast Philippines starting prices",
+      "caption": "This table compares the VF 5 Plus with the VF 6 Eco. For VF 6 Plus pricing, use the VF 6 comparison above. Philippine starting prices",
       "checked": "2026-12-09",
       "models": [
         {"name": "VF 5 Plus", "href": "/products-services/vinfast/vf5/", "withSubscription": "₱949,000", "batteryIncluded": "₱1,099,000"},

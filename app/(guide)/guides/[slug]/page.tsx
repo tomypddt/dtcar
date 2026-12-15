@@ -1,3 +1,4 @@
+import { buyingAnswer } from "./buyingAnswer";
 import guideServiceCards from "@/app/data/guide-service-cards.json";
 import { SalesEnquiry } from "@/app/components/SalesEnquiry";
 import { guideAlternates } from "@/app/data/guide-alternates";
@@ -127,6 +128,8 @@ export default async function GuidePage({params}: Props) {
  const specificTourPath = cardLocalPath && cardLocalPath.startsWith("/products-services/tour-philippines/") ? cardLocalPath : undefined;
  const firstLicence = ["nguoi-viet-lan-dau-xin-bang-lai-o-philippines", "nguoi-viet-hoi-bang-lai-philippines-lan-dau-phan-biet-truong-tu-van-va-lto"].includes(g.slug);
  const limoBooking = g.slug === "booking-a-limo-green-demonstration-in-metro-manila";
+ const buyerAnswer = buyingAnswer(g);
+ const driverApplication = g.slug === "green-gsm-driver-application-guide";
  const earlyServiceLink = g.quickAnswerLink
    ?? (g.lang === "en-PH"
      ? (specificModelPath && serviceCard?.kind === "vinfast"
@@ -179,11 +182,14 @@ export default async function GuidePage({params}: Props) {
  <nav className="guideCrumbs" aria-label={isTravel?"Đường dẫn":"Breadcrumb"}><Link href="/">{labels.home}</Link><span>/</span><Link href="/guides/">{labels.guides}</Link><span>/</span><span>{displayCategory}</span></nav>
  <header className="knowledgeHead"><p className="eyebrow">{displayCategory}</p><h1>{g.title}</h1><p>{g.intro ?? g.description}</p><small>DT Car · <time dateTime={g.date}>{formattedDate}</time></small></header>
  <div className="guideLayout"><div className="guideContent">
- <aside id="quick-answer" className="answerBox"><strong>{labels.quick}</strong><p>{g.summary}</p>
+ <aside id="quick-answer" className="answerBox" data-compact-answer={buyerAnswer || driverApplication ? "true" : undefined}>
+ <strong>{labels.quick}</strong>
+ {buyerAnswer ?? <p>{g.summary}</p>}
+ {driverApplication && <p className="driverExample"><b>Sample message</b><br/>“I’m applying to drive for Green GSM in [city]. I have a [licence type] licence and can attend on [date]. What should I bring, and where is the interview?”</p>}
  {limoBooking && <p><a className="guideAction" data-drive-model="Limo Green" href="/products-services/vinfast/limo-green/#test-drive">Request a Limo Green test drive</a></p>}
  {firstLicence && <p><a className="guideAction" href="#enquiry-message">Xem hướng dẫn và hỏi đội tư vấn bằng lái tiếng Việt</a></p>}
  {firstLicence && <p><Link href="/guides/nguoi-viet-da-co-bang-lai-muon-hoi-thu-tuc-o-philippines-bat-dau-tu-dau/">Đã có bằng lái Việt Nam? Xem hướng dẫn dành cho người đã có bằng.</Link></p>}
- {!firstLicence && !limoBooking && earlyServiceLink && <p>{earlyServiceLink.href.startsWith("/products-services/vinfast/") ? <a href={g.slug === "limo-green-demo-kerb-access-passenger" ? earlyServiceLink.href + "#prices" : earlyServiceLink.href}>{g.slug === "limo-green-demo-kerb-access-passenger" ? "See Limo Green prices with and without the battery subscription" : earlyServiceLink.label}</a> : <Link href={earlyServiceLink.href}>{earlyServiceLink.label}</Link>}</p>}
+ {!buyerAnswer && !firstLicence && !limoBooking && earlyServiceLink && <p>{earlyServiceLink.href.startsWith("/products-services/vinfast/") ? <a href={g.slug === "limo-green-demo-kerb-access-passenger" ? earlyServiceLink.href + "#prices" : earlyServiceLink.href}>{g.slug === "limo-green-demo-kerb-access-passenger" ? "See Limo Green prices with and without the battery subscription" : earlyServiceLink.label}</a> : <Link href={earlyServiceLink.href}>{earlyServiceLink.label}</Link>}</p>}
  {gsmMessenger && <p><a className="guideAction" href={gsmMessenger} data-enquiry-service={g.service}>{gsmActionLabel} →</a></p>}
  {comparisonRental && <p><a className="guideAction" href={comparisonRental.action.href + "?ref=" + encodeURIComponent(g.slug)} data-enquiry-service={comparisonRental.slug}>{gsmActionLabels.rental} →</a></p>}
  </aside>

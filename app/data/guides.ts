@@ -45,9 +45,10 @@ const content: Guide[] = [
     "description": "Compare VF 3 Base, Eco and Plus prices in the Philippines, from ₱590,000 with battery subscription. Check battery-inclusive prices and request a quote.",
     "category": "VINFAST",
     "service": "vinfast-test-drive",
+    "intro": "Compare all three trims and check which monthly fees apply.",
     "summary": "VF 3 Base starts at ₱590,000 with battery subscription or ₱745,000 with the battery included, according to the Philippine price list. Philippine launch reports on 8 December 2026 list Eco at ₱599,000 or ₱755,000 and Plus at ₱629,000 or ₱785,000, respectively. Subscription prices exclude the recurring fee. Confirm the exact trim, current quote and availability with DT Car.",
-    "quickAnswerLink": { "href": "/products-services/vinfast/vf3/", "label": "See VF 3 prices, battery options and request a quote" },
-    "updated": "2026-12-09",
+    "quickAnswerLink": { "href": "/products-services/vinfast/vf3/", "label": "See VF 3 battery options and get a quote" },
+    "updated": "2026-12-15",
     "sections": [
       {
         "heading": "What is different about the Eco and Plus?",
@@ -64,7 +65,7 @@ const content: Guide[] = [
       {
         "heading": "Two prices, two ownership arrangements",
         "paragraphs": [
-          "The difference between the two published starting prices is ₱155,000. This is an upfront difference, not a calculation of lifetime savings. A subscription introduces a recurring charge, so a fair comparison needs the fee that applies to your mileage and the period you expect to keep the vehicle.",
+          "For the VF 3 Base, the battery-included price is ₱155,000 higher upfront than the subscription price. To compare total ownership costs, ask for the recurring fee that matches your mileage and multiply it by the number of months you expect to keep the car.",
           "Ask for both quotations using the same variant, colour and delivery location. List registration, insurance, accessories and any other charges separately. If an offer includes a promotion, request its eligibility rules and expiry date on the quote."
         ]
       },
@@ -374,7 +375,8 @@ const content: Guide[] = [
     "description": "A practical guide to Green GSM driver enquiries, professional licence requirements and appointment preparation in the Philippines.",
     "category": "DRIVER GUIDE",
     "service": "green-gsm-driver-application",
-    "summary": "DT Car’s recruitment guide allows an applicant with a non-professional licence to start processing and requires a professional licence before contract signing. Send Driver Recruitment Network your city, licence status and availability for a confirmed interview.",
+    "intro": "Check your licence status and prepare your first message.",
+    "summary": "You can start the application with a non-professional licence. You need a professional licence before signing the contract.",
     "sections": [
       {
         "heading": "Choose recruitment or rental first",
@@ -426,7 +428,7 @@ const content: Guide[] = [
       "green-gsm-rental-guide-filipino"
     ],
     "date": "2026-11-25",
-    "updated": "2026-12-03"
+    "updated": "2026-12-15"
   },
   {
     "slug": "green-gsm-rental-guide-filipino",
