@@ -7,6 +7,7 @@ export type Service = {
   name: string;
   title: string;
   summary: string;
+  pageIntro?: string;
   image: string;
   imageAlt?: string;
   action: Link;
@@ -173,6 +174,7 @@ export const services: Service[] = [
     name: "VinFast prices and test drives",
     title: "VinFast Prices & Test Drives Philippines | DT Car",
     summary: "Compare Philippine starting prices for the VinFast VF 3 and VF 5 Plus, then ask DT Car for a written quote or a test drive near you. Include your city and preferred model so the team can check availability.",
+    pageIntro: "Choose your VinFast model and preferred area below to request a test drive. You can select the Limo Green or VF MPV 7. Wait for DT Car to confirm the model, time and meeting point before you travel.",
     image: "/images/web/showroom.webp",
     action: { label: "Request a VinFast test drive", href: "/business/vinfast-test-drive/#test-drive" },
     comparison: {
@@ -225,7 +227,7 @@ export const services: Service[] = [
     action: { label: "Message the GSM rental team", href: "https://m.me/61595874147900" },
     filipino: "Bukas na ulit ang pagpaparehistro para sa Green GSM rental. I-message ang rental team ng DT Car. Sabihin ang iyong lungsod at kung kailan mo gustong magsimula para malaman ang mga sasakyang available at ang kasalukuyang kondisyon ng pag-upa.",
     checklistTitle: "Before reserving a vehicle",
-    checklist: ["Tell the team where you plan to operate and when you want to start.", "Ask which models are available and where you would collect the vehicle.", "Request the written rental rate, charging costs and any deposit and refund terms."],
+    checklist: ["Tell the team where you plan to operate and when you want to start.", "Ask which models are available and where you would collect the vehicle.", "Request the written rental rate, charging costs and any deposit and refund terms.", "Ask the rental team, “Does this agreement include a transfer of ownership or an option to buy the car?” Request the terms in writing."],
     steps: [
       { title: "Start your registration", text: "Message the rental team for the application steps and document list for your area." },
       { title: "Review the offer", text: "Check the vehicle, collection date and written payment terms before committing. If you already have a booking, include your reference when you follow up." },

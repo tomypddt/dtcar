@@ -44,7 +44,7 @@ export default async function ServicePage({ params }: Props) {
 
   return <SubPage>
     <JsonLd data={{ "@graph": [
-      { "@type": "Service", "@id": url + "#service", name: service.name, description: service.summary,
+      { "@type": "Service", "@id": url + "#service", name: service.name, description: service.pageIntro ?? service.summary,
         url, provider: { "@type": "Organization", "@id": organization["@id"], name: brand, url: origin + "/" },
         areaServed: { "@type": "Country", name: "Philippines" } },
       { "@type": "BreadcrumbList", itemListElement: [
@@ -58,7 +58,7 @@ export default async function ServicePage({ params }: Props) {
       <header className="guideHero">
         <div>
           <h1>{service.name}</h1>
-          <p>{service.summary}</p>
+          <p>{service.pageIntro ?? service.summary}</p>
           <a className="guideAction" data-drive-position={service.slug === "vinfast-test-drive" ? "service" : undefined} href={service.action.href}>{service.action.label}<span aria-hidden="true"> ↗</span></a>
         </div>
         <img src={service.image} alt={service.imageAlt ?? ""} fetchPriority="high" />
