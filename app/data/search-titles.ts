@@ -36,7 +36,7 @@ export const serviceSearchDescriptions:Record<string,string>={
 'green-gsm-rental-pasada':'Register your interest in Green GSM EV rental through DT Car. Ask about available vehicles, current rates and collection in your area.',
 'sell-my-car-manila':'Sell your car in Metro Manila with DT Car. Send the model, year, mileage, photos and location for an initial review and inspection appointment.',
 'vgreen-charging-site-proposal':'Propose a Philippine property for V-Green screening through DT Car. Prepare location, access, parking and electrical-supply information.',
-'vinfast-test-drive':'Compare VinFast VF 3 and VF 5 Plus starting prices in the Philippines. Ask DT Car for a written quotation and test-drive appointment.',
+'vinfast-test-drive':'Request a VinFast test drive in the Philippines. Choose a model such as the Limo Green or VF MPV 7, select your area and wait for DT Car to confirm.',
 'vinfast-workshop-service':'Coordinate a VinFast service enquiry with DT Car. Send your model, mileage, city and service needs to confirm workshop scope and availability.',
 };
 export const storySearchDescriptions:Record<string,string>={
