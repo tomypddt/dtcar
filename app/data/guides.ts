@@ -191,7 +191,7 @@ const content: Guide[] = [
   },
   {
     "slug": "vinfast-battery-subscription-comparison",
-    "updated": "2026-12-01",
+    "updated": "2026-12-20",
     "title": "VinFast Battery Subscription or Battery Included?",
     "description": "A practical way to compare upfront price, monthly battery fees, mileage and ownership assumptions for a Philippine VinFast purchase.",
     "category": "OWNERSHIP",
