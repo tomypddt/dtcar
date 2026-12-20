@@ -22,3 +22,22 @@
   /* Keep the consent control accessible after the footer, clear of the contact links. */
   body:has(.answerBox[data-compact-answer]) > .analyticsSettings { position: static; display: block; margin: 12px auto; }
 }
+
+.knowledgeArticle .guidePriceLinks {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 18px;
+  margin-top: 12px;
+}
+.knowledgeArticle .guidePriceLinks a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  padding-block: 6px;
+  color: #155c50;
+  font-size: 1rem;
+  font-weight: 700;
+  line-height: 1.4;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
