@@ -2036,8 +2036,8 @@
   {
     "slug": "herio-green-or-vf-5-plus-for-a-predictable-daily-route",
     "title": "Herio Green or VF 5 Plus for a predictable daily route?",
-    "description": "Route comparison · Daily mileage / Parking duration",
-    "summary": "Use one working week as the unit of comparison.",
+    "description": "Compare Philippine starting prices for the VinFast Herio Green and VF 5 Plus with either battery option, then check charging stops on your daily route.",
+    "summary": "Herio Green starts ₱54,000 lower with either battery option.",
     "sections": [
       {
         "heading": "Daily mileage",
@@ -2046,9 +2046,10 @@
         ]
       },
       {
-        "heading": "Parking duration",
+        "heading": "How much more does the VF 5 Plus cost upfront?",
         "paragraphs": [
-          "The current official list gives different starting prices for these models. Add the applicable battery charges and quote-specific equipment to each offer, then ask which differences would affect your exact route."
+          "With a battery subscription, the Herio Green starts at ₱895,000 and the VF 5 Plus at ₱949,000. With the battery included, the starting prices are ₱1,045,000 and ₱1,099,000 respectively.",
+          "These are VinFast Philippines list prices checked on 21 December 2026. Ask for two written quotes with the same battery option. If you plan to subscribe, compare the monthly fees at your usual mileage."
         ]
       },
       {
@@ -2080,7 +2081,9 @@
     "related": [
       "limo-green-herio-green-purchase-price",
       "vinfast-vf5-plus-vs-vf6-eco-quote"
-    ]
+    ],
+    "intro": "Which costs less upfront?",
+    "updated": "2026-12-21"
   },
   {
     "slug": "vf-9-plus-compare-a-premium-ev-quote-for-two-ownership-periods",
