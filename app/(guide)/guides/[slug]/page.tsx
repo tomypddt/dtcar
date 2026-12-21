@@ -128,6 +128,7 @@ export default async function GuidePage({params}: Props) {
  const specificTourPath = cardLocalPath && cardLocalPath.startsWith("/products-services/tour-philippines/") ? cardLocalPath : undefined;
  const firstLicence = ["nguoi-viet-lan-dau-xin-bang-lai-o-philippines", "nguoi-viet-hoi-bang-lai-philippines-lan-dau-phan-biet-truong-tu-van-va-lto"].includes(g.slug);
  const kerbAccess = g.slug === "limo-green-demo-kerb-access-passenger";
+ const sevenSeatGuide = g.slug === "vinfast-vf-mpv-7-versus-limo-green-for-a-seven-seat-shortlist" && !!g.priceComparison;
  const compareBatteries = g.slug === "vinfast-battery-subscription-comparison";
  const limoBooking = g.slug === "booking-a-limo-green-demonstration-in-metro-manila";
  const buyerAnswer = buyingAnswer(g);
@@ -191,7 +192,7 @@ export default async function GuidePage({params}: Props) {
    <small>DT Car · <time dateTime={g.date}>{formattedDate}</time></small>
  </header>
  <div className="guideLayout"><div className="guideContent">
- <aside id="quick-answer" className="answerBox" data-compact-answer={buyerAnswer || driverApplication || kerbAccess || compareBatteries ? "true" : undefined}>
+ <aside id="quick-answer" className="answerBox" data-compact-answer={buyerAnswer || driverApplication || kerbAccess || compareBatteries || sevenSeatGuide ? "true" : undefined}>
  <strong>{labels.quick}</strong>
  {buyerAnswer ?? <p>{g.summary}</p>}
  {driverApplication && <p className="driverExample"><b>Sample message</b><br/>“I’m applying to drive for Green GSM in [city]. I have a [licence type] licence and can attend on [date]. What should I bring, and where is the interview?”</p>}
@@ -204,12 +205,13 @@ export default async function GuidePage({params}: Props) {
      <a href="/products-services/vinfast/mpv-7/#prices">VF MPV 7 prices</a>
    </div>
  )}
- {!buyerAnswer && !firstLicence && !limoBooking && !kerbAccess && earlyServiceLink && <p>{earlyServiceLink.href.startsWith("/products-services/vinfast/") ? <a href={earlyServiceLink.href}>{earlyServiceLink.label}</a> : <Link href={earlyServiceLink.href}>{earlyServiceLink.label}</Link>}</p>}
+ {sevenSeatGuide && <p><strong>Choose a model in the table to see its price options and request a test drive.</strong></p>}
+ {!sevenSeatGuide && !buyerAnswer && !firstLicence && !limoBooking && !kerbAccess && earlyServiceLink && <p>{earlyServiceLink.href.startsWith("/products-services/vinfast/") ? <a href={earlyServiceLink.href}>{earlyServiceLink.label}</a> : <Link href={earlyServiceLink.href}>{earlyServiceLink.label}</Link>}</p>}
  {gsmMessenger && <p><a className="guideAction" href={gsmMessenger} data-enquiry-service={g.service}>{gsmActionLabel} →</a></p>}
  {comparisonRental && <p><a className="guideAction" href={comparisonRental.action.href + "?ref=" + encodeURIComponent(g.slug)} data-enquiry-service={comparisonRental.slug}>{gsmActionLabels.rental} →</a></p>}
  </aside>
  {g.priceComparison && (
-   <div className="guideTableWrap">
+   <div className="guideTableWrap" data-seven-seat={sevenSeatGuide || undefined}>
      <table className="guideTable" style={{ minWidth: 0 }}>
        <caption>{g.priceComparison.caption} · {checkedDate}</caption>
        <thead>
@@ -225,6 +227,7 @@ export default async function GuidePage({params}: Props) {
          ))}
        </tbody>
      </table>
+     {sevenSeatGuide && earlyServiceLink && <a href={earlyServiceLink.href}>View all VinFast models</a>}
    </div>
  )}
  <figure className="checklistGraphic leadVisual">

@@ -41,3 +41,17 @@
   text-decoration: underline;
   text-underline-offset: 3px;
 }
+
+.guideTableWrap[data-seven-seat] a {
+  display: inline-flex;
+  align-items: center;
+  min-width: 44px;
+  min-height: 44px;
+  color: #155c50;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.guideTableWrap[data-seven-seat] a:focus-visible {
+  outline: 2px solid #116b75;
+  outline-offset: -2px;
+}
