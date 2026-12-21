@@ -19,6 +19,7 @@ export const storySearchTitles: Record<string,string> = {
  'dt-tour-philippines-curated-journeys':'DT Tour: Du lịch Philippines theo lịch trình riêng',
 };
 export const guideSearchTitles:Record<string,string>={
+'herio-green-or-vf-5-plus-for-a-predictable-daily-route':'Herio Green vs VF 5 Plus: Philippine Prices | DT Car',
 'vinfast-vf3-price-philippines':'VinFast VF 3 Price Philippines: Base, Eco & Plus | DT Car',
 'vinfast-vf5-price-philippines':'VF 5 Plus Quotation & Test-Drive Checklist | DT Car',
 'vinfast-vf7-eco-plus-price':'VinFast VF 7 Price Philippines: Eco vs Plus | DT Car',
