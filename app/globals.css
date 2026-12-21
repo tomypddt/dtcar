@@ -79,3 +79,23 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid #11
 .analyticsChoice{position:fixed;bottom:16px;left:16px;z-index:60;max-width:430px;padding:18px;background:#fff;color:#183126;box-shadow:0 4px 30px #0003;border:1px solid #d4ded8;font-size:14px}.analyticsChoice p{margin:0 0 12px;line-height:1.5}.analyticsChoice a{text-decoration:underline}.analyticsChoice>div{display:flex;gap:10px}.analyticsChoice button,.analyticsSettings{border:1px solid #9aa89e;background:#fff;color:#163a29;padding:9px 13px;cursor:pointer;font:inherit}.analyticsSettings{position:fixed;bottom:8px;left:8px;z-index:50;font-size:11px;padding:5px 9px}.analyticsChoice button:first-child{background:#193d2d;color:#fff}@media(max-width:480px){.analyticsChoice{right:16px;max-width:none}}
 
 @media(min-width:901px) and (max-width:1250px){.nav:has([data-product-nav]){gap:clamp(11px,1.45vw,18px)}.nav [data-product-nav]{white-space:nowrap}}
+
+/* Limit overrides to the two comparison models, their price guides and the drive page. */
+main:has(.guidePriceLinks, [data-model-comparison], .serviceGuide > #test-drive) {
+  & > footer > small { color: #aab3be; }
+  & .langLinks > a:not(:first-child) { color: #596270; }
+}
+.serviceGuide:has(> #test-drive) figcaption > a { color: #505e60; }
+[data-model-comparison] > a {
+  display: inline-block;
+  min-height: 44px;
+  padding-block: 12px;
+}
+.guideTableWrap[tabindex="0"]:focus-visible {
+  outline: 3px solid #116b75;
+  outline-offset: 2px;
+}
+/* A pending scroll to the focused link can override a rapid fragment jump. */
+@media (min-width: 901px) {
+  html:has([data-model-comparison]) { scroll-behavior: auto; }
+}

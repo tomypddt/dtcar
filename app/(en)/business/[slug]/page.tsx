@@ -36,6 +36,7 @@ export default async function ServicePage({ params }: Props) {
   const related = services.find((item) => item.slug === service.related);
   const story = service.stories.length ? findArticle(service.stories[0]) : undefined;
   const comparison = service.comparison;
+  const priceHeading = service.slug === "vinfast-test-drive" ? "drive-price-heading" : undefined;
   const links = [...service.references, ...guides.filter(g => g.service === service.slug).map(g => ({ label: g.title, href: guidePath(g.slug) }))];
   if (story && !links.some((item) => item.href === "/news/" + story.slug + "/")) {
     links.push({ label: story.title, href: "/news/" + story.slug + "/" });
@@ -69,8 +70,10 @@ export default async function ServicePage({ params }: Props) {
         <div className="guideContent">
           {service.filipino && <p className="guideFilipino" lang="fil">{service.filipino}</p>}
           {comparison && <section>
-            <h2>{comparison.heading ?? "How much do the VF 3 and VF 5 Plus cost?"}</h2>
-            <div className="guideTableWrap"><table className="guideTable"><caption>{comparison.caption}</caption><thead><tr>{comparison.columns.map((value) => <th key={value} scope="col">{value}</th>)}</tr></thead>
+            <h2 id={priceHeading}>{comparison.heading ?? "How much do the VF 3 and VF 5 Plus cost?"}</h2>
+            <div className="guideTableWrap" tabIndex={priceHeading ? 0 : undefined}
+              role={priceHeading ? "region" : undefined} aria-labelledby={priceHeading}>
+              <table className="guideTable"><caption>{comparison.caption}</caption><thead><tr>{comparison.columns.map((value) => <th key={value} scope="col">{value}</th>)}</tr></thead>
               <tbody>{comparison.rows.map(([model, ...values]) => <tr key={model}><th scope="row">{model}</th>{values.map((value) => <td key={value}>{value}</td>)}</tr>)}</tbody>
             </table></div>
             <p className="guideSource">Source · <a href={comparison.source.href}>{comparison.source.label}</a></p>
