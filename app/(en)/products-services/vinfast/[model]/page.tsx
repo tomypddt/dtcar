@@ -2,6 +2,7 @@ import TestDriveRequest from "@/app/components/TestDriveRequest";
 import BusinessStory from "@/app/components/BusinessStory";
 import PhotoCollection from "@/app/components/PhotoCollection";
 import { photoGroups, servicePhotoGroups } from "@/app/data/photo-collection";
+import { adPreview } from "@/app/data/ad-preview";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { SubPage } from "@/app/components/Subpage";
@@ -28,6 +29,24 @@ function Quote({model}:{model:VinfastAdModel}){
   return <a className={layout.button} href={modelMessenger(model)} target="_blank" rel="noopener noreferrer" data-enquiry-service={model.campaign}>Get a {model.name} quote <span aria-hidden="true">↗</span></a>;
 }
 
+// Only these landscapes have a smaller 640px gallery copy and a known full width.
+const landscapeWidths: Record<string, number> = {
+  "limo-green-road": 1200, "limo-green-sunset": 960, "limo-green-dash": 960, "limo-green-rear": 960,
+  "mpv-7-front": 1200, "mpv-7-launch": 960, "mpv-7-family": 960, "mpv-7-rear": 960, "mpv-7-seats": 960,
+};
+
+function responsivePhoto(slug: string, key: string, hero = false) {
+  const width = landscapeWidths[`${slug}-${key}`];
+  if (!width) return {};
+  const src = vinfastModelImage(slug, key);
+  return {
+    srcSet: `${adPreview(src)} 640w, ${src} ${width}w`,
+    sizes: hero
+      ? "(max-width: 670px) calc(90vw - 50px), (max-width: 1333px) 40vw, 520px"
+      : "auto, (max-width: 690px) 45vw, (max-width: 1333px) 30vw, 400px",
+  };
+}
+
 export default async function ModelPage({params}:Props){
   const model=getModel((await params).model);
   const [hero,...gallery]=model.photos;
@@ -41,7 +60,7 @@ export default async function ModelPage({params}:Props){
       {model.slug !== "limo-green" && model.slug !== "vf5" && model.slug !== "vf6" && <div className={styles.quickPrice}><strong>From {peso(model.withPlan)}</strong><span>With battery subscription. Recurring fee separate.</span></div>}
       <p><a className={layout.button} href="#test-drive" data-drive-position="model_price" data-drive-model={model.name}>Request a {model.name} test drive</a></p>
       <Quote model={model}/>
-    </div><figure className={layout.heroPhoto}><img src={heroPath} alt={hero.caption} width={1200} height={720} fetchPriority="high"/><figcaption>{hero.credit} · Photo is not confirmation of current stock.</figcaption></figure></header>
+    </div><figure className={layout.heroPhoto}><img src={heroPath} {...responsivePhoto(model.slug, hero.key, true)} alt={hero.caption} width={1200} height={720} fetchPriority="high"/><figcaption>{hero.credit} · Photo is not confirmation of current stock.</figcaption></figure></header>
     <section className={styles.stats} aria-label="At a glance">{[[model.seats,"Seating"],[model.range,"Manufacturer test range"],[model.charging,"10% to 70% in ideal conditions"]].map(([value,label])=><div key={label}><strong>{value}</strong><span>{label}</span></div>)}</section>
     <section id="prices" className={layout.section}><h2>Philippines price and battery options</h2>
       <div className={styles.priceGrid}><div><h3>With battery subscription</h3><strong>{peso(model.withPlan)}</strong><p>{model.fee}</p></div><div><h3>Battery included</h3><strong>{peso(model.withBattery)}</strong><p>Vehicle purchase includes the battery, with no separate battery subscription. Ask for the final written amount, optional items and inclusions.</p></div></div>
@@ -52,7 +71,7 @@ export default async function ModelPage({params}:Props){
     </section>
     <TestDriveRequest initialModel={model.name}/>
     {lisaPhotos.length>0&&<section className={layout.section} aria-labelledby="lisa-photos"><h2 id="lisa-photos">Lisa Dong with the {model.name}</h2><div className={styles.gallery}>{lisaPhotos.map(photo=><figure key={photo.key}><a href={vinfastModelImage(model.slug,photo.key)}><img data-format="portrait" src={vinfastModelImage(model.slug,photo.key)} loading="lazy" decoding="async" alt={photo.caption} width={960} height={576}/></a><figcaption>{photo.caption}<small>{photo.source?<a href={photo.source}>{photo.credit} ↗</a>:photo.credit} · Example vehicle</small></figcaption></figure>)}</div></section>}
-    {modelPhotos.length>0&&<section className={layout.section} aria-label="Model photo gallery"><h2>See the {model.name} up close</h2><div className={styles.gallery}>{modelPhotos.map(photo=><figure key={photo.key}><a href={vinfastModelImage(model.slug,photo.key)}><img src={vinfastModelImage(model.slug,photo.key)} loading="lazy" decoding="async" alt={photo.caption} width={960} height={576}/></a><figcaption>{photo.caption}<small>{photo.source?<a href={photo.source}>{photo.credit} ↗</a>:photo.credit} · Example vehicle</small></figcaption></figure>)}</div></section>}
+    {modelPhotos.length>0&&<section className={layout.section} aria-label="Model photo gallery"><h2>See the {model.name} up close</h2><div className={styles.gallery}>{modelPhotos.map(photo=><figure key={photo.key}><a href={vinfastModelImage(model.slug,photo.key)}><img src={vinfastModelImage(model.slug,photo.key)} {...responsivePhoto(model.slug, photo.key)} loading="lazy" decoding="async" alt={photo.caption} width={960} height={576}/></a><figcaption>{photo.caption}<small>{photo.source?<a href={photo.source}>{photo.credit} ↗</a>:photo.credit} · Example vehicle</small></figcaption></figure>)}</div></section>}
     <section className={layout.section} id="offers"><h2>Charging benefits and offers</h2><div className={styles.offers}>{model.offers.map(([title,copy])=><div key={title}><h3>{title}</h3><p>{copy}</p></div>)}</div><p className={styles.note}><a href={promotionSource}>VinFast PH promotions</a> · <a href={chargingSource}>Current V-Green charging guidance</a></p></section>
     <section className={layout.section}><h2>Specifications at a glance</h2><dl className={styles.specGrid}>{model.specs.map(([name,value])=><div key={name}><dt>{name}</dt><dd>{value}</dd></div>)}</dl><p className={styles.note}>NEDC and WLTP are different standardized tests, not real-world guarantees. Actual range and charging time vary with load, route, speed, climate, battery and charger.</p></section>
     <section className={layout.section}><h2>What to check at your viewing</h2><div className={layout.options}>{model.benefits.map(([title,copy])=><div key={title}><h3>{title}</h3><p>{copy}</p></div>)}</div></section>

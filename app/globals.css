@@ -99,3 +99,4 @@ main:has(.guidePriceLinks, [data-model-comparison], .serviceGuide > #test-drive)
 @media (min-width: 901px) {
   html:has([data-model-comparison]) { scroll-behavior: auto; }
 }
+main:has([data-model-comparison]) > footer .footerLogo img { object-fit: contain; }
