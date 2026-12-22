@@ -85,7 +85,8 @@ export default async function GuidePage({params}: Props) {
  const labels = guideLabels(g.lang);
  const dateFormat = new Intl.DateTimeFormat(g.lang, {day:"numeric",month:"long",year:"numeric",timeZone:"UTC"});
  const formattedDate = dateFormat.format(new Date(g.date));
- const checkedDate = g.priceComparison ? dateFormat.format(new Date(g.priceComparison.checked)) : formattedDate;
+ const sourceDate = g.priceComparison?.checked ?? g.sourcesChecked;
+ const checkedDate = sourceDate ? dateFormat.format(new Date(sourceDate)) : formattedDate;
  const languageContacts: Record<string,string> = {vi:"https://m.me/dtcarphil","zh-Hans":"https://m.me/61552426496371",ko:"https://m.me/61581792126050"};
  const languageContact = languageContacts[g.lang];
  const action = isTravel ? {href:g.lang === "vi" ? "/products-services/tour-philippines/" : "/travel/",label:labels.travel}
@@ -131,9 +132,16 @@ export default async function GuidePage({params}: Props) {
  const sevenSeatGuide = g.slug === "vinfast-vf-mpv-7-versus-limo-green-for-a-seven-seat-shortlist" && !!g.priceComparison;
  const compareBatteries = g.slug === "vinfast-battery-subscription-comparison";
  const limoBooking = g.slug === "booking-a-limo-green-demonstration-in-metro-manila";
+ const usedBuyerGuide = [
+   "used-car-500k-manila-shortlist",
+   "new-vs-used-car-philippines",
+   "small-suv-check-engine-bay-paperwork-field-guide",
+   "small-suv-insurance-and-key-inventory-field-guide"
+ ].includes(g.slug);
  const buyerAnswer = buyingAnswer(g);
  const driverApplication = g.slug === "green-gsm-driver-application-guide";
  const earlyServiceLink = g.quickAnswerLink
+   ?? (usedBuyerGuide ? { ...earlyServiceLinks["used-cars-manila"], label: "Ask which used cars are available" } : undefined)
    ?? (g.lang === "en-PH"
      ? (specificModelPath && serviceCard?.kind === "vinfast"
        ? {href:specificModelPath,label:"See the model, price options and ask for a quote"}
@@ -192,7 +200,7 @@ export default async function GuidePage({params}: Props) {
    <small>DT Car · <time dateTime={g.date}>{formattedDate}</time></small>
  </header>
  <div className="guideLayout"><div className="guideContent">
- <aside id="quick-answer" className="answerBox" data-compact-answer={buyerAnswer || driverApplication || kerbAccess || compareBatteries || sevenSeatGuide ? "true" : undefined}>
+ <aside id="quick-answer" className="answerBox" data-compact-answer={buyerAnswer || driverApplication || kerbAccess || compareBatteries || sevenSeatGuide || usedBuyerGuide ? "true" : undefined}>
  <strong>{labels.quick}</strong>
  {buyerAnswer ?? <p>{g.summary}</p>}
  {driverApplication && <p className="driverExample"><b>Sample message</b><br/>“I’m applying to drive for Green GSM in [city]. I have a [licence type] licence and can attend on [date]. What should I bring, and where is the interview?”</p>}

@@ -1,24 +1,28 @@
 [
   {
     "slug": "used-car-500k-manila-shortlist",
-    "title": "Buying a used car under ₱500,000 in Manila",
-    "description": "Buying a used car under ₱500,000 in Manila? Set your vehicle-price ceiling and reserve for inspection, paperwork and repairs. Ask for current cars.",
-    "summary": "If ₱500,000 is your total used-car budget, subtract the money you need for inspection, ownership paperwork, insurance and immediate work before setting the vehicle-price limit. For example, reserving ₱40,000 leaves ₱460,000 for the car. Ask DT Car for available cars within your actual ceiling; this is a budgeting example, not a stock list.",
-    "updated": "2026-12-09",
+    "title": "Used Cars Under ₱500,000 in Manila: What Fits Your Budget?",
+    "description": "See how two used cars priced below ₱500,000 can cost different amounts after repairs. Set a price limit and ask DT Car for a current Manila shortlist.",
+    "summary": "With ₱500,000 for everything and ₱40,000 set aside for inspection, paperwork, insurance and initial work, look for cars at ₱460,000 or less. If ₱500,000 is for the car alone, budget for those costs separately. The amounts below are examples. Ask which cars are available today.",
+    "updated": "2026-12-22",
+    "sourcesChecked": "2026-12-22",
     "category": "USED CARS",
     "service": "used-cars-manila",
     "sections": [
       {
-        "heading": "A worked example with a fixed ceiling",
+        "heading": "Which car stays under ₱500,000 after repairs?",
         "paragraphs": [
-          "Suppose you set aside ₱40,000 of a ₱500,000 total budget for costs after purchase. Your starting ceiling for the vehicle is ₱460,000. If an inspection then identifies a repair outside that allowance, subtract the quoted repair cost before comparing cars. These figures illustrate the calculation. Ask for actual estimates for the specific unit."
+          "Consider two hypothetical offers. Use the same ₱40,000 allowance for both. In this example, replacement tyres are an extra expense outside that allowance.",
+          "Car A costs ₱445,000 and needs ₱20,000 in tyres. Adding the ₱40,000 allowance brings the total to ₱505,000, or ₱5,000 over budget.",
+          "Car B costs ₱455,000 and needs no extra work beyond the allowance. The total is ₱495,000, leaving ₱5,000. The higher asking price works out cheaper here.",
+          "Replace these figures with written estimates for each car. If your allowance already covers tyres, count them only once."
         ]
       },
       {
-        "heading": "Turn the ceiling into a buying brief",
+        "heading": "Which cars should I ask to see?",
         "paragraphs": [
-          "Divide your shortlist into the purchase amount, required expenses before use, and optional work that can wait. Ask which costs are included in each written offer and use actual estimates for paperwork, insurance and repairs rather than a fixed allowance.",
-          "Specify automatic or manual, the number of regular passengers and your viewing area. One non-negotiable requirement is more helpful than a long list of favourite models."
+          "For a commute with one or two passengers, ask for a small sedan or hatchback and specify whether you need an automatic. If you regularly carry six people, ask for an MPV and check how much luggage fits with every seat in use.",
+          "Give the team your maximum vehicle price and one requirement you cannot compromise on. Ask for a dated shortlist of available cars within that limit."
         ]
       },
       {
@@ -37,6 +41,10 @@
       {
         "label": "DT Car · Used cars in Manila",
         "href": "/business/used-cars-manila/"
+      },
+      {
+        "label": "Compare new and used cars over the first year",
+        "href": "/guides/new-vs-used-car-philippines/"
       }
     ],
     "lang": "en-PH",
@@ -45,7 +53,7 @@
       "buy-used-car-manila"
     ],
     "date": "2026-11-25",
-    "enquiry": "I am looking for a used car in Manila. Total budget: __. Vehicle-price ceiling: __. Transmission: __. Please send available options and viewing dates."
+    "enquiry": "My total budget is ₱500,000, including initial costs. Please show me cars up to ₱__. I need __ seats and __ transmission near __. Can you send the current price, mileage, recent photos and viewing times?"
   },
   {
     "slug": "used-seven-seater-manila-family",
