@@ -71,10 +71,11 @@ export const services: Service[] = [
     name: "Buy a used car in Manila",
     title: "Used Cars in Manila: Buying & Sourcing | DT Car",
     summary: "Looking for a used car in Manila? Send DT Car your budget, preferred models and location to discuss current options and a viewing by appointment.",
+    pageIntro: "Which second-hand cars are available in Metro Manila? Send your total budget, city and seating needs. Ask for the current price, mileage and recent photos of each available car before booking a viewing.",
     image: "/images/web/used-car.webp",
     action: { label: "Ask about current used-car options", href: messenger },
-    checklistTitle: "Build your buying brief",
-    checklist: ["Your vehicle budget and preferred purchase timing.", "Passenger needs, transmission preference and models or body types you are considering.", "Your location, preferred language and available viewing dates.", "Any parking-size constraints or must-have equipment."],
+    checklistTitle: "What should I send to get a shortlist?",
+    checklist: ["My total budget is ₱__ and I can spend up to ₱__ on the car itself.", "I need __ seats and __ transmission. My main use is __.", "I can view cars near __ on __. Please confirm the meeting point.", "Which units are available today? Please include the model year, variant, price, odometer photo and any work due soon."],
     steps: [
       { title: "Share your requirements", text: "Start with your budget and daily use. Keep essential needs separate from preferences so the team can discuss a useful shortlist." },
       { title: "Confirm the actual vehicle", text: "Ask for the exact variant, year, mileage, recent photos and current availability. Photos from previous transactions are not a live stock list." },

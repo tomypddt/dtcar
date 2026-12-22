@@ -23,7 +23,7 @@ type GuidePriceComparison = {
   checked: string;
   models: { name: string; href: string; withSubscription: string; batteryIncluded: string }[];
 };
-export type Guide = { intro?: string; quickAnswerLink?: { label: string; href: string }; priceComparison?: GuidePriceComparison; photoCredit?: string; updated?: string; photoWidth?: number; photoHeight?: number; photoKind?: string; inlinePhoto?: InlinePhoto; additionalPhotos?: InlinePhoto[]; enquiry?: string; photoAlt?: string; photoSource?: string; photo?: string; slug: string; title: string; description: string; category: string; service: string; summary: string; sections: { heading: string; paragraphs: string[] }[]; checklist: string[]; references: { label: string; href: string }[]; lang: string; related: string[]; date: string };
+export type Guide = { intro?: string; quickAnswerLink?: { label: string; href: string }; priceComparison?: GuidePriceComparison; photoCredit?: string; updated?: string; sourcesChecked?: string; photoWidth?: number; photoHeight?: number; photoKind?: string; inlinePhoto?: InlinePhoto; additionalPhotos?: InlinePhoto[]; enquiry?: string; photoAlt?: string; photoSource?: string; photo?: string; slug: string; title: string; description: string; category: string; service: string; summary: string; sections: { heading: string; paragraphs: string[] }[]; checklist: string[]; references: { label: string; href: string }[]; lang: string; related: string[]; date: string };
 const content: Guide[] = [
   ...marketGuides,
   ...vExpansion,
@@ -880,12 +880,22 @@ const content: Guide[] = [
   },
   {
     "slug": "new-vs-used-car-philippines",
-    "title": "New vs Used Car: A Practical Philippine Buying Guide",
-    "description": "Compare new and used cars using actual quotations, ownership costs, condition and delivery timing rather than purchase price alone.",
+    "title": "New vs Used Car in the Philippines: First-Year Costs",
+    "updated": "2026-12-22",
+    "sourcesChecked": "2026-12-22",
+    "description": "Should you buy a new or second-hand car? Compare first-year costs, repairs and warranty cover with a worked example in Philippine pesos.",
     "category": "OWNERSHIP",
     "service": "used-cars-manila",
-    "summary": "Choose between a new and used car by comparing two actual vehicles against the same needs and ownership period. Purchase price, condition, warranty terms, near-term maintenance and delivery timing all matter. Neither choice is automatically better for every buyer.",
+    "summary": "A used car can save you money if the price gap covers inspection, immediate repairs and any extra running costs. A new car may suit you better if you need predictable expenses and the written warranty covers the risks that matter to you. Start with two cars that fit the same daily trips.",
     "sections": [
+      {
+        "heading": "How much cheaper is the used car after one year?",
+        "paragraphs": [
+          "Imagine two cash offers for cars that both fit your family. The new car costs ₱800,000 plus ₱60,000 for the first year. The used car costs ₱680,000 plus ₱95,000 for the same period, including inspection and repairs.",
+          "That puts the new car at ₱860,000 and the used car at ₱775,000. The ₱120,000 price gap falls to ₱85,000 after expenses. If the used car needs an extra repair, subtract only the unbudgeted cost from the ₱85,000 saving.",
+          "These figures illustrate cash spent in year one. They are not dealer quotes or resale estimates. For a financed purchase, compare the down payment, fees and first 12 instalments alongside the balance still owed. Counting the full price and the instalments together would double count the purchase."
+        ]
+      },
       {
         "heading": "Start with comparable vehicles",
         "paragraphs": [
@@ -926,7 +936,10 @@ const content: Guide[] = [
       "used-car-inspection-checklist",
       "electric-vs-gasoline-car-cost"
     ],
-    "references": [],
+    "references": [
+      { "label": "Metrobank Philippines · Choosing a new or second-hand car", "href": "https://www.metrobank.com.ph/articles/learn/buy-brand-new-or-secondhand-car" },
+      { "label": "What fits a ₱500,000 used-car budget?", "href": "/guides/used-car-500k-manila-shortlist/" }
+    ],
     "lang": "en-PH",
     "date": "2026-11-25"
   },
